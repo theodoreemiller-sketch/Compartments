@@ -1336,7 +1336,7 @@ VEHICLES['t62'] = {
             "High-Rise Bag (Short 2½\", Pressure Meter T, Elbow Connector, Vise Grips)",
             "2 Fog Nozzles",
             "Hydrant Bag (Wrench, Spanners, Mallet, Gate Valve, Storz Connectors, LDH Rope)",
-            "K-12 Blades",
+            "K-12 Blades (Masonry — Do Not Store Near Fuel or Gas-Powered Tools)",
         ]),
         ("Driver Side Rear Middle Compartment", [
             "Dewalt Sawzall",
