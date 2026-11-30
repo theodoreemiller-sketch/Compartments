@@ -3948,6 +3948,53 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
 </style>
 </head>
 <body>
+<!-- ═══════ ENTRY GATE: JENNY'S NUMBER ═══════ -->
+<style>
+  #jenny-gate { position:fixed; inset:0; z-index:2147483647; background:#0a0c12; display:flex; align-items:center; justify-content:center; padding:1.5rem; }
+  #jenny-gate .jg-box { width:100%; max-width:420px; background:#151925; border:2px solid #2a3050; border-top:4px solid #f5a623; border-radius:10px; padding:2rem 1.75rem; text-align:center; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+  #jenny-gate .jg-kicker { font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:3px; color:#D4A017; text-transform:uppercase; margin-bottom:.5rem; }
+  #jenny-gate h2 { font-family:'Oswald',sans-serif; font-weight:700; font-size:1.8rem; color:#f5a623; letter-spacing:.06em; text-transform:uppercase; margin-bottom:1.25rem; line-height:1.2; }
+  #jenny-gate input { width:100%; font-family:'JetBrains Mono',monospace; font-size:1.4rem; letter-spacing:4px; text-align:center; padding:.7rem; background:#0f1117; color:#fff; border:2px solid #2a3050; border-radius:6px; outline:none; }
+  #jenny-gate input:focus { border-color:#f5a623; }
+  #jenny-gate button { margin-top:1rem; width:100%; font-family:'Oswald',sans-serif; font-weight:600; font-size:1.1rem; letter-spacing:.12em; text-transform:uppercase; padding:.7rem; background:#c0392b; color:#fff; border:none; border-radius:6px; cursor:pointer; }
+  #jenny-gate button:hover { background:#e74c3c; }
+  #jenny-gate .jg-msg { min-height:1.5em; margin-top:.85rem; font-family:'IBM Plex Sans',sans-serif; color:#e74c3c; font-weight:600; }
+  #jenny-gate.jg-shake .jg-box { animation:jgShake .4s; }
+  @keyframes jgShake { 0%,100%{transform:translateX(0)} 20%,60%{transform:translateX(-10px)} 40%,80%{transform:translateX(10px)} }
+  html.jg-locked, html.jg-locked body { overflow:hidden !important; }
+</style>
+<div id="jenny-gate" role="dialog" aria-modal="true" aria-labelledby="jg-title">
+  <form class="jg-box" id="jg-form" autocomplete="off">
+    <div class="jg-kicker">🔒 Before You Enter</div>
+    <h2 id="jg-title">What is Jenny's number?</h2>
+    <input id="jg-input" type="text" inputmode="numeric" maxlength="12" placeholder="###-####" aria-label="Jenny's number" autofocus>
+    <button type="submit">Enter</button>
+    <div class="jg-msg" id="jg-msg" aria-live="polite"></div>
+  </form>
+</div>
+<script>
+(function(){
+  var gate=document.getElementById('jenny-gate');
+  function unlock(){ gate.remove(); document.documentElement.classList.remove('jg-locked'); }
+  try { if (sessionStorage.getItem('jennyOK')==='1') { unlock(); return; } } catch(e){}
+  document.documentElement.classList.add('jg-locked');
+  var input=document.getElementById('jg-input'), msg=document.getElementById('jg-msg');
+  setTimeout(function(){ input.focus(); },50);
+  document.getElementById('jg-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    if (input.value.replace(/\D/g,'')==='8675309') {
+      try { sessionStorage.setItem('jennyOK','1'); } catch(e){}
+      unlock();
+    } else {
+      msg.textContent='Wrong number. Try again, probie.';
+      gate.classList.remove('jg-shake'); void gate.offsetWidth; gate.classList.add('jg-shake');
+      input.select();
+    }
+  });
+})();
+</script>
+<!-- ═══════ END ENTRY GATE ═══════ -->
+
 
 <div id="access-gate">
   <div class="gate-card">
@@ -4108,7 +4155,7 @@ window.rigSearch = function(searchInputId, guideId) {
 <section id="home">
   <div class="home-dept">Glen Ellyn Fire Department · Probationary Training</div>
   <div class="home-title">UNOFFICIAL<br>APPARATUS<br><span>STUDY GUIDES</span></div>
-  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 11/26/2026</div>
+  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 11/30/2026</div>
   <p class="home-disclaimer" style="background:#7a0c0c; color:#fff; border:3px solid #D9291A; padding:18px 22px; border-radius:8px; font-size:18px; line-height:1.5; font-weight:700; text-align:center; max-width:900px; margin:18px auto;"><strong>"This document is not the source of truth and may contain inaccuracies, nothing can replace going over each compartment with a Fire Fighter or Officer. This guide is meant to help you understand and maintain the knowledge either before or after those meetings"</strong></p>
   <p class="home-sub">Eleven apparatus study guides. Every tool. Every shelf. Every location — explained the way a mentor would explain it, not the way a manual would.</p>
   <p class="home-contact" style="font-family:'JetBrains Mono',monospace; font-size:0.85rem; color:#d8dce8; text-align:center; margin:1.2rem auto 0; max-width:560px;">For errors contact — <a href="mailto:TMiller@glenellynfire.org" style="color:#f5a623; text-decoration:none; border-bottom:1px solid #f5a623;">TMiller@glenellynfire.org</a></p>
@@ -17102,7 +17149,7 @@ rigSearch('u62-search', 'u62-guide');
   <section class="comp-section" id="t62-ds-frontmid">
     <div class="section-header">
       <div class="section-icon">🔗</div>
-      <div><h2>Driver's Side Front Middle Compartment</h2><div class="sub">Water Supply Fittings · Adapters · High-Rise · Hydrant Bag · K-12 Blades (masonry — keep away from fuel)</div></div>
+      <div><h2>Driver's Side Front Middle Compartment</h2><div class="sub">Water Supply Fittings · Adapters · High-Rise · Hydrant Bag · K-12 Blades (masonry — keep away from fuel, it damages them)</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/tower62/t62-middrvfront.jpg" width="1100" height="825" alt="Tower 62 driver's side front middle compartment contents" loading="lazy">
@@ -17297,7 +17344,7 @@ rigSearch('u62-search', 'u62-guide');
           <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts &amp; types</div><ul><li><strong>Abrasive composite blade (for steel/iron):</strong> Black, wears down with use. Designed for ferrous metal.</li><li><strong>Masonry/diamond blade (for concrete/brick):</strong> Diamond-segmented edge. Do NOT use on metal.</li><li><strong>Maximum RPM marking:</strong> Stamped on the blade. Respect it.</li><li><strong>Arbor hole / mounting hub:</strong> Standardized to fit the K-12.</li></ul></div>
         </div>
         <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"K-12 blades," "rescue blades," "abrasive discs," "cutoff discs," "carbide" (specific type), "diamond blade" (specific type).</p></div>
-        <div class="callout callout-warn"><span class="callout-icon">⛽</span><div class="callout-content"><strong>Storage Rule — Keep the Masonry Blades Away From Fuel</strong>The doc says it plain: masonry blades do NOT get stored near fuel or gas-powered tools. That's why they ride up here in the Driver's Side Front Middle and not back with the saws and the K-12/chainsaw fuel can. Gas and bar oil soak into the bonded segments and the resin, weaken the blade, and you won't see it until it lets go at full RPM. When you put a blade back after a call, it goes back HERE — not tossed in the saw compartment because it was closer. If a blade has been sitting in fuel or smells like gas, pull it from service and tell your officer.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">⛽</span><div class="callout-content"><strong>Storage Rule — Keep the Masonry Blades Away From Fuel</strong>The doc says it plain: masonry blades do NOT get stored near fuel or gas-powered tools, because the fuel will damage them. That's why they ride up here in the Driver's Side Front Middle and not back with the saws and the K-12/chainsaw fuel can. Gas and bar oil soak into the bonded segments and the resin, weaken the blade, and you won't see it until it lets go at full RPM. When you put a blade back after a call, it goes back HERE — not tossed in the saw compartment because it was closer. If a blade has been sitting in fuel or smells like gas, pull it from service and tell your officer.</div></div>
         <div class="callout callout-danger"><span class="callout-icon">💀</span><div class="callout-content"><strong>Rookie Mistake — Wrong Blade for the Material</strong>Putting a masonry diamond blade on metal will shatter at 5,000 RPM and send shrapnel into your femoral. Putting an abrasive on concrete glazes it useless in seconds. CHECK THE BLADE BEFORE EVERY CUT. The blade is labeled — read it. If you don't know, ASK before pulling the trigger.</div></div>
       </div>
     </div>
