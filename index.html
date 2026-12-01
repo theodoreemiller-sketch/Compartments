@@ -24693,5 +24693,100 @@ rigSearch('mp62-search', 'mp62-guide');
   </div>
 </footer>
 
+<style id="mobile-fixes-20261201">
+/* ══ MOBILE LAYOUT FIXES — pass 1 (2026-12-01) ══
+   Users on phones saw half a screen + a vertical split: a few elements wider
+   than the phone pushed the whole page to ~607px wide on a 390px screen, and
+   the floating ☰ compartment-menu button got pushed off-screen with it. */
+
+/* 1. Grid children may shrink below their content width, and tables inside
+      entry blocks (E60/E63 Rear Hose Bay Summary) scroll sideways inside
+      their own box instead of stretching the page. */
+.entry-grid > * { min-width: 0; }
+.entry-block table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+/* 2. Guide toolbars (BT62: badge + "Shift Rig Check" button) wrap onto a
+      second line instead of running off the right edge. */
+.toolbar-inner { flex-wrap: wrap; }
+.toolbar-inner a { white-space: normal; }
+
+/* 3. (☰ button) — fixed by 1 + 2: once nothing is wider than the screen,
+      position:fixed right:20px lands on-screen again. */
+
+/* 4. Safety net: clip any future stray overflow on BOTH html and body.
+      'clip' (not 'hidden') so sticky nav/toolbars keep working. */
+html, body { overflow-x: clip; }
+</style>
+<style id="mobile-fixes-20261201-pass2">
+/* ══ MOBILE LAYOUT FIXES — pass 2 (2026-12-01) ══
+   Phones/tablets only (≤900px). Desktop layout is untouched. */
+@media (max-width: 900px) {
+
+  /* 8. Top menu → grid. Was one 52px-tall row: on phones the links wrapped
+        but the fixed height clipped every row after the first, so most
+        vehicles were unreachable. Now every vehicle is visible as a tile.
+        The menu scrolls away with the page instead of staying pinned
+        (a pinned 7-row menu would eat a third of the screen). */
+  .site-nav {
+    position: relative !important;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 6px !important;
+    height: auto !important;
+    overflow: visible !important;
+    padding: 8px 10px 10px !important;
+  }
+  .site-nav .nav-sep { display: none !important; }
+  .site-nav .nav-brand {
+    display: flex; align-items: center; min-height: 44px;
+    border-right: none; margin: 0; padding: 0 4px;
+  }
+  .site-nav a.nav-link {
+    height: auto !important; min-height: 44px;
+    padding: 6px 10px !important;
+    font-size: 12.5px !important; letter-spacing: 0.05em;
+    white-space: normal;
+    border: 1px solid #2a3050; border-bottom-width: 1px; border-radius: 6px;
+    background: #11141d; color: #b8bdd0;
+  }
+
+  /* Guide search toolbars were pinned 52px down to sit under the pinned
+     menu; with the menu no longer pinned they pin to the very top. */
+  [style*="position:sticky; top:52px"],
+  .bt62-scope .bt62-toolbar { top: 0 !important; }
+
+  /* 6. Tap targets ≥ 44px (was 28px toggles, ~20px text links). */
+  .toggle-btn { width: 36px !important; height: 36px !important; font-size: 16px !important; }
+  .back-link, .back-top, .div-back, .div-doc-link, .sq61-pics-btn {
+    display: inline-flex; align-items: center; min-height: 44px; padding-top: 6px; padding-bottom: 6px;
+  }
+  .back-link { display: flex; justify-content: flex-end; }
+  .guide-section-divider button, .div-label button, .comp-section > button { min-height: 44px; }
+  .rig-hero-caption a, .compartment-photo-caption a, .home-contact a { display: inline-block; padding: 8px 0; }
+  [id$="-sidebar"] .nav-link { padding-top: 12px !important; padding-bottom: 12px !important; }
+}
+
+/* BT62 pinned toolbar: keep it to two compact rows on phones
+   (search on row 1, badge + Shift Rig Check side by side on row 2). */
+@media (max-width: 640px) {
+  #bt62-toolbar { padding: 8px 12px !important; }
+  #bt62-toolbar .toolbar-inner { gap: 8px !important; }
+  #bt62-toolbar .search-input { flex: 1 1 100% !important; margin: 0 !important; }
+  #bt62-toolbar .vehicle-badge { margin: 0 !important; }
+  #bt62-toolbar .toolbar-inner a { padding: 6px 12px !important; margin: 0 !important; }
+}
+
+/* 7. Minimum readable text on phones: nothing under 12.5px for the labels,
+      AKA lines, photo captions and badges that were 10–11.5px. */
+@media (max-width: 640px) {
+  .card-aka, .compartment-photo-caption, .compartment-photo-caption strong,
+  .rig-hero-caption, .sub, .div-sub, .section-sub, .section-label, .item-count,
+  .guide-meta-stat, .guide-card-label, .guide-card-cta, .sq61-pics-btn,
+  .scba-callout .label, .scba-badge, .bt62-missing, .bt62-container-note,
+  .entry-label, .entry-label .icon, .nav-section-label, .card-body th {
+    font-size: 12.5px !important;
+  }
+}
+</style>
 </body>
 </html>
