@@ -756,6 +756,53 @@ def get_added_items(vehicle: str, new_doc_text: str) -> dict:
     return added_by_comp
 
 
+def get_doc_changes(vehicle: str, new_doc_text: str) -> dict:
+    """
+    (Added 2026-12-01 at Ted's request: the digest email must report EVERY
+    change to a doc, not just brand-new items.) Same baseline comparison as
+    get_added_items(), but returns all item-level changes per compartment as
+    ready-to-print lines:
+        {compartment: ["Added: x", "Removed: y", "Changed: old -> new", ...]}
+    A removed item and an added item in the same compartment that are
+    similar (difflib ratio >= 0.5, or one text contains the other, e.g. "Rit Pack" -> "Rit Pack with flash
+    light...", or "Suppressall Fs2- Max (missing)" -> "1 Suppressall Fs2- Max")
+    are paired into one "Changed:" line. Call BEFORE save_snapshot().
+    Returns {} if there's no saved snapshot for this vehicle yet.
+    """
+    import difflib
+    snapshots = _load_snapshots()
+    if vehicle not in snapshots:
+        return {}
+    old_comps = snapshots[vehicle]["compartments"]
+    new_comps = parse_doc_compartments(new_doc_text)
+    out = {}
+    for comp in sorted(set(list(old_comps) + list(new_comps))):
+        if comp == "__preamble__":
+            continue
+        old_set = set(old_comps.get(comp, []))
+        new_set = set(new_comps.get(comp, []))
+        added = sorted(new_set - old_set)
+        removed = sorted(old_set - new_set)
+        lines = []
+        for r in list(removed):
+            best, score = None, 0.0
+            for a in added:
+                rl, al = r.lower().strip(), a.lower().strip()
+                sc = difflib.SequenceMatcher(None, rl, al).ratio()
+                if rl in al or al in rl:  # e.g. "Rit Pack" -> "Rit Pack with flash light..."
+                    sc = max(sc, 0.9)
+                if sc > score:
+                    best, score = a, sc
+            if best is not None and score >= 0.5:
+                lines.append(f"Changed: {r} -> {best}")
+                added.remove(best)
+                removed.remove(r)
+        lines = [f"Added: {a}" for a in added] + lines + [f"Removed: {r}" for r in removed]
+        if lines:
+            out[comp] = lines
+    return out
+
+
 def record_change(vehicle: str, added_by_comp: dict) -> None:
     """
     Merge one vehicle's added items into changes_today.json. No-op if

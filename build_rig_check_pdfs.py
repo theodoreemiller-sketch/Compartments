@@ -1043,7 +1043,7 @@ VEHICLES['u62'] = {
             "Flat Head Axe",
             "Umbrella",
             "Clip Board (Truck Bed)",
-            "Suppressall FS2-MAX (Currently Missing)",
+            "Suppressall FS2-MAX",
         ]),
         ("Black Square Bag — Dashboard Commander", [
             "IC Vest",
@@ -1318,6 +1318,7 @@ VEHICLES['t62'] = {
             "25' of 5\" LDH",
             "Duct Tape",
             "Caution Tape",
+            "4 Spanner Wrenches",
         ]),
         ("Cross Lays", [
             "Center Crosslay — 1¾\" 200' w/Fog Nozzle (Preconnected)",
@@ -1352,7 +1353,7 @@ VEHICLES['t62'] = {
         ]),
         ("Driver Side Rear Compartment — SCBAs", [
             "3 SCBAs",
-            "RIT Pack",
+            "RIT Pack (Flashlight, Wire Cutter, 200' Webbing)",
             "RASP Rope Line",
         ]),
         ("Driver Side Rear Compartment — Generator", [
