@@ -1117,7 +1117,7 @@
     }
   },
   "Tower 62": {
-    "saved_at": "2026-12-01T13:48:09.988755+00:00",
+    "saved_at": "2026-12-07T23:26:02.565172+00:00",
     "compartments": {
       "Tower 62": [
         "2000gpm pump",
@@ -1187,7 +1187,7 @@
         "10\u2019 Folding Ladder",
         "12\u2019 Folding Ladder",
         "5 New York Hooks",
-        "2 Dry Wall Hooks"
+        "2 Dry Wall Hooks 6\u2019 and 8\u2019"
       ],
       "Officers Side Rear Compartment": [
         "Road sand",
@@ -1216,6 +1216,7 @@
         "Fire Maul (SLedge Hammer with wedge on other side)",
         "Pig Axe (Flat head with pick on other side)",
         "Pry Bar",
+        "One pry bar missing even though listed in compartment",
         "Long Pry Bar",
         "Large Bolt Cutters",
         "Large Light for on Scene lighting"
@@ -1236,12 +1237,16 @@
       ],
       "Inside Cab Compartment": [
         "Caution Tape",
-        "Spare Batteries",
+        "Spare Batteries (4 dewalt charger plus batteries and 4 Akron chargers with 3 batteries)",
         "Water Bottles",
         "AED",
         "Clear Plastic Box (Extra Sterile Gloves, N95, Eye Protection, gowns, Bio Bags )",
-        "Extra SCBA mask size M",
-        "TIC in Officers Seat"
+        "2 SCBA mask size M",
+        "TIC in Officers Seat",
+        "Yellow bags and blue plastic with small rope",
+        "Hot stick",
+        "4-Gas CO Meter (O\u2082, CO, H\u2082S, Combustible Gas)",
+        "Gas Trac (Methane Meter) natural gas"
       ],
       "Top Of Tower": [
         "New York Hook",
