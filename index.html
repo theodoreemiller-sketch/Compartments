@@ -3828,6 +3828,19 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
   }
   #access-gate-notify:hover { background: rgba(245,166,35,0.1); border-color: #f5a623; }
   body.gate-locked { overflow: hidden; }
+  .gate-fields { display:flex; gap:0.75rem; margin:0 0 0.5rem; }
+  .gate-field { display:flex; flex-direction:column; gap:0.35rem; text-align:left; }
+  .gate-field-last { flex:1 1 auto; min-width:0; }
+  .gate-field-init { flex:0 0 6.5rem; }
+  .gate-field span { font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:#D4A017; }
+  .gate-field input { width:100%; box-sizing:border-box; font-family:'JetBrains Mono',monospace; font-size:1.05rem; letter-spacing:0.08em; text-transform:uppercase; padding:0.7rem 0.8rem; background:#0f1117; color:#fff; border:2px solid #2a3050; border-radius:6px; outline:none; }
+  .gate-field-init input { text-align:center; }
+  .gate-field input:focus { border-color:#f5a623; }
+  .gate-msg { min-height:1.4em; margin:0.25rem 0 0.75rem; font-family:'IBM Plex Sans',sans-serif; font-size:0.9rem; color:#e74c3c; font-weight:600; text-align:left; }
+  .gate-logged-note { margin:1rem 0 0; font-family:'IBM Plex Sans',sans-serif; font-size:0.8rem; color:#8a93ad; text-align:center; }
+  #gate-toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(20px); z-index:100000; max-width:calc(100% - 2rem); background:#151925; color:#fff; border:1px solid #2a3050; border-left:4px solid #2ecc71; border-radius:8px; padding:0.8rem 1.1rem; font-family:'JetBrains Mono',monospace; font-size:0.82rem; letter-spacing:0.04em; box-shadow:0 10px 30px rgba(0,0,0,.5); opacity:0; transition:opacity .3s, transform .3s; pointer-events:none; }
+  #gate-toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+  @media (max-width:420px){ .gate-fields { flex-direction:column; } .gate-field-init { flex:1 1 auto; } }
   #u61-guide .compartment-photo { margin: 0 0 1.5rem; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); box-shadow: 0 4px 14px rgba(0,0,0,.35); }
   #u61-guide .compartment-photo img { display: block; width: 100%; height: auto; max-height: 400px; object-fit: contain; background: var(--surface); }
   #u61-guide .compartment-photo-caption { padding: 8px 14px; font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:0.05em; color: var(--text-muted); background: var(--surface2); border-top: 1px solid var(--border); }
@@ -3948,52 +3961,7 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
 </style>
 </head>
 <body>
-<!-- ═══════ ENTRY GATE: JENNY'S NUMBER ═══════ -->
-<style>
-  #jenny-gate { position:fixed; inset:0; z-index:2147483647; background:#0a0c12; display:flex; align-items:center; justify-content:center; padding:1.5rem; }
-  #jenny-gate .jg-box { width:100%; max-width:420px; background:#151925; border:2px solid #2a3050; border-top:4px solid #f5a623; border-radius:10px; padding:2rem 1.75rem; text-align:center; box-shadow:0 20px 60px rgba(0,0,0,.6); }
-  #jenny-gate .jg-kicker { font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:3px; color:#D4A017; text-transform:uppercase; margin-bottom:.5rem; }
-  #jenny-gate h2 { font-family:'Oswald',sans-serif; font-weight:700; font-size:1.8rem; color:#f5a623; letter-spacing:.06em; text-transform:uppercase; margin-bottom:1.25rem; line-height:1.2; }
-  #jenny-gate input { width:100%; font-family:'JetBrains Mono',monospace; font-size:1.4rem; letter-spacing:4px; text-align:center; padding:.7rem; background:#0f1117; color:#fff; border:2px solid #2a3050; border-radius:6px; outline:none; }
-  #jenny-gate input:focus { border-color:#f5a623; }
-  #jenny-gate button { margin-top:1rem; width:100%; font-family:'Oswald',sans-serif; font-weight:600; font-size:1.1rem; letter-spacing:.12em; text-transform:uppercase; padding:.7rem; background:#c0392b; color:#fff; border:none; border-radius:6px; cursor:pointer; }
-  #jenny-gate button:hover { background:#e74c3c; }
-  #jenny-gate .jg-msg { min-height:1.5em; margin-top:.85rem; font-family:'IBM Plex Sans',sans-serif; color:#e74c3c; font-weight:600; }
-  #jenny-gate.jg-shake .jg-box { animation:jgShake .4s; }
-  @keyframes jgShake { 0%,100%{transform:translateX(0)} 20%,60%{transform:translateX(-10px)} 40%,80%{transform:translateX(10px)} }
-  html.jg-locked, html.jg-locked body { overflow:hidden !important; }
-</style>
-<div id="jenny-gate" role="dialog" aria-modal="true" aria-labelledby="jg-title">
-  <form class="jg-box" id="jg-form" autocomplete="off">
-    <div class="jg-kicker">🔒 Before You Enter</div>
-    <h2 id="jg-title">What is Jenny's number?</h2>
-    <input id="jg-input" type="text" inputmode="numeric" maxlength="12" placeholder="###-####" aria-label="Jenny's number" autofocus>
-    <button type="submit">Enter</button>
-    <div class="jg-msg" id="jg-msg" aria-live="polite"></div>
-  </form>
-</div>
-<script>
-(function(){
-  var gate=document.getElementById('jenny-gate');
-  function unlock(){ gate.remove(); document.documentElement.classList.remove('jg-locked'); }
-  try { if (sessionStorage.getItem('jennyOK')==='1') { unlock(); return; } } catch(e){}
-  document.documentElement.classList.add('jg-locked');
-  var input=document.getElementById('jg-input'), msg=document.getElementById('jg-msg');
-  setTimeout(function(){ input.focus(); },50);
-  document.getElementById('jg-form').addEventListener('submit',function(e){
-    e.preventDefault();
-    if (input.value.replace(/\D/g,'')==='8675309') {
-      try { sessionStorage.setItem('jennyOK','1'); } catch(e){}
-      unlock();
-    } else {
-      msg.textContent='Wrong number. Try again, probie.';
-      gate.classList.remove('jg-shake'); void gate.offsetWidth; gate.classList.add('jg-shake');
-      input.select();
-    }
-  });
-})();
-</script>
-<!-- ═══════ END ENTRY GATE ═══════ -->
+
 
 
 <div id="access-gate">
@@ -4007,22 +3975,85 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
         <p>If an item is missing, add <strong>(missing)</strong> next to the item.</p>
         <p class="gate-warn">If you do not contribute to this guide to keep it up to date, you may be blocked from using it.</p>
       </div>
-      <button id="access-gate-agree" type="button">Agree — Enter Study Guide</button>
+      <form id="access-gate-form" autocomplete="off" novalidate>
+        <div class="gate-fields">
+          <label class="gate-field gate-field-last"><span>Last Name</span>
+            <input id="gate-last" type="text" maxlength="30" autocapitalize="characters" spellcheck="false" placeholder="LAST NAME"></label>
+          <label class="gate-field gate-field-init"><span>First Initial</span>
+            <input id="gate-init" type="text" maxlength="1" autocapitalize="characters" spellcheck="false" placeholder="F"></label>
+        </div>
+        <div class="gate-msg" id="gate-msg" aria-live="polite"></div>
+        <button id="access-gate-agree" type="submit">Agree — Enter Study Guide</button>
+      </form>
       <a id="access-gate-notify" href="https://docs.google.com/spreadsheets/d/1FnMR0T9leNfKqgSfGhgS7gW4kulQWX8b_ydJTpoGaJ0/edit?usp=sharing" target="_blank" rel="noopener">🔔 Notify Me of Changes</a>
+      <p class="gate-logged-note">🔒 Your last name, first initial, and the date/time you enter are logged.</p>
     </div>
   </div>
 </div>
+<div id="gate-toast" role="status" aria-live="polite"></div>
 <script>
 (function () {
-  // Gate re-appears on every page load/visit — no persistence, by design.
+  // Agreement + sign-in gate. Shown once per browser session (sessionStorage).
+  // Logs LAST NAME + FIRST INITIAL to a Google Sheet via an Apps Script web app
+  // (see login_logger.gs). The Sheet records the time in Central time on Google's server.
+  // If logging fails for any reason, the user still gets in.
+  var LOG_URL = 'https://script.google.com/macros/s/AKfycbyrOwx--kKyp9hlPkKPbFzjL99qARkhziZxWItrAscRxTAE8H-NeM9-sd3lewWEJ8Vz3A/exec';
+  var SESSION_KEY = 'sgGateOK';
   var gate = document.getElementById('access-gate');
-  var agreeBtn = document.getElementById('access-gate-agree');
+  var form = document.getElementById('access-gate-form');
+  var lastIn = document.getElementById('gate-last');
+  var initIn = document.getElementById('gate-init');
+  var msg = document.getElementById('gate-msg');
+  var toast = document.getElementById('gate-toast');
 
-  document.body.classList.add('gate-locked');
-
-  agreeBtn.addEventListener('click', function () {
+  function enter() {
     gate.style.display = 'none';
     document.body.classList.remove('gate-locked');
+  }
+  try { if (sessionStorage.getItem(SESSION_KEY) === '1') { enter(); return; } } catch (e) {}
+
+  document.body.classList.add('gate-locked');
+  setTimeout(function () { try { lastIn.focus(); } catch (e) {} }, 50);
+
+  function showToast(text) {
+    toast.textContent = text;
+    toast.classList.add('show');
+    setTimeout(function () { toast.classList.remove('show'); }, 5000);
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var last = lastIn.value.trim().replace(/\s+/g, ' ');
+    var init = initIn.value.trim();
+    if (!/^[A-Za-z][A-Za-z' -]{1,29}$/.test(last)) {
+      msg.textContent = 'Enter your last name.'; lastIn.focus(); return;
+    }
+    if (!/^[A-Za-z]$/.test(init)) {
+      msg.textContent = 'Enter your first initial.'; initIn.focus(); return;
+    }
+    msg.textContent = '';
+    last = last.toUpperCase(); init = init.toUpperCase();
+
+    var when = '';
+    try {
+      when = new Date().toLocaleString('en-US', { timeZone: 'America/Chicago',
+        month: 'numeric', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' CT';
+    } catch (e) {}
+
+    // Fire-and-forget log. Never blocks entry.
+    try {
+      if (LOG_URL.indexOf('https://') === 0 && window.fetch) {
+        var body = new URLSearchParams();
+        body.append('last', last);
+        body.append('init', init);
+        fetch(LOG_URL, { method: 'POST', mode: 'no-cors', keepalive: true, body: body })
+          .catch(function () {});
+      }
+    } catch (e) {}
+
+    try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (e) {}
+    enter();
+    showToast('✓ Login logged: ' + last + ' ' + init + (when ? ' · ' + when : ''));
   });
 })();
 </script>
@@ -4155,7 +4186,7 @@ window.rigSearch = function(searchInputId, guideId) {
 <section id="home">
   <div class="home-dept">Glen Ellyn Fire Department · Probationary Training</div>
   <div class="home-title">UNOFFICIAL<br>APPARATUS<br><span>STUDY GUIDES</span></div>
-  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/1/2026</div>
+  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/7/2026</div>
   <p class="home-disclaimer" style="background:#7a0c0c; color:#fff; border:3px solid #D9291A; padding:18px 22px; border-radius:8px; font-size:18px; line-height:1.5; font-weight:700; text-align:center; max-width:900px; margin:18px auto;"><strong>"This document is not the source of truth and may contain inaccuracies, nothing can replace going over each compartment with a Fire Fighter or Officer. This guide is meant to help you understand and maintain the knowledge either before or after those meetings"</strong></p>
   <p class="home-sub">Eleven apparatus study guides. Every tool. Every shelf. Every location — explained the way a mentor would explain it, not the way a manual would.</p>
   <p class="home-contact" style="font-family:'JetBrains Mono',monospace; font-size:0.85rem; color:#d8dce8; text-align:center; margin:1.2rem auto 0; max-width:560px;">For errors contact — <a href="mailto:TMiller@glenellynfire.org" style="color:#f5a623; text-decoration:none; border-bottom:1px solid #f5a623;">TMiller@glenellynfire.org</a></p>
