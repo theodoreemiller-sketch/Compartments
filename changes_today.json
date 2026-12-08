@@ -1,18 +1,10 @@
 {
-  "Tower 62": {
-    "Inside Cab Compartment": [
-      "Added: 4-Gas CO Meter (O\u2082, CO, H\u2082S, Combustible Gas)",
-      "Added: Gas Trac (Methane Meter) natural gas",
-      "Added: Hot stick",
-      "Added: Yellow bags and blue plastic with small rope",
-      "Changed: Extra SCBA mask size M -> 2 SCBA mask size M",
-      "Changed: Spare Batteries -> Spare Batteries (4 dewalt charger plus batteries and 4 Akron chargers with 3 batteries)"
+  "SCBA": {
+    "Document Header": [
+      "Added note: Heads Up - this document is from December 2025 and equipment details might change; always double-check with your instructor about the SCBA you're using"
     ],
-    "Officers Side Front Middle Compartment": [
-      "Added note: One pry bar missing (listed in this compartment but not on the rig)"
-    ],
-    "Rear Engine Compartment": [
-      "Changed: 2 Dry Wall Hooks -> 2 Dry Wall Hooks 6\u2019 and 8\u2019"
+    "Helpful Videos": [
+      "Added: Helpful videos section with 3 YouTube links (youtu.be/kZHR72XA2hk, youtu.be/QjJq8oKVtBs, youtu.be/HdqZMrhMmdc)"
     ]
   }
 }

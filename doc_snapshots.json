@@ -1066,53 +1066,20 @@
     }
   },
   "SCBA": {
-    "saved_at": "2026-05-24T20:58:08.524702+00:00",
+    "saved_at": "2026-12-08T14:06:58.913770+00:00",
     "compartments": {
-      "Harness and Frame Assembly": [
-        "Speaker",
-        "Bleeder /bypass valve",
-        "Side handle of harness, holds 500 lbs, top handle holds 1000",
-        "Battery - when replaced it does a system check - shut down with green buttons, 6 hours to recharge",
-        "Waist belt buckle, also contains tool for opening battery holder",
-        "High pressure hose 4500psi",
-        "Manual switch to turn pass off and double click turns the ICM/PASS off",
-        "Digital air pressure display and battery levels",
-        "Analog air pressure gauge",
-        "Second stage regulator",
-        "Red Button turns PASS on manually"
-      ],
-      "Cylinder": [
-        "Aluminum tank, covered in carbon fiber, and epoxy resin, filled to 4800 pounds initially once cooled it should be at 4500",
-        "High pressure hose going to splitter",
-        "High pressure release valve will blow at 5600 PSI per MSA specs",
-        "Cylinder valve coupling nut",
-        "Pressure gauge",
-        "URC - Universal RIT connector",
-        "Burst Disc 7000 PSI per MSA specs",
-        "PASS alarm lights AKA Buddy lights",
-        "Air valve on/off",
-        "Bells - powered by air left in tank",
-        "Hydrostatic test date is every 5 years",
-        "Piezo Emitters provide the alarm sound"
-      ],
-      "Buddy Breather": [
+      "**Heads Up:** This document is from December 2025, and details of this equipment might change,  always double-check with your instructor about the SCBA you're using.": [
         "Male and female ends",
         "Proprietary to the maker and model",
         "Can daisy chain multiple",
-        "The air used comes from the tank with highest pressure",
-        "The connection provides only 110psi",
-        "3ft (39 inch) long hose"
-      ],
-      "RIT Pack": [
+        "The air used comes from the tank with highest pressure. It does not top up the lower pressure of the one tank",
+        "The connection provides only 110psi which is too low to fill a tank",
+        "3ft (39 inch) long hose once connected gives you 6+ feet",
         "Universal connection",
         "Can be used to top up someones air tank",
         "The RIT tank we use is at 6000 PSI",
-        "The RIT pack contains face piece size medium if needed",
+        "The RIT pack contains (if needed) face piece size medium but only use if face piece is cracked or damaged",
         "Pressure at 6000psi will partially fill a tank"
-      ],
-      "Alarms": [
-        "PASS alarm",
-        "Bells alarm at 1500 psi"
       ]
     }
   },
