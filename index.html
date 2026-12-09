@@ -23312,6 +23312,7 @@ rigSearch('sq61-search', 'sq61-guide');
 #mp62-guide .callout-tip { background:#E8EEF8; border:1px solid #3A5AA0; border-left:4px solid #3A5AA0; color:#1A2A4A !important; }
 #mp62-guide .callout-tip .callout-content strong { color:#1A3A7A !important; }
 #mp62-guide .callout-safe { background:#E8F4E8; border:1px solid #1A6B2A; border-left:4px solid #1A6B2A; color:#1A3A1A !important; }
+#mp62-guide .callout.youtube { display:block; border-radius:5px; padding:0.9rem 1.1rem; color:#E8D8D8; }
 #mp62-guide .callout-safe .callout-content strong { color:#0F4218 !important; }
 #mp62-guide .search-hidden { display:none !important; }
 @media (max-width:900px) {
@@ -23352,7 +23353,7 @@ rigSearch('sq61-search', 'sq61-guide');
   <div class="nav-section-label">Patient Compartment — The Box</div>
   <a class="nav-link" href="#mp62-boxgeneral">Front Lower Cabinet</a>
   <a class="nav-link" href="#mp62-ivmeds">Front Cabinet — IV &amp; Meds</a>
-  <a class="nav-link" href="#mp62-airway">DS Front Cabinet — Airway</a>
+  <a class="nav-link" href="#mp62-airway">DS Front Interior Cabinet — Airway</a>
   <a class="nav-link" href="#mp62-trauma">DS Rear Upper Cabinet — Trauma</a>
   <a class="nav-link" href="#mp62-os-upper">OS Upper Cabinet — Packs &amp; Slings</a>
   <a class="nav-link" href="#mp62-right-bench">OS Double Bench</a>
@@ -23365,8 +23366,8 @@ rigSearch('sq61-search', 'sq61-guide');
 </nav>
 <main id="mp62-main" style="flex:1; padding:32px 48px; max-width:calc(1400px - 280px); overflow-x:hidden;">
   <div class="rig-hero-photo">
-    <img src="images/medic62/mp62-cover.jpg" width="825" height="1100" alt="Medic 62 driver's side front compartment, as photographed in quarters" loading="lazy">
-    <div class="rig-hero-caption">📷 Medic 62, as photographed in quarters. Full photo set: <a href="https://docs.google.com/document/d/1VxU_in1INBJtpRlOhfvu2LqmlTuTsnZP4DU_vXzQCxE/edit?usp=sharing" target="_blank" rel="noopener" style="color:var(--accent);">view the source doc →</a></div>
+    <img src="images/medic62/mp62-cover.jpg" width="1204" height="498" alt="Medic 62, full driver's side view of the Glen Ellyn Paramedics ambulance parked outside quarters" loading="lazy">
+    <div class="rig-hero-caption">📷 Medic 62, driver's side, outside quarters. Full photo set: <a href="https://docs.google.com/document/d/1VxU_in1INBJtpRlOhfvu2LqmlTuTsnZP4DU_vXzQCxE/edit?usp=sharing" target="_blank" rel="noopener" style="color:var(--accent);">view the source doc →</a></div>
   </div>
   <div class="photo-lightbox" id="mp62-lightbox" onclick="mp62CloseLightbox()">
     <button type="button" class="photo-lightbox-close" onclick="event.stopPropagation(); mp62CloseLightbox();">✕ Close</button>
@@ -23482,6 +23483,9 @@ rigSearch('sq61-search', 'sq61-guide');
         </div>
         <div class="callout callout-danger"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Skipping the Straps "Because It's Just One Flight"</strong>A patient who slumps, seizes, or simply loses balance mid-stairwell with no straps on goes down the stairs, not you. Strap every patient, every trip, no exceptions — even the guy who swears he can "just hold on."</div></div>
         <div class="callout callout-warn"><span class="callout-icon">🗣️</span><div class="callout-content"><strong>Communicate Every Step</strong>The rescuer at the bottom calls the count. On tread models, know how your chair's mechanism works before you're on the stairs with a 200-lb patient — not while you're on them.</div></div>
+        <div class="callout youtube">
+          <div class="callout-title">▶ WATCH IT IN ACTION</div>
+          <a href="https://youtu.be/RmyUVKpBJQY" target="_blank" rel="noopener">Watch on YouTube: "How to Operate the Stairchair (EMT Skill)" by Chicago EMT Training</a>. Then pull the chair out of this compartment and run through it with your partner before you ever need it on a real stairwell.</div>
       </div>
     </div>
 
@@ -23507,11 +23511,14 @@ rigSearch('sq61-search', 'sq61-guide');
   <section class="comp-section" id="mp62-middle">
     <div class="section-header">
       <div class="section-icon">🎒</div>
-      <div><h2>Driver's Side Middle Cabinet</h2><div class="sub">Hydrant Bag · Kevlar Vests · Throw Rope · Halligan · Axe · 2 PFDs · Water · Fire Wipes · Inflatable Splints · WD-40</div></div>
+      <div><h2>Driver's Side Middle Cabinet</h2><div class="sub">Hydrant Bag · Kevlar Vests · Throw Rope · Halligan · Axe · 2 PFDs · Water · Fire Wipes · FASPLINT Vacuum Splints · WD-40</div></div>
     </div>
   <div class="compartment-photo">
-    <img src="images/medic62/mp62-middle.jpg" width="825" height="1100" alt="Medic 62 driver's side middle cabinet, as installed" loading="lazy">
+    <img src="images/medic62/mp62-middle.jpg" width="1100" height="825" alt="Medic 62 driver's side middle cabinet, as installed: PFDs and water crate on the top shelf, bags, Halligan and axe on the floor" loading="lazy">
     <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Driver's side middle cabinet, as installed</div>
+  </div>
+  <div class="photo-thumb-grid">
+    <button type="button" class="photo-thumb" onclick="mp62OpenLightbox('images/medic62/thumbs/mp62-middle-t01.jpg')"><img src="images/medic62/thumbs/mp62-middle-t01.jpg" width="600" height="800" alt="Hartwell Medical FASPLINT vacuum splint bag from the driver's side middle cabinet" loading="lazy"></button>
   </div>
 
 
@@ -23633,17 +23640,25 @@ rigSearch('sq61-search', 'sq61-guide');
       </div>
     </div>
 
-    <!-- INFLATABLE SPLINTS -->
+    <!-- FASPLINT VACUUM SPLINTS -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Inflatable Splints</div><span class="card-aka">AKA: Air splints, pneumatic splints</span></div>
+        <div><div class="card-title">FASPLINT Vacuum Splints</div><span class="card-aka">AKA: Vacuum splints, bead splints, "the FASPLINT," "the blue bag." Older inventories list them as "inflatable splints," but they aren't.</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Clear plastic splints that slide over an injured arm or leg and are inflated by mouth or pump to hold the limb still. You can see the limb through them, and they put gentle even pressure on the injury.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The blue Hartwell Medical bag holds FASPLINT vacuum splints. Get this straight first: this is the opposite of an air splint. You don't blow it up. Each splint is an orange vinyl pillow loosely filled with little foam beads. While there's air inside, it's soft and floppy, and you can mold it around any shape: a bent elbow, a twisted ankle, a knee that won't straighten. Then you pull the air out with a pump, the beads lock together, and the splint goes rigid in exactly the shape you formed it.</p><p>That's why it's good for fractures and dislocations you can't straighten. You splint the limb the way you found it instead of forcing it to fit a board. And because it holds the limb by its shape and not by squeezing it, it doesn't choke off circulation the way a tight wrap or an overinflated air splint can. "Semi-disposable" means it's cheap enough to send with the patient or toss when it's trashed, but it can be reused while it still holds a vacuum.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>The splint:</strong> Orange vinyl filled with polystyrene beads. It comes in small, medium and large. Pick the size that covers the joint above and the joint below the injury.</li><li><strong>Valve:</strong> A push-pull plunger. Pull the right-angle extension tube out to open it, push the stem in to close it. It's non-magnetic, so the splint can stay on for X-ray and MRI.</li><li><strong>Right-angle extension tube:</strong> Where the pump hose connects. The tapered pump tip goes in here.</li><li><strong>Pump:</strong> The FASPLINT hand pump rides in the blue bag with the splints. It pulls the air out. A portable suction unit works too if the pump goes missing or breaks. Without a vacuum source, this splint is just a beanbag.</li><li><strong>Fastening:</strong> Tape or Kling holds the rigid splint in place. Know where you'll grab it before you need it.</li><li><strong>Carry case:</strong> The blue Hartwell bag. Splints and pump are together in one grab, so you can find them fast in this cabinet. When you put it back, make sure the pump went back in too.</li></ul></div>
+          <div class="entry-block full"><div class="entry-label"><span class="icon">🛠️</span>How it goes on</div><ol><li><strong>Prep:</strong> ABCs first. A splint never comes before the airway. Get the pump out of the blue bag and have your tape or Kling ready.</li><li><strong>Check, then wrap:</strong> Check distal pulse, cap refill, movement and feeling below the injury. Your partner holds the limb still while you wrap the splint around it, covering the joints above and below.</li><li><strong>Open and pull the air:</strong> Pull the valve open, seat the pump tip in the extension tube, and pump until the splint is hard around the limb.</li><li><strong>Close, then disconnect:</strong> Push the valve stem in, then pull the pump off. Feel the splint. If it's soft, pump again and make sure the valve is fully closed.</li><li><strong>Recheck and secure:</strong> Check pulse and circulation again, then tape it in place. Keep checking circulation, feeling and splint firmness all the way to the hospital.</li></ol></div>
         </div>
-        <div class="callout callout-warn"><span class="callout-icon">🌡️</span><div class="callout-content"><strong>Watch the Pressure</strong>Too much air cuts off circulation. They also get tighter in heat and looser in the cold. Check pulse, movement and sensation below the splint before and after it goes on, and again during transport.</div></div>
+        <div class="callout callout-danger"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Treating It Like an Air Splint</strong>A probie grabs the blue bag, sees a valve, and tries to blow it up. Wrong direction. Air in means soft, air out means rigid. If you don't understand that, you'll hand the patient a pillow and call it a splint.</div></div>
+        <div class="callout callout-danger"><span class="callout-icon">✂️</span><div class="callout-content"><strong>Rookie Mistake — Letting Somebody Cut It Off</strong>Do not cut a FASPLINT off. Take the tape or Kling off first, then open the valve so air goes back in and the splint goes soft. Then slide it off. Tell the ER staff that's how it comes off before somebody reaches for trauma shears.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">🔁</span><div class="callout-content"><strong>Close the Valve Before You Pull the Pump</strong>Pull the hose with the valve still open and the air rushes back in. Your rigid splint goes soft in your hands. Stem in first, then disconnect. If it still won't stay hard after you pump it again, it's leaking. Take it off, put on another FASPLINT the same size or bigger, or switch to a different splint. Pull the bad one out of service.</div></div>
+        <div class="callout callout-tip"><span class="callout-icon">🔍</span><div class="callout-content"><strong>Check It at Rig Check and After Every Use</strong>Open the blue bag at the start of each shift and make sure the splints are there and the pump is there and working. Check them again before a used splint goes back in the bag. If one won't hold a vacuum, it's out of service until it's fixed or replaced.</div></div>
+        <div class="callout youtube">
+          <div class="callout-title">▶ WATCH IT IN ACTION</div>
+          <a href="https://www.youtube.com/watch?v=YlUipVGcF_w" target="_blank" rel="noopener">Watch on YouTube: "FASPLINT Demonstration" by Hartwell Medical</a>. This is from the company that makes these splints. Watch it, then open the blue bag on shift and put one on your partner's arm, pump and all.</div>
       </div>
     </div>
 
@@ -24032,15 +24047,15 @@ rigSearch('sq61-search', 'sq61-guide');
 
   </section>
 
-  <!-- ══════════════ DRIVER'S SIDE FRONT CABINET (AIRWAY) ══════════════ -->
+  <!-- ══════════════ DRIVER'S SIDE FRONT INTERIOR CABINET (AIRWAY) ══════════════ -->
   <section class="comp-section" id="mp62-airway">
     <div class="section-header">
       <div class="section-icon">🫁</div>
-      <div><h2>Driver's Side Front Cabinet (Airway)</h2><div class="sub">CPAP · NRB · Capnography · Airway Adjuncts · BVM · ET Tubes · I-Gel · Nebulizer · Nasal Cannula · Cric Kit</div></div>
+      <div><h2>Driver's Side Front Interior Cabinet</h2><div class="sub">CPAP · NRB · Capnography · Airway Adjuncts · BVM · ET Tubes · I-Gel · Nebulizer · Nasal Cannula · Cric Kit</div></div>
     </div>
   <div class="compartment-photo">
-    <img src="images/medic62/mp62-airway.jpg" width="1100" height="825" alt="Medic 62 driver's side front cabinet (airway), as installed" loading="lazy">
-    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Driver's side front cabinet (airway), as installed</div>
+    <img src="images/medic62/mp62-airway.jpg" width="1100" height="825" alt="Medic 62 driver's side front interior cabinet (airway), as installed" loading="lazy">
+    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Driver's side front interior cabinet (airway), as installed</div>
   </div>
 
 
@@ -24191,11 +24206,16 @@ rigSearch('sq61-search', 'sq61-guide');
   <section class="comp-section" id="mp62-trauma">
     <div class="section-header">
       <div class="section-icon">🩹</div>
-      <div><h2>Driver's Side Rear Upper Cabinet</h2><div class="sub">PPE · Tourniquets · Gauze · Tape · Large Gauze · 4x4s · Sterile Trauma Dressing · ACE Bandage · OB Kit · Sterile Water · Fast Clot</div></div>
+      <div><h2>Driver's Side Rear Upper Cabinet</h2><div class="sub">PPE · Tourniquets · Gauze · Tape · Large Gauze · 4x4s · Sterile Trauma Dressing · ACE Bandage · OB Kit · Sterile Saline · Flex-All Splint · Fast Clot</div></div>
     </div>
   <div class="compartment-photo">
-    <img src="images/medic62/mp62-trauma.jpg" width="1100" height="825" alt="Medic 62 trauma supply cabinet, as installed" loading="lazy">
-    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Trauma supply cabinet, as installed</div>
+    <img src="images/medic62/mp62-trauma.jpg" width="1100" height="825" alt="Medic 62 driver's side rear upper cabinet behind sliding clear doors: PPE, tourniquets, 4x4 gauze and tape/dressings bins on the left, large trauma dressings and supplies on the right" loading="lazy">
+    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Driver's side rear upper cabinet (trauma supplies), as installed</div>
+  </div>
+  <div class="photo-thumb-grid">
+    <button type="button" class="photo-thumb" onclick="mp62OpenLightbox('images/medic62/thumbs/mp62-trauma-t01.jpg')"><img src="images/medic62/thumbs/mp62-trauma-t01.jpg" width="600" height="800" alt="Left side close-up: PPE bin on the top shelf, blue bin below labeled Tourniquets, 4x4/Gauze and Tape/Dressings" loading="lazy"></button>
+    <button type="button" class="photo-thumb" onclick="mp62OpenLightbox('images/medic62/thumbs/mp62-trauma-t02.jpg')"><img src="images/medic62/thumbs/mp62-trauma-t02.jpg" width="600" height="800" alt="Dyna-Med obstetrical kit (yellow case) in the driver's side rear upper cabinet" loading="lazy"></button>
+    <button type="button" class="photo-thumb" onclick="mp62OpenLightbox('images/medic62/thumbs/mp62-trauma-t03.jpg')"><img src="images/medic62/thumbs/mp62-trauma-t03.jpg" width="600" height="800" alt="Right side close-up: large trauma dressings on the top shelf, 4x4 gauze, Flex-All splint roll and 1000 mL bottle of 0.9% sodium chloride irrigation below" loading="lazy"></button>
   </div>
 
 
@@ -24258,17 +24278,35 @@ rigSearch('sq61-search', 'sq61-guide');
       </div>
     </div>
 
-    <!-- STERILE WATER -->
+    <!-- STERILE SALINE (IRRIGATION) -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Sterile Water</div><span class="card-aka">AKA: Sterile irrigation water, "sterile H2O"</span></div>
+        <div><div class="card-title">Sterile Saline — 0.9% NaCl Irrigation</div><span class="card-aka">AKA: Normal saline, NS, irrigation saline, "the saline bottle," "pour bottle." Older inventories call it "sterile water," but it isn't.</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Sterile water for rinsing wounds and eyes, cooling burns, and wetting dressings. It's a topical/irrigation supply — not the IV fluid stock in the front cabinet.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A 1000 mL twist-cap bottle of 0.9% sodium chloride for irrigation. That's normal saline, the same salt concentration as the body, in a pour bottle. You use it to flush dirt and debris out of wounds, rinse chemicals or junk out of eyes, wet dressings, and cool burns. Saline is gentler on tissue than plain water because it doesn't make cells swell. That's why it's the go-to rinse.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Twist cap:</strong> Opens without tools. Once it's open, the bottle is no longer sterile.</li><li><strong>Label:</strong> Says "0.9% Sodium Chloride Irrigation" and "Not for Injection." Read both every time.</li><li><strong>Expiration date:</strong> Printed on the label. Check it at rig check.</li><li><strong>Graduated bottle:</strong> The side markings tell you roughly how much you've poured.</li></ul></div>
         </div>
-        <div class="callout callout-danger"><span class="callout-icon">💧</span><div class="callout-content"><strong>Not for an IV Line</strong>Sterile water and normal saline are not interchangeable. Sterile water is for rinsing and irrigation only — it never goes into a vein. Read the label every time.</div></div>
+        <div class="callout callout-danger"><span class="callout-icon">💉</span><div class="callout-content"><strong>Rookie Mistake — "It's Saline, So It Can Go in the Line"</strong>No. This bottle says Not for Injection, and it means it. Irrigation saline is packaged for pouring on tissue, not for going into a vein. IV fluid comes from the IV fluid stock in the front cabinet, in an IV bag. Same salt, different product. Don't spike a pour bottle, ever.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">🧴</span><div class="callout-content"><strong>Opened Means Used</strong>Once the cap comes off, the bottle isn't sterile anymore. Don't cap a half-used bottle and put it back in the cabinet for the next patient. Use it or toss it, and restock.</div></div>
+      </div>
+    </div>
+
+    <!-- FLEX-ALL SPLINT -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Flex-All Splint</div><span class="card-aka">AKA: Roll splint, malleable splint, foam splint, "SAM splint" (that's a different brand, but people say it anyway)</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A rolled-up strip of thin aluminum sandwiched in orange foam, made by MedSource. Unrolled, it's about 36 inches long and 4 inches wide. Floppy as a flat strip, but bend it into a curve along its length and it gets stiff enough to hold a broken wrist, forearm, ankle or finger still. You can fold it, mold it, and cut it to size with shears. It's light, waterproof, latex-free, and it shows up fine on X-ray, so the hospital can image right through it.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Aluminum core:</strong> What gives it strength once it's curved. Flat, it bends. Curved, it holds.</li><li><strong>Foam padding:</strong> Both sides, so the metal never touches skin.</li><li><strong>The roll:</strong> Comes rolled in a plastic wrap to save space. Unroll and flatten it before you shape it.</li><li><strong>What holds it on:</strong> Not included. Use roller gauze, an ACE bandage or tape from this same cabinet.</li></ul></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Shaping It on the Broken Arm</strong>Don't bend and fit the splint against the injured limb. Every adjustment moves the fracture. Shape it on the patient's good side, or on your own arm, then slide it into place while your partner holds the injured limb still. And put a lengthwise curve in it. A flat Flex-All folds right over and isn't holding anything.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">🩹</span><div class="callout-content"><strong>Check Below the Splint</strong>Check pulse, movement and feeling past the injury before it goes on, after you wrap it, and again en route. If you wrap the ACE so tight the fingers go cold or numb, you made it worse. Loosen it and recheck.</div></div>
       </div>
     </div>
 
@@ -24292,8 +24330,16 @@ rigSearch('sq61-search', 'sq61-guide');
   <section class="comp-section" id="mp62-os-upper">
     <div class="section-header">
       <div class="section-icon">🧊</div>
-      <div><h2>Officer's Side Upper Cabinet</h2><div class="sub">Hot/Cold Packs · Arm Slings</div></div>
+      <div><h2>Officer's Side Upper Cabinet</h2><div class="sub">Hot/Cold Packs · Arm Slings · Triangular Bandages · Aluminum Foil</div></div>
     </div>
+  <div class="compartment-photo">
+    <img src="images/medic62/mp62-os-upper.jpg" width="1100" height="825" alt="Medic 62 officer's side upper cabinet: long overhead cabinet with clear doors above the officer's side seats" loading="lazy">
+    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Officer's side upper cabinet, as installed</div>
+  </div>
+  <div class="photo-thumb-grid">
+    <button type="button" class="photo-thumb" onclick="mp62OpenLightbox('images/medic62/thumbs/mp62-os-upper-t01.jpg')"><img src="images/medic62/thumbs/mp62-os-upper-t01.jpg" width="600" height="800" alt="Boxed canvas arm sling with foam strap, size medium (REF 8023-02), next to a 25 square foot box of aluminum foil, in the officer's side upper cabinet" loading="lazy"></button>
+    <button type="button" class="photo-thumb" onclick="mp62OpenLightbox('images/medic62/thumbs/mp62-os-upper-t02.jpg')"><img src="images/medic62/thumbs/mp62-os-upper-t02.jpg" width="800" height="600" alt="Medline instant hot pack and instant cold pack in the officer's side upper cabinet" loading="lazy"></button>
+  </div>
 
     <!-- ICE/WARM PACKS -->
     <div class="equip-card">
@@ -24306,22 +24352,55 @@ rigSearch('sq61-search', 'sq61-guide');
           <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Single-use chemical activation packs — cold packs for soft tissue injuries, swelling, and heat-related illness cooling; warm packs for hypothermic patients and comfort. Squeeze/flex to activate — no refrigeration or heating required.</p></div>
         </div>
         <div class="callout callout-warn"><span class="callout-icon">🧊</span><div class="callout-content"><strong>Never Direct Skin Contact</strong>Both cold and hot chemical packs can cause tissue damage — frostbite-like injury from cold packs, burns from hot packs — with prolonged direct skin contact. Always wrap in a towel or dressing layer first.</div></div>
+        <div class="callout callout-danger"><span class="callout-icon">👶</span><div class="callout-content"><strong>Rookie Mistake — Hot Pack on a Baby</strong>The Medline hot pack label says it in three languages: DO NOT USE ON INFANTS. A baby's skin is thin and burns fast, and a baby can't pull away or tell you it hurts. To warm a cold newborn: dry them, get the wet blanket off, cover the head, go skin-to-skin with mom, and wrap them, using the foil in this cabinet if you need it. Crank the heat in the box. The hot pack stays in the cabinet.</div></div>
       </div>
     </div>
 
-    <!-- SPLINTS/SLINGS -->
+    <!-- ARM SLINGS -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Arm Slings</div><span class="card-aka">AKA: Triangular bandages, cravats, sling &amp; swathe</span></div>
+        <div><div class="card-title">Arm Slings</div><span class="card-aka">AKA: Canvas sling, shoulder immobilizer, "the boxed sling"</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Fabric slings for supporting an injured arm, shoulder or collarbone in a position of comfort during transport. Add a swathe (a second bandage around the chest) to hold the arm against the body.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A ready-made canvas arm sling with a padded foam neck strap, boxed by size (the one in the photo is a Medium, REF 8023-02). It cradles the forearm and holds an injured arm, shoulder or collarbone still in a position of comfort. Faster and neater than tying a triangular bandage, and the foam strap keeps it from digging into the neck on a long ride.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Canvas pouch:</strong> The forearm sits in it, elbow all the way back in the closed end.</li><li><strong>Foam-padded strap:</strong> Goes around the neck and adjusts so the hand rides a little higher than the elbow.</li><li><strong>Size on the box:</strong> Grab the size that fits the patient. Too small leaves the wrist hanging, too big lets the arm slide around.</li></ul></div>
         </div>
+        <div class="callout callout-warn"><span class="callout-icon">🩹</span><div class="callout-content"><strong>A Sling Alone Isn't Enough</strong>A sling holds the arm up, but it doesn't hold it against the body. Add a swathe (a triangular bandage folded into a strap, from this same cabinet) around the chest and over the sling. Check pulse, movement and feeling in the hand before and after.</div></div>
       </div>
     </div>
 
+    <!-- TRIANGULAR BANDAGES -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Triangular Bandages</div><span class="card-aka">AKA: Cravats, triangulars, "sling and swathe," muslin bandages</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A big triangle of cloth: the most flexible piece of gear in the cabinet. Open, it's a sling. Folded into a long strap (a cravat), it's a swathe to bind an arm to the chest, a tie to hold a splint or a board on, or a wrap to hold a dressing in place. When the boxed sling is gone or doesn't fit, this is your backup.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Long edge (base):</strong> Fold toward the point to make a cravat. Fold it two or three times depending on how wide you want the strap.</li><li><strong>Point:</strong> On a sling it goes at the elbow. Pin it or twist and tuck it so the elbow can't slide out.</li><li><strong>Two ends:</strong> These tie behind the neck on a sling, or around a limb on a splint.</li></ul></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Tying the Knot on the Spine</strong>Tie sling knots off to the side of the neck, not on the back of the neck, and pad the knot. A knot sitting on the spine for a whole transport hurts, and on a trauma patient you don't want anything pressing on the neck.</div></div>
+      </div>
+    </div>
+
+    <!-- ALUMINUM FOIL -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Aluminum Foil</div><span class="card-aka">AKA: Foil, "the foil roll," tin foil</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A boxed roll of regular aluminum foil, 25 square feet. Yes, kitchen foil, and it earns its spot. Foil holds heat in and doesn't let air through. On a medic unit that means two jobs: wrapping a newborn (or anybody who can't afford to lose heat) to keep their own body heat in, and covering a wound that has to be sealed off from air.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>The roll:</strong> Tear off what you need. Cut it bigger than you think you'll need.</li><li><strong>The box edge:</strong> The cutting strip on the box. Watch your fingers and your gloves on it.</li></ul></div>
+          <div class="entry-block full"><div class="entry-label"><span class="icon">🛠️</span>Where you'll use it</div><ul><li><strong>Cold newborn:</strong> After the baby is dried and the wet towel is off, a layer of foil around the body and over the head (not the face) helps hold heat. Babies lose heat fast, and a newborn's head is a big part of their body, so cover it.</li><li><strong>Sealing a wound:</strong> Foil can serve as an airtight cover over a wound that needs to be sealed from air, under a dressing. Follow your protocols on which wounds and how.</li></ul></div>
+        </div>
+        <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Foil Holds Heat, It Doesn't Make It</strong>Wrap a cold, wet baby in foil and you've wrapped a cold, wet baby. Dry first, then wrap. And never cover the face. Keep the airway in view.</div></div>
+      </div>
+    </div>
 
   </section>
 
@@ -24514,6 +24593,9 @@ rigSearch('sq61-search', 'sq61-guide');
         <div class="callout callout-danger"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Skipping the "Confirm It's Locked" Step</strong>A cot that "feels" locked but isn't will let go under load — during transport, on a ramp, or the moment weight shifts wrong. Confirm the lock every single time, visually and physically, before you move away or the rig moves.</div></div>
         <div class="callout callout-warn"><span class="callout-icon">🛗</span><div class="callout-content"><strong>The Head Bar Must Be Fully Extended to Reload</strong>You can shorten the bar under the head of the cot to squeeze it into a tight elevator — but it has to be returned to fully extended before the cot goes back into the ambulance, or it won't seat and lock correctly.</div></div>
         <div class="callout callout-tip"><span class="callout-icon">💡</span><div class="callout-content"><strong>Drill This Until It's Automatic</strong>The sequence above sounds simple written out. Under time pressure, with a critical patient and a nervous new partner, muscle memory is what keeps it clean. Practice loading and unloading empty before you ever do it with a patient on board.</div></div>
+        <div class="callout youtube">
+          <div class="callout-title">▶ WATCH IT IN ACTION</div>
+          <a href="https://youtu.be/z0zySwHX6lY" target="_blank" rel="noopener">Watch on YouTube: Ambulance cot video</a>. Watch it, then go out to the rig and run the cot through loading and unloading with your crew. Empty cot first, then with a partner on it.</div>
       </div>
     </div>
 

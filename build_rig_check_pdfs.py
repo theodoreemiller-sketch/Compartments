@@ -1651,7 +1651,7 @@ VEHICLES['m62'] = {
             "2 PFDs",
             "Water",
             "Fire Wipes",
-            "Inflatable Splints",
+            "FASPLINT Vacuum Splints (pump in blue bag)",
             "WD-40",
         ]),
         ("Driver Side Rear Cabinet", [
@@ -1686,7 +1686,7 @@ VEHICLES['m62'] = {
             "Bottom Drawer: IV Fluids, Magnesium, Dopamine, IV Tubing, Med Boxes",
             "Ring Cutter",
         ]),
-        ("Driver Side Front Cabinet (Airway)", [
+        ("Driver's Side Front Interior Cabinet", [
             "CPAP (Continuous Positive Airway Pressure)",
             "NRB (Non-Rebreather Mask)",
             "Capnography",
@@ -1708,12 +1708,15 @@ VEHICLES['m62'] = {
             "Sterile Trauma Dressing",
             "ACE Bandage",
             "OB Kit",
-            "Sterile Water",
+            "Sterile Saline (0.9% NaCl Irrigation)",
+            "Flex-All Splint",
             "Fast Clot Bandage",
         ]),
         ("Officer Side Upper Cabinet", [
             "Hot/Cold Packs",
             "Arm Slings",
+            "Triangular Bandages",
+            "Aluminum Foil",
         ]),
         ("Officer Side Double Bench", [
             "Triage Bags",
