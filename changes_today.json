@@ -1,10 +1,69 @@
 {
-  "SCBA": {
-    "Document Header": [
-      "Added note: Heads Up - this document is from December 2025 and equipment details might change; always double-check with your instructor about the SCBA you're using"
+  "Medic 62": {
+    "Drivers Side Middle Cabinet": [
+      "Added: Throw Rope",
+      "Added: Haligan",
+      "Added: Axe",
+      "Added: 2 PFD",
+      "Added: Water",
+      "Added: Fire Wipes",
+      "Added: Inflatable Splints",
+      "Added: Wd-40"
     ],
-    "Helpful Videos": [
-      "Added: Helpful videos section with 3 YouTube links (youtu.be/kZHR72XA2hk, youtu.be/QjJq8oKVtBs, youtu.be/HdqZMrhMmdc)"
+    "Drivers Side Rear Cabinet": [
+      "Changed: Turnout Coat -> 2 Turnout Coat",
+      "Changed: Turnout Boots -> 2 Turnout Boots",
+      "Changed: Turnout Pants -> 2 Turnout Pants",
+      "Changed: Helmut -> 2 Helmut",
+      "Added: 2 SCBA"
+    ],
+    "Officers Side Rear Compartment": [
+      "Added: Hare Traction"
+    ],
+    "Front Cabinet": [
+      "Changed: Portable suction -> Portable suction (unplug before using)",
+      "Changed: Mag -> Magneseum (magnesium, spelled out)",
+      "Added: Ring cutter"
+    ],
+    "Drivers Side Front Cabinet": [
+      "Moved: CPAP (Continuous Positive Airway Pressure) (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: NRB (Non-ReBreather mask) (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: Capnography (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: Nasopharyngeal/oropharyngeal airway (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: BVM (Bag Valve Mask) (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: ET tubes (Endotracheal Tube) (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: I-Gel airways (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: Nebulizer (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: Nasal cannula (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Moved: Cricothyrotomy kit (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
+      "Changed: BVM (Bag Valve Mask) -> BVM (Bag Valve Mask) (Adult, Child, Infant Sizes)"
+    ],
+    "Drivers Side Rear Upper Cabinet": [
+      "Added: PPE - Masks, goggles",
+      "Added: Torniquets",
+      "Added: Gauze",
+      "Added: Tape",
+      "Added: Large Gauze",
+      "Added: 4x4 gauze",
+      "Added: Sterile Trauma Dressing",
+      "Added: Ace Bandage",
+      "Added: Ob kit",
+      "Added: Sterile Water",
+      "Added: Fast Clot bandage"
+    ],
+    "Officers Side Upper Cabinet": [
+      "Added: hot/cold packs",
+      "Added: Arm Slings"
+    ],
+    "Officers Side Double Bench": [
+      "Changed: Triage bag -> Triage bags",
+      "Added: Tarp (black cover)",
+      "Removed: Vacuum splints",
+      "Removed: Extra splints"
+    ],
+    "Inside Drivers Side Countertop": [
+      "Moved: Infectious waste bin (Inside Officers Side Countertop -> Inside Drivers Side Countertop)",
+      "Moved: Sharps container (Inside Officers Side Countertop -> Inside Drivers Side Countertop)"
     ]
   }
 }

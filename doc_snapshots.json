@@ -1388,7 +1388,7 @@
     }
   },
   "Medic 62": {
-    "saved_at": "2026-10-23T12:47:44.297251+00:00",
+    "saved_at": "2026-12-09T13:50:33.169119+00:00",
     "compartments": {
       "Inside The Cab": [
         "Maps",
@@ -1402,13 +1402,22 @@
       ],
       "Drivers Side Middle Cabinet": [
         "Hydrant Bag",
-        "Kevlar Vests"
+        "Kevlar Vests",
+        "Throw Rope",
+        "Haligan",
+        "Axe",
+        "2 PFD",
+        "Water",
+        "Fire Wipes",
+        "Inflatable Splints",
+        "Wd-40"
       ],
       "Drivers Side Rear Cabinet": [
-        "Turnout Coat",
-        "Turnout Boots",
-        "Turnout Pants",
-        "Helmut"
+        "2 Turnout Coat",
+        "2 Turnout Boots",
+        "2 Turnout Pants",
+        "2 Helmut",
+        "2 SCBA"
       ],
       "Officers Side Rear Compartment": [
         "Backboards\u200b",
@@ -1417,7 +1426,8 @@
         "C-collar bag\u200b",
         "Spider straps\u200b",
         "KED (Kendrick Extrication Device)\u200b",
-        "Short boards for splinting limbs\u200b"
+        "Short boards for splinting limbs\u200b",
+        "Hare Traction"
       ],
       "Officier Side Front Cabinet": [
         "Lucas"
@@ -1429,36 +1439,52 @@
       "Front Cabinent": [
         "Clear Cabinet\u200b",
         "IV fluid warmer\u200b",
-        "Portable suction\u200b",
+        "Portable suction\u200b (unplug before using)",
         "Masks & gloves\u200b",
-        "Top Drawer\u200b",
         "Syringes\u200b",
         "IVs\u200b",
         "Band-Aids\u200b",
         "IV tubing\u200b",
         "Bottom Drawer\u200b",
         "IV fluids\u200b",
-        "Mag\u200b",
+        "Mag\u200bneseum",
         "Dopamine\u200b",
         "IV tubing\u200b",
-        "Med boxes\u200b"
+        "Med boxes\u200b",
+        "Ring cutter"
       ],
-      "Officers Side Front Cabinent": [
+      "Drivers Side Front Cabinent": [
         "CPAP (Continuous Positive Airway Pressure)\u200b",
         "NRB (Non-ReBreather mask)\u200b",
         "Capnography\u200b",
         "Nasopharyngeal/oropharyngeal airway\u200b",
-        "BVM (Bag Valve Mask)\u200b",
+        "BVM (Bag Valve Mask)\u200b (Adult, Child, Infant Sizes)",
         "ET tubes (Endotracheal Tube)\u200b",
         "I-Gel airways\u200b",
         "Nebulizer\u200b",
         "Nasal cannula\u200b",
         "Cricothyrotomy kit"
       ],
+      "Drivers Side Rear Upper Cabinet": [
+        "PPE - Masks, goggles",
+        "Torniquets",
+        "Gauze",
+        "Tape",
+        "Large Gauze",
+        "4x4 gauze",
+        "Sterile Trauma Dressing",
+        "Ace Bandage",
+        "Ob kit",
+        "Sterile Water",
+        "Fast Clot bandage"
+      ],
+      "Officers Side Upper Cabinent": [
+        "hot/cold packs",
+        "Arm Slings"
+      ],
       "Officers Side Double Bench": [
-        "Triage bag\u200b",
-        "Vacuum splints\u200b",
-        "Extra splints\u200b",
+        "Triage bag\u200bs",
+        "Tarp (black cover)",
         "Blankets (also above)\u200b"
       ],
       "Drivers Side Under Single Seat": [
@@ -1467,7 +1493,7 @@
         "Restraints (psych)\u200b",
         "OB pack (obstetrical)\u200b"
       ],
-      "Inside Officers Side Countertop": [
+      "Inside Drivers Side Countertop": [
         "Infectious waste bin\u200b",
         "Sharps container"
       ],

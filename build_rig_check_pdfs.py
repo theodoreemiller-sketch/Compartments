@@ -1632,19 +1632,34 @@ VEHICLES['m62'] = {
     'filename': 'Medic_62_Shift_Rig_Check.pdf',
     'label': 'MEDIC 62 SHIFT RIG CHECK',
     'compartments': [
+        ("Inside the Cab", [
+            "Maps",
+            "Fuel Keys",
+            "Knox Box",
+            "Safety Vests (In Door)",
+        ]),
         ("Driver Side Front Compartment", [
             "Stair Chair",
             "Oxygen Tank",
         ]),
-        ("Middle Cabinet", [
+        ("Driver Side Middle Cabinet", [
             "Hydrant Bag",
             "Kevlar Vests",
+            "Throw Rope",
+            "Halligan",
+            "Axe",
+            "2 PFDs",
+            "Water",
+            "Fire Wipes",
+            "Inflatable Splints",
+            "WD-40",
         ]),
         ("Driver Side Rear Cabinet", [
-            "Turnout Coat",
-            "Turnout Pants",
-            "Turnout Boots",
-            "Helmet",
+            "2 Turnout Coats",
+            "2 Turnout Boots",
+            "2 Turnout Pants",
+            "2 Helmets",
+            "2 SCBA",
         ]),
         ("Officer Side Rear Compartment", [
             "Backboards",
@@ -1654,59 +1669,63 @@ VEHICLES['m62'] = {
             "Spider Straps",
             "KED (Kendrick Extrication Device)",
             "Short Boards for Splinting Limbs",
+            "Hare Traction Splint",
         ]),
         ("Officer Side Front Cabinet", [
             "LUCAS Device (Mechanical CPR)",
         ]),
-        ("Inside the Cab", [
-            "Maps",
-            "Fuel Keys",
-            "Knox Box",
-            "Safety Vests (In Door)",
-        ]),
-        ("Inside the Ambulance — Overhead", [
+        ("Front Lower Cabinet", [
             "Breathing Bag",
             "Access to LUCAS Device",
         ]),
-        ("Inside — Trauma & First Aid Supplies", [
-            "Trauma Dressing (Bulk Gauze, ACE Wraps)",
-            "Tourniquets",
-            "Arm Splints & Slings",
-            "Ice/Warm Packs",
-            "Saline",
-            "Bulb Syringe",
+        ("Front Cabinet", [
+            "Clear Cabinet: IV Fluid Warmer",
+            "Clear Cabinet: Portable Suction (unplug before using)",
+            "Clear Cabinet: Masks & Gloves",
+            "Top Drawer: Syringes, IVs, Band-Aids, IV Tubing",
+            "Bottom Drawer: IV Fluids, Magnesium, Dopamine, IV Tubing, Med Boxes",
+            "Ring Cutter",
         ]),
-        ("Inside Left Front — Airway Cabinet", [
+        ("Driver Side Front Cabinet (Airway)", [
             "CPAP (Continuous Positive Airway Pressure)",
             "NRB (Non-Rebreather Mask)",
             "Capnography",
             "Nasopharyngeal/Oropharyngeal Airways",
-            "BVM (Bag Valve Mask)",
+            "BVM (Bag Valve Mask) - Adult, Child, Infant Sizes",
             "ET Tubes (Endotracheal Tube)",
             "I-Gel Airways",
             "Nebulizer",
             "Nasal Cannula",
             "Cricothyrotomy Kit",
         ]),
-        ("Inside Right Door — Clear Cabinet", [
-            "IV Fluid Warmer",
-            "Portable Suction",
-            "Masks & Gloves",
-            "Top Drawer — Syringes, IVs, Band-Aids, IV Tubing",
-            "Bottom Drawer — IV Fluids, Mag, Dopamine, IV Tubing, Med Boxes",
+        ("Driver Side Rear Upper Cabinet", [
+            "PPE - Masks, Goggles",
+            "Tourniquets",
+            "Gauze",
+            "Tape",
+            "Large Gauze",
+            "4x4 Gauze",
+            "Sterile Trauma Dressing",
+            "ACE Bandage",
+            "OB Kit",
+            "Sterile Water",
+            "Fast Clot Bandage",
         ]),
-        ("Inside Right Bench", [
-            "Triage Bag",
-            "Vacuum Splints",
-            "Extra Splints",
-            "Blankets (also stored overhead)",
+        ("Officer Side Upper Cabinet", [
+            "Hot/Cold Packs",
+            "Arm Slings",
         ]),
-        ("Left Side Under Seat", [
+        ("Officer Side Double Bench", [
+            "Triage Bags",
+            "Tarp (Black Cover)",
+            "Blankets (also stored above)",
+        ]),
+        ("Driver Side Under Single Seat", [
             "ACR (Ambulance Child Restraint, Weight-Coded)",
             "Restraints (Psych)",
             "OB Pack (Obstetrical)",
         ]),
-        ("Inside Left — Infectious Waste", [
+        ("Inside Driver Side Countertop", [
             "Infectious Waste Bin",
             "Sharps Container",
         ]),

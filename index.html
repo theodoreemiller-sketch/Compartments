@@ -4186,7 +4186,7 @@ window.rigSearch = function(searchInputId, guideId) {
 <section id="home">
   <div class="home-dept">Glen Ellyn Fire Department · Probationary Training</div>
   <div class="home-title">UNOFFICIAL<br>APPARATUS<br><span>STUDY GUIDES</span></div>
-  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/8/2026</div>
+  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/9/2026</div>
   <p class="home-disclaimer" style="background:#7a0c0c; color:#fff; border:3px solid #D9291A; padding:18px 22px; border-radius:8px; font-size:18px; line-height:1.5; font-weight:700; text-align:center; max-width:900px; margin:18px auto;"><strong>"This document is not the source of truth and may contain inaccuracies, nothing can replace going over each compartment with a Fire Fighter or Officer. This guide is meant to help you understand and maintain the knowledge either before or after those meetings"</strong></p>
   <p class="home-sub">Eleven apparatus study guides. Every tool. Every shelf. Every location — explained the way a mentor would explain it, not the way a manual would.</p>
   <p class="home-contact" style="font-family:'JetBrains Mono',monospace; font-size:0.85rem; color:#d8dce8; text-align:center; margin:1.2rem auto 0; max-width:560px;">For errors contact — <a href="mailto:TMiller@glenellynfire.org" style="color:#f5a623; text-decoration:none; border-bottom:1px solid #f5a623;">TMiller@glenellynfire.org</a></p>
@@ -23352,11 +23352,12 @@ rigSearch('sq61-search', 'sq61-guide');
   <div class="nav-section-label">Patient Compartment — The Box</div>
   <a class="nav-link" href="#mp62-boxgeneral">Front Lower Cabinet</a>
   <a class="nav-link" href="#mp62-ivmeds">Front Cabinet — IV &amp; Meds</a>
-  <a class="nav-link" href="#mp62-airway">OS Front Interior Cabinet — Airway</a>
-  <a class="nav-link" href="#mp62-trauma">OS Upper Cabinet — Trauma</a>
+  <a class="nav-link" href="#mp62-airway">DS Front Cabinet — Airway</a>
+  <a class="nav-link" href="#mp62-trauma">DS Rear Upper Cabinet — Trauma</a>
+  <a class="nav-link" href="#mp62-os-upper">OS Upper Cabinet — Packs &amp; Slings</a>
   <a class="nav-link" href="#mp62-right-bench">OS Double Bench</a>
   <a class="nav-link" href="#mp62-left-underseat">DS Under Single Seat</a>
-  <a class="nav-link" href="#mp62-biohazard">Inside OS Countertop</a>
+  <a class="nav-link" href="#mp62-biohazard">Inside DS Countertop</a>
   <a class="nav-link" href="#mp62-cot">Ambulance Cot</a>
   <hr class="nav-divider">
   <div class="nav-section-label">Cab (cont.)</div>
@@ -23506,7 +23507,7 @@ rigSearch('sq61-search', 'sq61-guide');
   <section class="comp-section" id="mp62-middle">
     <div class="section-header">
       <div class="section-icon">🎒</div>
-      <div><h2>Driver's Side Middle Cabinet</h2><div class="sub">Hydrant Bag · Kevlar Vests</div></div>
+      <div><h2>Driver's Side Middle Cabinet</h2><div class="sub">Hydrant Bag · Kevlar Vests · Throw Rope · Halligan · Axe · 2 PFDs · Water · Fire Wipes · Inflatable Splints · WD-40</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/medic62/mp62-middle.jpg" width="825" height="1100" alt="Medic 62 driver's side middle cabinet, as installed" loading="lazy">
@@ -23545,13 +23546,128 @@ rigSearch('sq61-search', 'sq61-guide');
       </div>
     </div>
 
+    <!-- THROW ROPE -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Throw Rope</div><span class="card-aka">AKA: Throw bag, rescue rope bag, water rescue throw line</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A bagged rope for shore-based water rescue — you hold the free end and throw the bag past a victim in the water so they can grab the line and be pulled in. Reach, throw, row, go: throwing is the second-safest rescue option there is, and it keeps you out of the water.</p></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">🌊</span><div class="callout-content"><strong>Rookie Mistake — Going In After Them</strong>Untrained rescuers become the second victim. If you have a throw rope and a PFD on this rig, you have no business swimming out to anyone. Throw first, and keep your feet on solid ground.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">🪢</span><div class="callout-content"><strong>Never Wrap the Line Around Your Hand or Body</strong>Hold the free end in your hand, not tied to you. Current can load a rope with far more force than you can hold, and a line tied to you will drag you in with them.</div></div>
+      </div>
+    </div>
+
+    <!-- HALLIGAN -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Halligan</div><span class="card-aka">AKA: Halligan bar, Hooligan, "the bar," hally tool</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The classic fire service forcible-entry tool — a forged bar with a fork on one end and an adz and pick on the other. On a medic unit it gets you through a locked door to a patient when you can't wait for an engine company.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Fork (claw):</strong> Spreads, pries and forces doors and jambs.</li><li><strong>Adz:</strong> Flat blade for prying and gapping inward-swinging doors.</li><li><strong>Pick (point):</strong> Punches holes, breaks glass, and pulls locks.</li><li><strong>Shaft:</strong> The handle — gives you the leverage.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>Halligan bar, "the bar," "Hooligan tool." Paired with an axe it's called "the irons."</p></div>
+        <div class="callout callout-danger"><span class="callout-icon">🚪</span><div class="callout-content"><strong>Rookie Mistake — Forcing a Door Without Being Told To</strong>Forcible entry on a medical call is a decision your officer or medic makes, not you. Check the door, check other doors and windows, check the Knox Box, then force it if you're told to.</div></div>
+      </div>
+    </div>
+
+    <!-- AXE -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Axe</div><span class="card-aka">AKA: Flat-head axe, "the irons" (with the Halligan)</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A striking and cutting tool. On this rig it's mainly the hammer that drives the Halligan during forcible entry, and the back-up cutting tool for anything that needs breaking through.</p></div>
+        </div>
+        <div class="callout callout-warn"><span class="callout-icon">🪓</span><div class="callout-content"><strong>Carry It Blade-Down and Blade-Away</strong>Carry the axe at your side with the blade covered or pointed away from your body and from your crew. A sloppy axe carry is how firefighters get cut walking up to a door.</div></div>
+      </div>
+    </div>
+
+    <!-- 2 PFDS -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">2 PFDs (Personal Flotation Devices)</div><span class="card-aka">AKA: Life jackets, life vests, flotation vests, "PFDs"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Two Coast Guard-type flotation vests for the crew. Anytime you work near water — ice, a retention pond, a flooded underpass, a riverbank — you wear one, even if you're "just" on shore throwing a rope.</p></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">🦺</span><div class="callout-content"><strong>Rookie Mistake — Leaving It in the Cabinet Because You're Not Going In</strong>Banks give way and people slip. If you are within reach of the water, the PFD is on and buckled. Nobody plans to fall in.</div></div>
+      </div>
+    </div>
+
+    <!-- WATER -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Water</div><span class="card-aka">AKA: Drinking water, crew water, rehab water</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Drinking water carried on the rig for the crew (and for patients when appropriate, under the medic's direction). Heat, long scenes and turnout gear dehydrate you fast.</p></div>
+        </div>
+        <div class="callout callout-tip"><span class="callout-icon">💧</span><div class="callout-content"><strong>Restock It</strong>If you drink the last bottle, replace it before the next shift. An empty water stash gets noticed on the hottest call of the summer.</div></div>
+      </div>
+    </div>
+
+    <!-- FIRE WIPES -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Fire Wipes</div><span class="card-aka">AKA: Decon wipes, soot wipes, carcinogen wipes, "skin wipes"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Pre-moistened wipes for cleaning soot and fire residue off your skin — face, neck, hands, jaw line — as soon as you come off a fire scene. Soot carries cancer-causing chemicals, and your skin absorbs them, especially where it's warm.</p></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">🧼</span><div class="callout-content"><strong>Rookie Mistake — Thinking Dirty Gear Is a Badge of Honor</strong>Cancer is the leading cause of firefighter line-of-duty deaths. Wipe down on scene, bag your dirty gear, and shower as soon as you can. Clean is the badge.</div></div>
+      </div>
+    </div>
+
+    <!-- INFLATABLE SPLINTS -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Inflatable Splints</div><span class="card-aka">AKA: Air splints, pneumatic splints</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Clear plastic splints that slide over an injured arm or leg and are inflated by mouth or pump to hold the limb still. You can see the limb through them, and they put gentle even pressure on the injury.</p></div>
+        </div>
+        <div class="callout callout-warn"><span class="callout-icon">🌡️</span><div class="callout-content"><strong>Watch the Pressure</strong>Too much air cuts off circulation. They also get tighter in heat and looser in the cold. Check pulse, movement and sensation below the splint before and after it goes on, and again during transport.</div></div>
+      </div>
+    </div>
+
+    <!-- WD-40 -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">WD-40</div><span class="card-aka">AKA: Penetrating oil, lube spray</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A can of spray lubricant for freeing up stuck hinges, latches, compartment doors and hardware on the rig.</p></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">🚫</span><div class="callout-content"><strong>Keep It Off Hose Gaskets and Patient Equipment</strong>Petroleum-based lube eats rubber gaskets and seals. It's for the rig's hardware, not for hose couplings, cot mechanisms, or anything that touches a patient. Use it, wipe off the excess, and put it back.</div></div>
+      </div>
+    </div>
+
   </section>
 
   <!-- ══════════════ DRIVER'S SIDE REAR CABINET ══════════════ -->
   <section class="comp-section" id="mp62-ds-rear">
     <div class="section-header">
       <div class="section-icon">🧥</div>
-      <div><h2>Driver's Side Rear Cabinet</h2><div class="sub">Turnout Coat · Turnout Boots · Turnout Pants · Helmet</div></div>
+      <div><h2>Driver's Side Rear Cabinet</h2><div class="sub">2 Turnout Coats · 2 Turnout Boots · 2 Turnout Pants · 2 Helmets · 2 SCBA</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/medic62/mp62-turnout.jpg" width="825" height="1100" alt="Medic 62 driver's side rear cabinet, as installed" loading="lazy">
@@ -23562,15 +23678,31 @@ rigSearch('sq61-search', 'sq61-guide');
     <!-- TURNOUT GEAR SET -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Turnout Gear (Coat, Pants, Boots, Helmet)</div><span class="card-aka">AKA: Bunker gear, structural PPE, "turnouts"</span></div>
+        <div><div class="card-title">Turnout Gear — 2 Sets (Coat, Pants, Boots, Helmet)</div><span class="card-aka">AKA: Bunker gear, structural PPE, "turnouts"</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A full set of structural firefighting PPE kept on the medic unit so the crew isn't caught without protective gear if Medic 62 gets flagged to assist at a fire scene, an extrication, or any hazard environment. EMS providers don't wear this on routine medical calls — it's here for the calls that turn into something bigger.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Two full sets of structural firefighting PPE — one for each crew member — kept on the medic unit so the crew isn't caught without protective gear if Medic 62 gets flagged to assist at a fire scene, an extrication, or any hazard environment. EMS providers don't wear this on routine medical calls — it's here for the calls that turn into something bigger.</p></div>
           <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Turnout coat:</strong> Multi-layer thermal and moisture barrier for upper body.</li><li><strong>Turnout pants:</strong> Same construction, lower body — worn with suspenders.</li><li><strong>Turnout boots:</strong> Steel or composite toe/shank, puncture and thermal resistant.</li><li><strong>Helmet:</strong> Impact and thermal protection with face shield/goggles.</li></ul></div>
         </div>
         <div class="callout callout-warn"><span class="callout-icon">📏</span><div class="callout-content"><strong>Rookie Mistake — Not Checking Fit Before You Need It</strong>The worst time to find out your spare turnouts don't fit is when you're being told to suit up at a working fire. Try this gear on during your first week. Know it fits. Know where it is.</div></div>
+      </div>
+    </div>
+
+    <!-- 2 SCBA -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">2 SCBA (Self-Contained Breathing Apparatus)</div><span class="card-aka">AKA: Air pack, "the pack," MSA pack, breathing apparatus</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Two complete MSA SCBA units — one per crew member — so the Medic 62 crew can go on air if they get pulled into an IDLH atmosphere at a fire, a CO call, or a hazmat scene. Same SCBA you train on in the SCBA study guide: harness, cylinder, regulator, facepiece, PASS. Turnouts without air are not enough for smoke.</p></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>Air pack, "the pack," "Scott pack" (even when it isn't a Scott), breathing apparatus, BA.</p></div>
+        <div class="callout callout-danger"><span class="callout-icon">🫁</span><div class="callout-content"><strong>Rookie Mistake — Not Checking These Packs Because It's "Just the Ambulance"</strong>These SCBA get the same full check as the ones on the engine: cylinder full, PASS working, regulator and facepiece clean and functional. A medic-unit pack that nobody checked is the one that fails you in the smoke.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">🔥</span><div class="callout-content"><strong>Never Enter Without Being Assigned</strong>Having packs on the rig doesn't make the medic crew an interior crew. You go on air and go in only when command assigns you, with a partner, never alone.</div></div>
       </div>
     </div>
 
@@ -23580,7 +23712,7 @@ rigSearch('sq61-search', 'sq61-guide');
   <section class="comp-section" id="mp62-os-rear">
     <div class="section-header">
       <div class="section-icon">🩼</div>
-      <div><h2>Officer's Side Rear Compartment</h2><div class="sub">Backboards · Scoop Stretcher · Head Beds · C-Collar Bag · Spider Straps · KED · Short Boards</div></div>
+      <div><h2>Officer's Side Rear Compartment</h2><div class="sub">Backboards · Scoop Stretcher · Head Beds · C-Collar Bag · Spider Straps · KED · Short Boards · Hare Traction</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/medic62/mp62-immobilization.jpg" width="825" height="1100" alt="Medic 62 officer's side rear compartment, as installed" loading="lazy">
@@ -23697,6 +23829,22 @@ rigSearch('sq61-search', 'sq61-guide');
       </div>
     </div>
 
+    <!-- HARE TRACTION -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Hare Traction Splint</div><span class="card-aka">AKA: Traction splint, Hare splint, "the Hare," femur splint</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A traction splint for an isolated, closed mid-shaft femur fracture. It anchors at the hip and pulls steady traction at the ankle, which pulls the broken bone ends back into line, cuts pain, and reduces bleeding into the thigh — and a broken femur can bleed a liter or more into that thigh.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Frame (adjustable):</strong> Telescoping metal rails sized to the uninjured leg.</li><li><strong>Ischial pad &amp; strap:</strong> Seats against the hip bone and anchors the splint.</li><li><strong>Ankle hitch:</strong> Padded strap around the ankle that the traction pulls on.</li><li><strong>Ratchet / windlass:</strong> Applies and holds the traction.</li><li><strong>Leg support straps:</strong> Velcro cradles that hold the leg on the frame.</li><li><strong>Heel stand:</strong> Keeps the end of the splint off the ground.</li></ul></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">🦴</span><div class="callout-content"><strong>Rookie Mistake — Using It on the Wrong Injury</strong>Traction is for an isolated mid-shaft femur fracture only. Not for a hip, pelvis, knee, or lower-leg fracture, and not with a partial amputation or an open wound over the femur. Wrong injury, wrong tool — it can make things much worse.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">🧦</span><div class="callout-content"><strong>Manual Traction Before the Splint</strong>One provider holds steady manual traction while the other sizes and applies the splint. Once you start traction, don't let go until the splint takes over.</div></div>
+      </div>
+    </div>
+
   </section>
 
   <!-- ══════════════ OFFICER'S SIDE FRONT CABINET ══════════════ -->
@@ -23776,7 +23924,7 @@ rigSearch('sq61-search', 'sq61-guide');
   <section class="comp-section" id="mp62-ivmeds">
     <div class="section-header">
       <div class="section-icon">💉</div>
-      <div><h2>Front Cabinet</h2><div class="sub">Clear Cabinet · Top Drawer · Bottom Drawer · Mag · Dopamine</div></div>
+      <div><h2>Front Cabinet</h2><div class="sub">Clear Cabinet · Top Drawer · Bottom Drawer · Mag · Dopamine · Ring Cutter</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/medic62/mp62-ivmed.jpg" width="825" height="1100" alt="Medic 62 front cabinet, as installed" loading="lazy">
@@ -23803,6 +23951,7 @@ rigSearch('sq61-search', 'sq61-guide');
           <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The see-through cabinet on the right door groups three quick-grab items: an IV fluid warmer (prevents cold fluids from dropping an already-compromised patient's core temperature further), a portable suction unit (clears the airway of blood, vomit, or secretions fast), and masks/gloves for immediate BSI.</p></div>
         </div>
         <div class="callout callout-danger"><span class="callout-icon">🩸</span><div class="callout-content"><strong>Suction Before Anything Else on an Airway Full of Fluid</strong>You cannot bag or intubate through vomit or blood. Suction first, every time, before any other airway intervention on a soiled airway.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">🔌</span><div class="callout-content"><strong>Unplug the Portable Suction Before You Use It</strong>The portable suction lives plugged in. Unplug it before you pull it out and use it — don't yank it free and rip the cord or the charging port. Plug it back in when you put it away so it's charged for the next call.</div></div>
       </div>
     </div>
 
@@ -23867,17 +24016,31 @@ rigSearch('sq61-search', 'sq61-guide');
       </div>
     </div>
 
+    <!-- RING CUTTER -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Ring Cutter</div><span class="card-aka">AKA: Ring saw, finger ring cutter</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A small hand tool with a guard that slides under a ring and a cutting wheel that cuts through the band. It gets a ring off a swollen finger before the swelling cuts off circulation — think hand and arm injuries, burns, allergic reactions, and fractures.</p></div>
+        </div>
+        <div class="callout callout-warn"><span class="callout-icon">💍</span><div class="callout-content"><strong>Get Rings Off Early</strong>Swelling only gets worse. If a patient has a hand or arm injury, a burn, or an allergic reaction, get the rings off right away — with soap or lube first if it'll slide, with the cutter if it won't. Bag the ring and document who has it.</div></div>
+      </div>
+    </div>
+
   </section>
 
-  <!-- ══════════════ OFFICER'S SIDE FRONT INTERIOR CABINET ══════════════ -->
+  <!-- ══════════════ DRIVER'S SIDE FRONT CABINET (AIRWAY) ══════════════ -->
   <section class="comp-section" id="mp62-airway">
     <div class="section-header">
       <div class="section-icon">🫁</div>
-      <div><h2>Officer's Side Front Interior Cabinet</h2><div class="sub">CPAP · NRB · Capnography · Airway Adjuncts · BVM · ET Tubes · I-Gel · Nebulizer · Nasal Cannula · Cric Kit</div></div>
+      <div><h2>Driver's Side Front Cabinet (Airway)</h2><div class="sub">CPAP · NRB · Capnography · Airway Adjuncts · BVM · ET Tubes · I-Gel · Nebulizer · Nasal Cannula · Cric Kit</div></div>
     </div>
   <div class="compartment-photo">
-    <img src="images/medic62/mp62-airway.jpg" width="1100" height="825" alt="Medic 62 officer's side front interior cabinet, as installed" loading="lazy">
-    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Officer's side front interior cabinet, as installed</div>
+    <img src="images/medic62/mp62-airway.jpg" width="1100" height="825" alt="Medic 62 driver's side front cabinet (airway), as installed" loading="lazy">
+    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Driver's side front cabinet (airway), as installed</div>
   </div>
 
 
@@ -23941,12 +24104,12 @@ rigSearch('sq61-search', 'sq61-guide');
     <!-- BVM -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">BVM (Bag Valve Mask)</div><span class="card-aka">AKA: Ambu bag, bag mask, "the bag"</span></div>
+        <div><div class="card-title">BVM (Bag Valve Mask) — Adult, Child &amp; Infant Sizes</div><span class="card-aka">AKA: Ambu bag, bag mask, "the bag"</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A self-inflating bag with a one-way valve and mask (or adapter for an advanced airway) used to manually ventilate a patient who isn't breathing adequately on their own. One of the most fundamental — and most frequently misused — tools in EMS.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A self-inflating bag with a one-way valve and mask (or adapter for an advanced airway) used to manually ventilate a patient who isn't breathing adequately on their own. This cabinet carries adult, child and infant sizes — the right size bag AND the right size mask matter. One of the most fundamental — and most frequently misused — tools in EMS.</p></div>
           <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Self-inflating bag:</strong> Squeeze to ventilate.</li><li><strong>One-way valve:</strong> Prevents exhaled air from returning to the bag.</li><li><strong>Mask:</strong> Seals over nose and mouth — or connects directly to an advanced airway.</li><li><strong>O2 reservoir bag/tubing:</strong> Boosts delivered FiO2 close to 100% when connected to oxygen.</li></ul></div>
         </div>
         <div class="callout callout-danger"><span class="callout-icon">💨</span><div class="callout-content"><strong>Rookie Mistake — Bagging Too Fast, Too Hard</strong>Over-ventilation is one of the most common and most dangerous errors on scene. It causes gastric insufflation (air in the stomach, raising vomiting/aspiration risk) and can drop cardiac output during a code by increasing intrathoracic pressure. Squeeze only enough to see visible chest rise, at the correct rate — not as fast and hard as you can.</div></div>
@@ -24024,32 +24187,32 @@ rigSearch('sq61-search', 'sq61-guide');
 
   </section>
 
-  <!-- ══════════════ OFFICER'S SIDE UPPER CABINET ══════════════ -->
+  <!-- ══════════════ DRIVER'S SIDE REAR UPPER CABINET ══════════════ -->
   <section class="comp-section" id="mp62-trauma">
     <div class="section-header">
       <div class="section-icon">🩹</div>
-      <div><h2>Officer's Side Upper Cabinet</h2><div class="sub">Trauma Dressings · Tourniquets · Splints/Slings · Ice/Heat Packs · Saline · Bulb Syringe</div></div>
+      <div><h2>Driver's Side Rear Upper Cabinet</h2><div class="sub">PPE · Tourniquets · Gauze · Tape · Large Gauze · 4x4s · Sterile Trauma Dressing · ACE Bandage · OB Kit · Sterile Water · Fast Clot</div></div>
     </div>
   <div class="compartment-photo">
-    <img src="images/medic62/mp62-trauma.jpg" width="1100" height="825" alt="Medic 62 officer's side upper cabinet, as installed" loading="lazy">
-    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Officer's side upper cabinet, as installed</div>
+    <img src="images/medic62/mp62-trauma.jpg" width="1100" height="825" alt="Medic 62 trauma supply cabinet, as installed" loading="lazy">
+    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Trauma supply cabinet, as installed</div>
   </div>
 
 
-    <!-- TRAUMA DRESSINGS -->
+
+    <!-- PPE -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Trauma Dressings (Bulk Gauze, ACE Wraps)</div><span class="card-aka">AKA: Bulk dressings, trauma pads, kerlix, ACE bandages</span></div>
+        <div><div class="card-title">PPE — Masks &amp; Goggles</div><span class="card-aka">AKA: BSI, body substance isolation, eye pro, face protection</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Bulk sterile gauze and elastic wraps for direct wound packing, bleeding control, and securing dressings in place. The workhorse supply for any bleeding-control call — from a minor laceration to major hemorrhage control before a tourniquet goes on, or in addition to one.</p></div>
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Extra face masks and protective goggles so you can protect your eyes, nose and mouth from blood and body-fluid splash. Trauma calls spray. Arterial bleeding, vomiting and coughing patients all put fluid where you don't want it.</p></div>
         </div>
-        <div class="callout callout-warn"><span class="callout-icon">🩸</span><div class="callout-content"><strong>Restock Immediately After Every Call</strong>A bleeding-control call that uses your bulk gauze and nobody restocks it means the next crew opens this drawer to nothing on the next hemorrhage call. Restock before you clear the hospital, not "when you get back to quarters."</div></div>
+        <div class="callout callout-danger"><span class="callout-icon">🥽</span><div class="callout-content"><strong>Rookie Mistake — Gloves but No Eye Protection</strong>Gloves alone are not BSI. Blood in your eye is an exposure, and exposures mean testing, paperwork, and months of waiting on results. Masks and goggles go on before you get close, not after the first splash.</div></div>
       </div>
     </div>
-
     <!-- TOURNIQUETS -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
@@ -24066,23 +24229,76 @@ rigSearch('sq61-search', 'sq61-guide');
       </div>
     </div>
 
-    <!-- SPLINTS/SLINGS -->
+    <!-- TRAUMA DRESSINGS -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Arm Splints &amp; Slings</div><span class="card-aka">AKA: SAM splints, triangular bandages, cravats</span></div>
+        <div><div class="card-title">Dressings — Gauze, Large Gauze, 4x4s, Sterile Trauma Dressing, Tape, ACE Bandage</div><span class="card-aka">AKA: Bulk dressings, trauma pads, ABDs, Kerlix, 4x4s, ACE wrap</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Malleable splints and fabric slings for stabilizing suspected fractures and dislocations, and for supporting an injured arm in a position of comfort during transport.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Your bleeding-control and wound-care stock: rolled gauze and large gauze for packing and wrapping, 4x4 gauze pads for smaller wounds, sterile trauma dressings (big, thick pads) for large wounds, tape to hold it all down, and an ACE bandage (elastic wrap) for pressure and for securing dressings or splints. Used for direct wound packing, bleeding control, and securing dressings in place. The workhorse supply for any bleeding-control call — from a minor laceration to major hemorrhage control before a tourniquet goes on, or in addition to one.</p></div>
         </div>
+        <div class="callout callout-warn"><span class="callout-icon">🩸</span><div class="callout-content"><strong>Restock Immediately After Every Call</strong>A bleeding-control call that uses your bulk gauze and nobody restocks it means the next crew opens this drawer to nothing on the next hemorrhage call. Restock before you clear the hospital, not "when you get back to quarters."</div></div>
       </div>
+    </div>
+
+
+    <!-- OB KIT -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">OB Kit</div><span class="card-aka">AKA: OB pack, delivery kit, precip kit</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A second obstetrical delivery kit, staged here with the trauma supplies (the main OB pack is under the driver's side single seat). Same idea: drape, cord clamps, cord scissors/scalpel, bulb syringe, receiving blanket, placenta bag.</p></div>
+        </div>
+        <div class="callout callout-tip"><span class="callout-icon">👶</span><div class="callout-content"><strong>Know Both Locations</strong>Two OB kits means two places to look. Know both before your first delivery call, and restock whichever one you use.</div></div>
+      </div>
+    </div>
+
+    <!-- STERILE WATER -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Sterile Water</div><span class="card-aka">AKA: Sterile irrigation water, "sterile H2O"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Sterile water for rinsing wounds and eyes, cooling burns, and wetting dressings. It's a topical/irrigation supply — not the IV fluid stock in the front cabinet.</p></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">💧</span><div class="callout-content"><strong>Not for an IV Line</strong>Sterile water and normal saline are not interchangeable. Sterile water is for rinsing and irrigation only — it never goes into a vein. Read the label every time.</div></div>
+      </div>
+    </div>
+
+    <!-- FAST CLOT BANDAGE -->
+    <div class="equip-card">
+      <div class="card-header" onclick="mp62Toggle(this)">
+        <div><div class="card-title">Fast Clot Bandage</div><span class="card-aka">AKA: Hemostatic gauze, QuikClot, combat gauze, clotting gauze</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Gauze treated with a clotting agent that speeds up how fast blood clots. You pack it tightly into a deep wound where a tourniquet can't go — neck, armpit, groin — and hold hard pressure on top.</p></div>
+        </div>
+        <div class="callout callout-danger"><span class="callout-icon">✋</span><div class="callout-content"><strong>Rookie Mistake — Laying It on Top Instead of Packing It</strong>Hemostatic gauze only works when it's packed down into the wound against the bleeding source, then held with firm direct pressure for at least 3 minutes (or per the package and your protocol). Draping it over the top and letting go does almost nothing.</div></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════ OFFICER'S SIDE UPPER CABINET ══════════════ -->
+  <section class="comp-section" id="mp62-os-upper">
+    <div class="section-header">
+      <div class="section-icon">🧊</div>
+      <div><h2>Officer's Side Upper Cabinet</h2><div class="sub">Hot/Cold Packs · Arm Slings</div></div>
     </div>
 
     <!-- ICE/WARM PACKS -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Ice / Warm Packs</div><span class="card-aka">AKA: Instant cold packs, chemical heat packs</span></div>
+        <div><div class="card-title">Hot / Cold Packs</div><span class="card-aka">AKA: Instant cold packs, chemical heat packs</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
@@ -24093,32 +24309,19 @@ rigSearch('sq61-search', 'sq61-guide');
       </div>
     </div>
 
-    <!-- SALINE -->
+    <!-- SPLINTS/SLINGS -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Saline</div><span class="card-aka">AKA: Normal saline, NS, irrigation saline</span></div>
+        <div><div class="card-title">Arm Slings</div><span class="card-aka">AKA: Triangular bandages, cravats, sling &amp; swathe</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Sterile saline solution used for wound irrigation, eye flushing, and moistening dressings. Kept separate from the IV fluid stock — this is the topical/irrigation supply, not the IV bag inventory.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Fabric slings for supporting an injured arm, shoulder or collarbone in a position of comfort during transport. Add a swathe (a second bandage around the chest) to hold the arm against the body.</p></div>
         </div>
       </div>
     </div>
 
-    <!-- BULB SYRINGE -->
-    <div class="equip-card">
-      <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Bulb Syringe</div><span class="card-aka">AKA: Ear syringe, suction bulb, neonatal aspirator</span></div>
-        <div class="toggle-btn">+</div>
-      </div>
-      <div class="card-body">
-        <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A simple squeeze-bulb suction device most commonly used for clearing a newborn's mouth and nose immediately after delivery — a core piece of OB kit support. Also useful for basic wound or oral irrigation.</p></div>
-        </div>
-        <div class="callout callout-tip"><span class="callout-icon">👶</span><div class="callout-content"><strong>Mouth Before Nose</strong>On a newborn, suction the mouth first, then the nose — clearing the nose first can trigger a reflex gasp that aspirates whatever's still in the mouth.</div></div>
-      </div>
-    </div>
 
   </section>
 
@@ -24126,7 +24329,7 @@ rigSearch('sq61-search', 'sq61-guide');
   <section class="comp-section" id="mp62-right-bench">
     <div class="section-header">
       <div class="section-icon">📦</div>
-      <div><h2>Officer's Side Double Bench</h2><div class="sub">Triage Bag · Vacuum Splints · Extra Splints · Blankets</div></div>
+      <div><h2>Officer's Side Double Bench</h2><div class="sub">Triage Bags · Tarp (Black Cover) · Blankets</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/medic62/mp62-rightbench.jpg" width="1100" height="825" alt="Medic 62 officer's side double bench, as installed" loading="lazy">
@@ -24141,40 +24344,28 @@ rigSearch('sq61-search', 'sq61-guide');
     <!-- TRIAGE BAG -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Triage Bag</div><span class="card-aka">AKA: MCI bag, triage kit</span></div>
+        <div><div class="card-title">Triage Bags</div><span class="card-aka">AKA: MCI bag, triage kit</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A bag of triage tags and supplies for rapidly sorting patients by acuity during a multi-casualty incident (MCI) — colored tags (typically red/yellow/green/black) that travel with each patient and tell every provider downstream how urgent that patient is at a glance.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Bags of triage tags and supplies for rapidly sorting patients by acuity during a multi-casualty incident (MCI) — colored tags (typically red/yellow/green/black) that travel with each patient and tell every provider downstream how urgent that patient is at a glance.</p></div>
         </div>
         <div class="callout callout-tip"><span class="callout-icon">🏷️</span><div class="callout-content"><strong>Know Your Triage System Before You Need It</strong>START, SALT, whatever your department runs — learn the algorithm now. An MCI is not the time to be reading the instructions on the inside of the bag.</div></div>
       </div>
     </div>
 
-    <!-- VACUUM SPLINTS -->
+    <!-- TARP -->
     <div class="equip-card">
       <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Vacuum Splints</div><span class="card-aka">AKA: Vac splints, vacuum immobilizer</span></div>
+        <div><div class="card-title">Tarp (Black Cover)</div><span class="card-aka">AKA: Black tarp, cover sheet</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Bead-filled splints that conform to a limb's exact shape, then rigidify when air is pumped out with a hand pump — molds around angulated fractures better than a rigid board splint without needing to straighten the limb first.</p></div>
+          <div class="entry-block full"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A black tarp stored on the bench. It's used to cover and screen — most often to cover a deceased patient, give a patient privacy on a public scene, or keep patients and equipment dry.</p></div>
         </div>
-      </div>
-    </div>
-
-    <!-- EXTRA SPLINTS -->
-    <div class="equip-card">
-      <div class="card-header" onclick="mp62Toggle(this)">
-        <div><div class="card-title">Extra Splints</div><span class="card-aka">AKA: Spare splint stock</span></div>
-        <div class="toggle-btn">+</div>
-      </div>
-      <div class="card-body">
-        <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Backup splinting supplies kept here so a multi-patient extremity injury call — or a busy shift with multiple splinting calls back to back — doesn't leave you short.</p></div>
-        </div>
+        <div class="callout callout-warn"><span class="callout-icon">🕯️</span><div class="callout-content"><strong>Treat It With Dignity</strong>When this tarp covers someone, family and bystanders are watching how you handle it. Place it carefully, keep it secured in wind, and never step over or set equipment on a covered patient.</div></div>
       </div>
     </div>
 
@@ -24253,15 +24444,15 @@ rigSearch('sq61-search', 'sq61-guide');
 
   </section>
 
-  <!-- ══════════════ INSIDE OFFICER'S SIDE COUNTERTOP ══════════════ -->
+  <!-- ══════════════ INSIDE DRIVER'S SIDE COUNTERTOP ══════════════ -->
   <section class="comp-section" id="mp62-biohazard">
     <div class="section-header">
       <div class="section-icon">☣️</div>
-      <div><h2>Inside Officer's Side Countertop</h2><div class="sub">Infectious Waste Bin · Sharps Container</div></div>
+      <div><h2>Inside Driver's Side Countertop</h2><div class="sub">Infectious Waste Bin · Sharps Container</div></div>
     </div>
   <div class="compartment-photo">
-    <img src="images/medic62/mp62-countertop.jpg" width="825" height="1100" alt="Medic 62 inside officer's side countertop, as installed" loading="lazy">
-    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Inside officer's side countertop, as installed</div>
+    <img src="images/medic62/mp62-countertop.jpg" width="825" height="1100" alt="Medic 62 inside driver's side countertop, as installed" loading="lazy">
+    <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Inside driver's side countertop, as installed</div>
   </div>
 
 
