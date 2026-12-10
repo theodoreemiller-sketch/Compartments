@@ -1,69 +1,42 @@
 {
   "Medic 62": {
-    "Drivers Side Middle Cabinet": [
-      "Added: Throw Rope",
-      "Added: Haligan",
-      "Added: Axe",
-      "Added: 2 PFD",
-      "Added: Water",
-      "Added: Fire Wipes",
-      "Added: Inflatable Splints",
-      "Added: Wd-40"
+    "Drivers Side Middle Compartment": [
+      "Renamed compartment: Drivers Side Middle Cabinet -> Drivers Side Middle Compartment",
+      "Changed: Inflatable Splints -> FASTSPLINT Vacuum Splints (vacuum splints, not inflatable)"
     ],
-    "Drivers Side Rear Cabinet": [
-      "Changed: Turnout Coat -> 2 Turnout Coat",
-      "Changed: Turnout Boots -> 2 Turnout Boots",
-      "Changed: Turnout Pants -> 2 Turnout Pants",
-      "Changed: Helmut -> 2 Helmut",
-      "Added: 2 SCBA"
+    "Drivers Side Rear Compartment": [
+      "Renamed compartment: Drivers Side Rear Cabinet -> Drivers Side Rear Compartment"
     ],
-    "Officers Side Rear Compartment": [
-      "Added: Hare Traction"
+    "Officier Side Front Compartment": [
+      "Renamed compartment: Officier Side Front Cabinet -> Officier Side Front Compartment"
     ],
-    "Front Cabinet": [
-      "Changed: Portable suction -> Portable suction (unplug before using)",
-      "Changed: Mag -> Magneseum (magnesium, spelled out)",
-      "Added: Ring cutter"
+    "Front Lower Interior Cabinet": [
+      "Renamed compartment: Front Lower Cabinaet -> Front Lower Interior Cabinet"
     ],
-    "Drivers Side Front Cabinet": [
-      "Moved: CPAP (Continuous Positive Airway Pressure) (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: NRB (Non-ReBreather mask) (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: Capnography (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: Nasopharyngeal/oropharyngeal airway (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: BVM (Bag Valve Mask) (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: ET tubes (Endotracheal Tube) (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: I-Gel airways (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: Nebulizer (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: Nasal cannula (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Moved: Cricothyrotomy kit (Officers Side Front Cabinet -> Drivers Side Front Cabinet)",
-      "Changed: BVM (Bag Valve Mask) -> BVM (Bag Valve Mask) (Adult, Child, Infant Sizes)"
+    "Front Interior Cabinet": [
+      "Renamed compartment: Front Cabinent -> Front Interior Cabinet"
     ],
-    "Drivers Side Rear Upper Cabinet": [
-      "Added: PPE - Masks, goggles",
-      "Added: Torniquets",
-      "Added: Gauze",
-      "Added: Tape",
-      "Added: Large Gauze",
-      "Added: 4x4 gauze",
-      "Added: Sterile Trauma Dressing",
-      "Added: Ace Bandage",
-      "Added: Ob kit",
-      "Added: Sterile Water",
-      "Added: Fast Clot bandage"
+    "Drivers Side Front Interior Cabinet": [
+      "Renamed compartment: Drivers Side Front Cabinent -> Drivers Side Front Interior Cabinet"
     ],
-    "Officers Side Upper Cabinet": [
-      "Added: hot/cold packs",
-      "Added: Arm Slings"
+    "Drivers Side Rear Upper Interior Cabinet": [
+      "Renamed compartment: Drivers Side Rear Upper Cabinet -> Drivers Side Rear Upper Interior Cabinet",
+      "Changed: Sterile Water -> Sterile Saline",
+      "Added: Flex-All Splint"
     ],
-    "Officers Side Double Bench": [
-      "Changed: Triage bag -> Triage bags",
-      "Added: Tarp (black cover)",
-      "Removed: Vacuum splints",
-      "Removed: Extra splints"
+    "Officers Side Upper Interior Cabinet": [
+      "Renamed compartment: Officers Side Upper Cabinent -> Officers Side Upper Interior Cabinet",
+      "Added: Triangular Bandages",
+      "Added: Aluminum Foil"
     ],
-    "Inside Drivers Side Countertop": [
-      "Moved: Infectious waste bin (Inside Officers Side Countertop -> Inside Drivers Side Countertop)",
-      "Moved: Sharps container (Inside Officers Side Countertop -> Inside Drivers Side Countertop)"
+    "Drivers Side Interior Countertop": [
+      "Renamed compartment: Inside Drivers Side Countertop -> Drivers Side Interior Countertop"
+    ],
+    "Ambulance Cot": [
+      "Changed: Push stretcher into receiving track until you get green lights? -> Push the stretcher into the receiving track until you get green lights? (wording only)"
+    ],
+    "Behind Cab Passenger Seat": [
+      "Renamed compartment: Behind Passenger Seat -> Behind Cab Passenger Seat"
     ]
   }
 }

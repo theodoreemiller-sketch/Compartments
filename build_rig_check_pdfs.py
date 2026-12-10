@@ -1642,7 +1642,7 @@ VEHICLES['m62'] = {
             "Stair Chair",
             "Oxygen Tank",
         ]),
-        ("Driver Side Middle Cabinet", [
+        ("Driver Side Middle Compartment", [
             "Hydrant Bag",
             "Kevlar Vests",
             "Throw Rope",
@@ -1654,7 +1654,7 @@ VEHICLES['m62'] = {
             "FASPLINT Vacuum Splints (pump in blue bag)",
             "WD-40",
         ]),
-        ("Driver Side Rear Cabinet", [
+        ("Driver Side Rear Compartment", [
             "2 Turnout Coats",
             "2 Turnout Boots",
             "2 Turnout Pants",
@@ -1671,14 +1671,14 @@ VEHICLES['m62'] = {
             "Short Boards for Splinting Limbs",
             "Hare Traction Splint",
         ]),
-        ("Officer Side Front Cabinet", [
+        ("Officer Side Front Compartment", [
             "LUCAS Device (Mechanical CPR)",
         ]),
-        ("Front Lower Cabinet", [
+        ("Front Lower Interior Cabinet", [
             "Breathing Bag",
             "Access to LUCAS Device",
         ]),
-        ("Front Cabinet", [
+        ("Front Interior Cabinet", [
             "Clear Cabinet: IV Fluid Warmer",
             "Clear Cabinet: Portable Suction (unplug before using)",
             "Clear Cabinet: Masks & Gloves",
@@ -1698,7 +1698,7 @@ VEHICLES['m62'] = {
             "Nasal Cannula",
             "Cricothyrotomy Kit",
         ]),
-        ("Driver Side Rear Upper Cabinet", [
+        ("Driver Side Rear Upper Interior Cabinet", [
             "PPE - Masks, Goggles",
             "Tourniquets",
             "Gauze",
@@ -1712,7 +1712,7 @@ VEHICLES['m62'] = {
             "Flex-All Splint",
             "Fast Clot Bandage",
         ]),
-        ("Officer Side Upper Cabinet", [
+        ("Officer Side Upper Interior Cabinet", [
             "Hot/Cold Packs",
             "Arm Slings",
             "Triangular Bandages",
@@ -1728,7 +1728,7 @@ VEHICLES['m62'] = {
             "Restraints (Psych)",
             "OB Pack (Obstetrical)",
         ]),
-        ("Inside Driver Side Countertop", [
+        ("Driver Side Interior Countertop", [
             "Infectious Waste Bin",
             "Sharps Container",
         ]),
@@ -1737,7 +1737,7 @@ VEHICLES['m62'] = {
             "Airway Equipment (Under Head of Cot)",
             "Cardiac Monitor & Pads (Side Bags)",
         ]),
-        ("Behind Passenger Seat", [
+        ("Behind Cab Passenger Seat", [
             "Extra Portable Oxygen Tanks",
             "ABC Dry Chem Extinguisher",
             "Pediatric Bag (Floor, Adjacent)",

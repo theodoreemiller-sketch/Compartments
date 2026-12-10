@@ -1388,7 +1388,7 @@
     }
   },
   "Medic 62": {
-    "saved_at": "2026-12-09T13:50:33.169119+00:00",
+    "saved_at": "2026-12-10T14:09:16.188059+00:00",
     "compartments": {
       "Inside The Cab": [
         "Maps",
@@ -1400,7 +1400,7 @@
         "Stair Chair",
         "Oxygen Tank"
       ],
-      "Drivers Side Middle Cabinet": [
+      "Drivers Side Middle Compartment": [
         "Hydrant Bag",
         "Kevlar Vests",
         "Throw Rope",
@@ -1409,10 +1409,10 @@
         "2 PFD",
         "Water",
         "Fire Wipes",
-        "Inflatable Splints",
+        "FASTSPLINT Vacuum Splints",
         "Wd-40"
       ],
-      "Drivers Side Rear Cabinet": [
+      "Drivers Side Rear Compartment": [
         "2 Turnout Coat",
         "2 Turnout Boots",
         "2 Turnout Pants",
@@ -1429,14 +1429,14 @@
         "Short boards for splinting limbs\u200b",
         "Hare Traction"
       ],
-      "Officier Side Front Cabinet": [
+      "Officier Side Front Compartment": [
         "Lucas"
       ],
-      "Front Lower Cabinaet": [
+      "Front Lower Interior Cabinet": [
         "Breathing Bag",
         "Access to Lucas"
       ],
-      "Front Cabinent": [
+      "Front Interior Cabinet": [
         "Clear Cabinet\u200b",
         "IV fluid warmer\u200b",
         "Portable suction\u200b (unplug before using)",
@@ -1453,7 +1453,7 @@
         "Med boxes\u200b",
         "Ring cutter"
       ],
-      "Drivers Side Front Cabinent": [
+      "Drivers Side Front Interior Cabinet": [
         "CPAP (Continuous Positive Airway Pressure)\u200b",
         "NRB (Non-ReBreather mask)\u200b",
         "Capnography\u200b",
@@ -1465,7 +1465,7 @@
         "Nasal cannula\u200b",
         "Cricothyrotomy kit"
       ],
-      "Drivers Side Rear Upper Cabinet": [
+      "Drivers Side Rear Upper Interior Cabinet": [
         "PPE - Masks, goggles",
         "Torniquets",
         "Gauze",
@@ -1475,12 +1475,15 @@
         "Sterile Trauma Dressing",
         "Ace Bandage",
         "Ob kit",
-        "Sterile Water",
+        "Sterile Saline",
+        "Flex-All Splint",
         "Fast Clot bandage"
       ],
-      "Officers Side Upper Cabinent": [
+      "Officers Side Upper Interior Cabinet": [
         "hot/cold packs",
-        "Arm Slings"
+        "Arm Slings",
+        "Triangular Bandages",
+        "Aluminum Foil"
       ],
       "Officers Side Double Bench": [
         "Triage bag\u200bs",
@@ -1493,7 +1496,7 @@
         "Restraints (psych)\u200b",
         "OB pack (obstetrical)\u200b"
       ],
-      "Inside Drivers Side Countertop": [
+      "Drivers Side Interior Countertop": [
         "Infectious waste bin\u200b",
         "Sharps container"
       ],
@@ -1512,13 +1515,13 @@
         "Hold plus (+) button until release arm underneath swings free\u200b",
         "Release cot by pushing small red button above plus and minus buttons (can also press manual release)\u200b",
         "Reloading\u200b",
-        "Push stretcher into receiving track until you get green lights?\u200b",
+        "Push the stretcher into the receiving track until you get green lights?\u200b",
         "Push minus (-) button until legs fully retrack and you get a solid green light\u200b",
         "Push stretcher in until locked\u200b",
         "If stretcher will not move pull out slightly, and push in until locked\u200b",
         "Confirm it is locked\u200b"
       ],
-      "Behind Passenger Seat": [
+      "Behind Cab Passenger Seat": [
         "Extra portable oxygen tanks\u200b",
         "ABC dry chem extinguisher\u200b",
         "Pediatric bag (next to this on floor)\u200b"
