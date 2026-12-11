@@ -1305,6 +1305,11 @@ VEHICLES['sq61'] = {
             "Fuel Keys",
             "Safety Flares",
         ]),
+        ("Lights Compartment", [
+            "Handheld Controller",
+            "Voltage/Amps Display",
+            "Circuit Panel",
+        ]),
     ]
 }
 

@@ -4186,7 +4186,7 @@ window.rigSearch = function(searchInputId, guideId) {
 <section id="home">
   <div class="home-dept">Glen Ellyn Fire Department · Probationary Training</div>
   <div class="home-title">UNOFFICIAL<br>APPARATUS<br><span>STUDY GUIDES</span></div>
-  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/10/2026</div>
+  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/11/2026</div>
   <p class="home-disclaimer" style="background:#7a0c0c; color:#fff; border:3px solid #D9291A; padding:18px 22px; border-radius:8px; font-size:18px; line-height:1.5; font-weight:700; text-align:center; max-width:900px; margin:18px auto;"><strong>"This document is not the source of truth and may contain inaccuracies, nothing can replace going over each compartment with a Fire Fighter or Officer. This guide is meant to help you understand and maintain the knowledge either before or after those meetings"</strong></p>
   <p class="home-sub">Eleven apparatus study guides. Every tool. Every shelf. Every location — explained the way a mentor would explain it, not the way a manual would.</p>
   <p class="home-contact" style="font-family:'JetBrains Mono',monospace; font-size:0.85rem; color:#d8dce8; text-align:center; margin:1.2rem auto 0; max-width:560px;">For errors contact — <a href="mailto:TMiller@glenellynfire.org" style="color:#f5a623; text-decoration:none; border-bottom:1px solid #f5a623;">TMiller@glenellynfire.org</a></p>
@@ -21119,6 +21119,7 @@ rigSearch('t62-search', 't62-guide');
   <hr class="nav-divider">
   <div class="nav-section-label">Cab</div>
   <a class="nav-link" href="#sq61-cab">Cab &amp; EMS Compartment</a>
+  <a class="nav-link" href="#sq61-lights">Lights Compartment</a>
 </nav>
 <main id="sq61-main" style="flex:1; padding:32px 48px; max-width:calc(1400px - 280px); overflow-x:hidden;">
   <div class="rig-hero-photo">
@@ -23223,6 +23224,65 @@ rigSearch('t62-search', 't62-guide');
         <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Fusees," "road flares," "highway flares." LED alternatives: "LED flares," "electronic flares."</p></div>
         <div class="callout callout-danger"><span class="callout-icon">⛽</span><div class="callout-content"><strong>Rookie Mistake — Pyrotechnic Flares Near Fuel Spills</strong>A pyrotechnic flare at a fuel-spill scene is an ignition source. If fuel is on the roadway, use LED/electronic flares — not pyrotechnic. Know what's on the ground before you strike a flare.</div></div>
         <div class="callout callout-warn"><span class="callout-icon">📏</span><div class="callout-content"><strong>Start Your Taper Far Back</strong>On a highway at 55 mph, a driver needs 1,500+ feet of warning to react. Place your first flare far upstream and taper toward the scene. Not 50 feet back.</div></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════ LIGHTS COMPARTMENT ══════════════ -->
+  <section class="comp-section" id="sq61-lights">
+    <div class="section-header">
+      <div class="section-icon">💡</div>
+      <div><h2>Lights Compartment</h2><div class="sub">Handheld Controller · Voltage/Amps Display · Circuit Panel</div></div>
+    </div>
+
+    <div class="callout callout-tip"><span class="callout-icon">🧭</span><div class="callout-content"><strong>Newly Added to the Doc — Walk It Yourself</strong>This compartment was just added to the Squad 61 inventory doc. The doc lists the three items below and nothing more, so open it up on your next rig check, put your hands on each control, and have your engineer or officer walk you through how our rig's lighting system is set up. Don't take this page's word over what's actually in the compartment.</div></div>
+
+    <!-- HANDHELD CONTROLLER -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">Handheld Controller</div><span class="card-aka">AKA: Light controller, pendant, remote, "the clicker"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The handheld control you use to run the rig's scene lighting from outside the cab. It lives in the Lights Compartment with the rest of the lighting controls. Separate from the Light Tower Controller in the Driver's Side Front Compartment — know which one you've got in your hand and what it runs before you start pushing buttons.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Control buttons / switches:</strong> Learn what each one does on OUR rig during a rig check, not at 0300 on a dark highway.</li><li><strong>Cord or wireless link:</strong> Check which it is. If corded, don't kink it, slam a door on it, or leave it dangling in the road.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Handheld," "light controller," "pendant," "remote." Don't confuse it with the Light Tower Controller up front or the wireless winch remote — three different remotes on one rig, and grabbing the wrong one wastes time.</p></div>
+        <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Lighting Before Looking</strong>Before you raise or swing any light, look up and look around. Overhead wires, tree limbs, and crews standing in the way are all real. Lights get raised into wires and hit people when somebody hits a button without looking. Eyes first, then thumbs.</div></div>
+      </div>
+    </div>
+
+    <!-- VOLTAGE/AMPS DISPLAY -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">Voltage/Amps Display</div><span class="card-aka">AKA: Volt/amp meter, power meter, load meter, "the gauge"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The readout that tells you what the rig's electrical system is putting out and how hard it's working. Volts tell you whether you're getting the power you should; amps tell you how much load you've got running. It's how you know you're about to overload the system before something trips or quits.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Voltage reading:</strong> Should hold steady at normal output. A sagging number means trouble.</li><li><strong>Amperage reading:</strong> Climbs as you add lights and tools. Know where the ceiling is for our rig.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Volt meter," "amp meter," "load meter," "power display."</p></div>
+        <div class="callout callout-warn"><span class="callout-icon">📈</span><div class="callout-content"><strong>Rookie Mistake — Never Looking at It</strong>Probies plug in everything they can find and never glance at the display. Then the breaker trips and the scene goes dark at the worst possible moment. Check the display every time you add a load. Ask your engineer what normal looks like on this rig.</div></div>
+      </div>
+    </div>
+
+    <!-- CIRCUIT PANEL -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">Circuit Panel</div><span class="card-aka">AKA: Breaker panel, breaker box, distribution panel, "the breakers"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Where the rig's lighting and power circuits get split up and protected. When something quits working, this is one of the first places you look. A tripped breaker is the rig telling you something was drawing too much or something's wrong.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Breakers:</strong> One per circuit. Learn which one feeds what on this rig.</li><li><strong>Labels:</strong> Read them on a rig check. If one's missing or unreadable, tell your officer.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Breaker panel," "breaker box," "load center," "distribution panel."</p></div>
+        <div class="callout callout-danger"><span class="callout-icon">⚡</span><div class="callout-content"><strong>Rookie Mistake — Resetting a Breaker Over and Over</strong>A breaker trips for a reason. Reset it once. If it trips again, STOP. Something is overloaded, shorted, or wet. Keep slamming it back on and you're asking for a fire or a shock. Shed some load, find the problem, and tell your officer.</div></div>
       </div>
     </div>
 

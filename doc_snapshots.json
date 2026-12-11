@@ -919,7 +919,7 @@
     }
   },
   "Squad 61": {
-    "saved_at": "2026-09-23T12:12:50.831655+00:00",
+    "saved_at": "2026-12-11T13:47:03.515122+00:00",
     "compartments": {
       "Drivers Side Front Compartment": [
         "Light Tower Controller",
@@ -928,8 +928,8 @@
         "Dust/Particulate Face Mask"
       ],
       "Drivers Side Traverse": [
-        "Winch (Max Load 10,000lbs, 80ft long, should be handled by strap on hook, should be operated under rope tension [not loose])",
-        "Remote for winch (also wireless remote [may not be working])",
+        "Winch (Max Load 10,000lbs, 80ft long, should be handled by strap on hook, should be operated under rope tension \\[not loose\\])",
+        "Remote for winch (also wireless remote \\[may not be working\\])",
         "Steering Wheel Cutter (manual small cutting tool)"
       ],
       "Driver's Side Compartment 3 over Wheel": [
@@ -938,7 +938,7 @@
         "Chainsaw",
         "Chain Oil",
         "Extra chains for chainsaw (in black box)",
-        "1/2\" Impact Wrench (Should only use black titanium bits on rear officer's side compartment)",
+        "1/2\" Impact Wrench (Should only use black titanium bits on rear officer\u2019s side compartment)",
         "1/4\" Impact Wrench with Bits",
         "Angle Grinder",
         "Reciprocating Saw (with blades for metal and wood)",
@@ -976,7 +976,7 @@
         "2 High Lift Jacks/Farmer Jacks",
         "2 Scissor Jacks",
         "2 Bolt Cutters (1 large 1 small)",
-        "2 Life Safety Rope Bags 200' (Red & BLue)",
+        "2 Life Safety Rope Bags 200\u2019 (Red & BLue)",
         "4 Traffic Cones",
         "4 Res-Q-Jacks",
         "Dayton Submersible Pump",
@@ -1010,9 +1010,9 @@
       "Rear of Squad Compartment (Big stuff):": [
         "Stokes Basket",
         "Fire Investigation Rake",
-        "2x 8' New York Hooks",
-        "6' New York Hook",
-        "6' Pike Pole",
+        "2x 8\u2019 New York Hooks",
+        "6\u2019 New York Hook",
+        "6\u2019 Pike Pole",
         "Umbrella",
         "3 Multi-lift Air Bags 1 small, 2 medium",
         "3 Fire Extinguishers",
@@ -1062,6 +1062,11 @@
         "TIC",
         "Fuel Keys",
         "Safety Flares"
+      ],
+      "Lights Compartment": [
+        "Handheld Controller",
+        "Voltage/Amps Display",
+        "Circuit Panel"
       ]
     }
   },

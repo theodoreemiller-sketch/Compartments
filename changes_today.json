@@ -1,42 +1,9 @@
 {
-  "Medic 62": {
-    "Drivers Side Middle Compartment": [
-      "Renamed compartment: Drivers Side Middle Cabinet -> Drivers Side Middle Compartment",
-      "Changed: Inflatable Splints -> FASTSPLINT Vacuum Splints (vacuum splints, not inflatable)"
-    ],
-    "Drivers Side Rear Compartment": [
-      "Renamed compartment: Drivers Side Rear Cabinet -> Drivers Side Rear Compartment"
-    ],
-    "Officier Side Front Compartment": [
-      "Renamed compartment: Officier Side Front Cabinet -> Officier Side Front Compartment"
-    ],
-    "Front Lower Interior Cabinet": [
-      "Renamed compartment: Front Lower Cabinaet -> Front Lower Interior Cabinet"
-    ],
-    "Front Interior Cabinet": [
-      "Renamed compartment: Front Cabinent -> Front Interior Cabinet"
-    ],
-    "Drivers Side Front Interior Cabinet": [
-      "Renamed compartment: Drivers Side Front Cabinent -> Drivers Side Front Interior Cabinet"
-    ],
-    "Drivers Side Rear Upper Interior Cabinet": [
-      "Renamed compartment: Drivers Side Rear Upper Cabinet -> Drivers Side Rear Upper Interior Cabinet",
-      "Changed: Sterile Water -> Sterile Saline",
-      "Added: Flex-All Splint"
-    ],
-    "Officers Side Upper Interior Cabinet": [
-      "Renamed compartment: Officers Side Upper Cabinent -> Officers Side Upper Interior Cabinet",
-      "Added: Triangular Bandages",
-      "Added: Aluminum Foil"
-    ],
-    "Drivers Side Interior Countertop": [
-      "Renamed compartment: Inside Drivers Side Countertop -> Drivers Side Interior Countertop"
-    ],
-    "Ambulance Cot": [
-      "Changed: Push stretcher into receiving track until you get green lights? -> Push the stretcher into the receiving track until you get green lights? (wording only)"
-    ],
-    "Behind Cab Passenger Seat": [
-      "Renamed compartment: Behind Passenger Seat -> Behind Cab Passenger Seat"
+  "Squad 61": {
+    "Lights Compartment": [
+      "Added: Handheld Controller",
+      "Added: Voltage/Amps Display",
+      "Added: Circuit Panel"
     ]
   }
 }
