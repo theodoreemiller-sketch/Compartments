@@ -1179,6 +1179,8 @@ VEHICLES['sq61'] = {
             "O-Rings",
             "Air Hose for SCBA Filling",
             "Power Cord (from Generator)",
+            "How to Fill the Air Bottles (procedure — know it)",
+            "How to Fill the Air Banks on Squad 61 (procedure — know it)",
         ]),
         ("Officer Front Compartments", [
             "Little Giant Ladder",
@@ -1306,9 +1308,16 @@ VEHICLES['sq61'] = {
             "Safety Flares",
         ]),
         ("Lights Compartment", [
-            "Handheld Controller",
+            "Handheld Controller — Command Light (P = bed tower, Stop = stop bedding/rotation)",
             "Voltage/Amps Display",
             "Circuit Panel",
+            "2 Lights Road Side (300 W each)",
+            "2 Lights Curbside (300 W)",
+            "8 Lights on the Light Tower (300 W each)",
+            "Generator Off Switch (inside Cascade compartment)",
+            "2 Cord Reels 200' each (120 amps)",
+            "Generator On: cab secondary menu → Generator On",
+            "Do NOT run plasma cutter off generator",
         ]),
     ]
 }
@@ -1402,7 +1411,7 @@ VEHICLES['t62'] = {
         ("Officer Side Middle Compartment", [
             "2× Flat Head Axes",
             "2× Haligans",
-            "2× Pick Axes",
+            "2× Pickaxes",
             "2× Sledge Hammers",
             "4× Shovels",
             "K Tool",
@@ -1495,7 +1504,9 @@ VEHICLES['sn61'] = {
             "250' of Cord (both sides)",
         ]),
         ("Driver Side Generator Compartment", [
-            "10kW Generator",
+            "10kW Generator (turn on with switch in cab)",
+            "2 Big Lights (draw 1500 W)",
+            "2 Smaller Lights (draw 750 W)",
         ]),
         ("Driver Side Engineers Compartment", [
             "100' x 2½\" High-Rise Pack w/Smooth Bore Nozzle",

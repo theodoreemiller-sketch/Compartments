@@ -4186,7 +4186,7 @@ window.rigSearch = function(searchInputId, guideId) {
 <section id="home">
   <div class="home-dept">Glen Ellyn Fire Department · Probationary Training</div>
   <div class="home-title">UNOFFICIAL<br>APPARATUS<br><span>STUDY GUIDES</span></div>
-  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/11/2026</div>
+  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/14/2026</div>
   <p class="home-disclaimer" style="background:#7a0c0c; color:#fff; border:3px solid #D9291A; padding:18px 22px; border-radius:8px; font-size:18px; line-height:1.5; font-weight:700; text-align:center; max-width:900px; margin:18px auto;"><strong>"This document is not the source of truth and may contain inaccuracies, nothing can replace going over each compartment with a Fire Fighter or Officer. This guide is meant to help you understand and maintain the knowledge either before or after those meetings"</strong></p>
   <p class="home-sub">Eleven apparatus study guides. Every tool. Every shelf. Every location — explained the way a mentor would explain it, not the way a manual would.</p>
   <p class="home-contact" style="font-family:'JetBrains Mono',monospace; font-size:0.85rem; color:#d8dce8; text-align:center; margin:1.2rem auto 0; max-width:560px;">For errors contact — <a href="mailto:TMiller@glenellynfire.org" style="color:#f5a623; text-decoration:none; border-bottom:1px solid #f5a623;">TMiller@glenellynfire.org</a></p>
@@ -18111,7 +18111,7 @@ rigSearch('u62-search', 'u62-guide');
 
     <div class="equip-card">
       <div class="card-header" onclick="t62Toggle(this)">
-        <div><div class="card-title">2× Pick Axes</div><span class="card-aka">AKA: Pickhead axe, PH axe, fire axe, truckie's axe</span></div>
+        <div><div class="card-title">2× Pickaxes</div><span class="card-aka">AKA: Pick axe, pickhead axe, PH axe, fire axe, truckie's axe</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
@@ -19300,7 +19300,7 @@ rigSearch('t62-search', 't62-guide');
   <section class="comp-section" id="sn61-ds-gen">
     <div class="section-header">
       <div class="section-icon">⚡</div>
-      <div><h2>Driver's Side Generator Compartment</h2><div class="sub">Driver's Side · 10kW onboard generator</div></div>
+      <div><h2>Driver's Side Generator Compartment</h2><div class="sub">Driver's Side · 10kW onboard generator · 2 big lights (1500W) · 2 smaller lights (750W)</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/snorkel61/sn61-generator.jpg" width="825" height="1100" alt="Snorkel 61 driver's side generator compartment data plate" loading="lazy">
@@ -19321,11 +19321,51 @@ rigSearch('t62-search', 't62-guide');
         <div class="entry-grid">
           <div class="entry-block"><div class="entry-label">📖 What It Is</div><p>A 10-kilowatt onboard generator, mounted in its own driver's-side compartment, that powers the rig's 8 floodlights, 6 spotlights, and any electric tools plugged in on scene.</p></div>
           <div class="entry-block"><div class="entry-label">❓ Why It's Needed</div><p>10kW is substantial output. It makes Snorkel 61 a capable scene lighting platform — at a nighttime structure fire or a large incident, this rig can light up the scene significantly.</p></div>
-          <div class="entry-block full"><div class="entry-label">🔧 How To Use</div><p>Know how to start it, what it powers, and how to connect external loads. Verify fuel level and test-start it during rig check — every shift, not just when you remember.</p></div>
+          <div class="entry-block full"><div class="entry-label">🔧 How To Use</div><p>The doc is clear on this one: <strong>you turn the generator on using the switch in the cab.</strong> Know where that switch is before you need it. Know what it powers and how to connect external loads. Verify fuel level and test-start it during rig check — every shift, not just when you remember.</p></div>
         </div>
         <div class="callout callout-warn">
           <div class="callout-icon">⚠️</div>
           <div class="callout-content"><strong>Rookie Mistake — Skipping the Test-Start</strong>A generator that won't start at 2am on scene is a failure you could've caught at 0900. Probies skip this check because "it started fine last shift." Test it every shift. No exceptions.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="equip-card">
+      <div class="card-header" onclick="sn61Toggle(this)">
+        <div class="card-title">2 Big Lights — 1500 Watts Each
+          <span class="card-aka">aka: Big floods, scene lights, "the big lights"</span>
+        </div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label">📖 What It Is</div><p>Two large scene lights stored in the generator compartment. Per the doc, each one draws <strong>1500 watts</strong> off the generator. These are your heavy hitters when you need to turn a dark scene into daylight.</p></div>
+          <div class="entry-block"><div class="entry-label">❓ Why It's Needed</div><p>You can't work what you can't see. Big lights make a nighttime fireground, a collapse, or an extrication safer for every member on scene.</p></div>
+          <div class="entry-block full"><div class="entry-label">🔧 How To Use</div><p>Generator on first (switch in the cab), then power the lights. Do the math before you plug in: the two big lights together pull 3000 watts — almost a third of the 10kW generator before anything else is running.</p></div>
+        </div>
+        <div class="callout callout-warn">
+          <div class="callout-icon">⚠️</div>
+          <div class="callout-content"><strong>Rookie Mistake — Blinding Your Own Crew</strong>Probies set a big light up and aim it straight into the faces of the crew working, or into the eyes of drivers on the road. Aim it at the work, not at the people. A blinded firefighter on a roof or a blinded driver at a highway scene is a hazard you created.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="equip-card">
+      <div class="card-header" onclick="sn61Toggle(this)">
+        <div class="card-title">2 Smaller Lights — 750 Watts Each
+          <span class="card-aka">aka: Small floods, portable lights, "the little lights"</span>
+        </div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label">📖 What It Is</div><p>Two smaller scene lights stored with the big ones in the generator compartment. Per the doc, each draws <strong>750 watts</strong> — half of what a big light pulls.</p></div>
+          <div class="entry-block"><div class="entry-label">❓ Why It's Needed</div><p>Not every job needs a stadium light. Smaller lights are easier to move and set up for lighting a doorway, a stairwell, a work area, or a patient-care spot.</p></div>
+          <div class="entry-block full"><div class="entry-label">🔧 How To Use</div><p>Same as the big ones: generator on from the cab switch, then plug in. All four lights in this compartment together draw 4500 watts (2 × 1500 + 2 × 750) — that's 45% of the 10kW generator. Keep a running total in your head every time you add a load.</p></div>
+        </div>
+        <div class="callout callout-warn">
+          <div class="callout-icon">⚠️</div>
+          <div class="callout-content"><strong>Rookie Mistake — Plugging In Everything at Once</strong>Lights, fans, saws — probies plug in everything they see and then wonder why the scene went dark. Know the wattage of what you're running. These numbers are on the doc for a reason. Learn them.</div>
         </div>
       </div>
     </div>
@@ -21519,7 +21559,7 @@ rigSearch('t62-search', 't62-guide');
   <section class="comp-section" id="sq61-ds-cascade">
     <div class="section-header">
       <div class="section-icon">🫁</div>
-      <div><h2>Driver's Side Rear Cabinet — Air Cascade</h2><span class="sq61-pics-wrap"> <a class="sq61-pics-btn" href="https://docs.google.com/document/d/1Rh1wAPC6rb9l7Nrgv4L2C201YfCQRhAvPB7Y_NADOm4/edit?tab=t.0#bookmark=id.2blbgknqwvy5" target="_blank" rel="noopener">Pics</a></span><div class="sub">Cascade Controls · Adapters · Towel · Quick Connect · O-Rings · Air Hose · Power Cord</div></div>
+      <div><h2>Driver's Side Rear Cabinet — Air Cascade</h2><span class="sq61-pics-wrap"> <a class="sq61-pics-btn" href="https://docs.google.com/document/d/1Rh1wAPC6rb9l7Nrgv4L2C201YfCQRhAvPB7Y_NADOm4/edit?tab=t.0#bookmark=id.2blbgknqwvy5" target="_blank" rel="noopener">Pics</a></span><div class="sub">Cascade Controls · Adapters · Towel · Quick Connect · O-Rings · Air Hose · Power Cord · Bottle Fill &amp; Bank Fill Procedures</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/squad61/sq61-aircascade.jpg" width="825" height="1100" alt="Squad 61 driver's side rear cabinet air cascade control panel" loading="lazy">
@@ -21642,6 +21682,41 @@ rigSearch('t62-search', 't62-guide');
         </div>
         <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Generator cord," "shore cord," "extension cord," "power lead."</p></div>
         <div class="callout callout-warn"><span class="callout-icon">⚡</span><div class="callout-content"><strong>Rookie Mistake — Running a Damaged Cord</strong>A cracked jacket or a bent/missing ground pin turns a convenience item into a shock hazard, especially near the cascade's wet-towel-and-metal environment. Inspect before every use. Damaged cord goes out of service, not back in the cabinet.</div></div>
+      </div>
+    </div>
+
+
+    <!-- PROCEDURE: FILLING SCBA BOTTLES -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">How to Fill the Air Bottles (SCBA Cylinders)</div><span class="card-aka">AKA: Bottle fill, filling bottles, "topping off," cascade fill</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>This is the step-by-step from the Squad 61 doc for refilling SCBA bottles off the rig's cascade. You're cascading: you pull from the bank with the lowest pressure that's still higher than the bottle, let it equalize, then step up to the next bank until the bottle's full. That order is the whole point — it saves the high banks for last so you can keep filling bottles all night.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>The steps (per the doc)</div><ol><li>Put the SCBA bottles (1 or 2) into the middle.</li><li>Screw on the bottle, open the SCBA air flow.</li><li>Open the top left valve.</li><li>Choose the bank with the <strong>lowest pressure but higher than the bottle</strong>.</li><li>If it equalizes and the bottle isn't at 4500, choose the next bank.</li><li>Once at the right level, close the bank.</li><li>Close the valve to all banks.</li><li>Close the valve to the SCBA tank.</li><li>Bleed the valve.</li><li>Unscrew the bottle / quick release.</li></ol></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Filling bottles," "cascading a bottle," "topping off," "running the cascade."</p></div>
+        <div class="callout callout-danger"><span class="callout-icon">☠️</span><div class="callout-content"><strong>Rookie Mistake — Skipping the Bleed</strong>Steps 7 through 10 exist so there's no pressure left in the line when you unscrew. Probies get the bottle full, get excited, and go straight to unscrewing. A 4500 PSI fitting letting go next to your face will hurt you badly. Close the banks, close the bottle, bleed, THEN unscrew. Every time, in that order.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Starting on the Highest Bank</strong>Go straight to the fullest bank and you'll drain the high-pressure air you need to finish every other bottle on scene. Lowest bank that's still higher than the bottle first, then step up. That's what "cascade" means.</div></div>
+      </div>
+    </div>
+
+    <!-- PROCEDURE: FILLING SQUAD 61 BANKS -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">How to Fill the Air Banks on Squad 61</div><span class="card-aka">AKA: Refilling the cascade, filling the banks, "topping off the Squad"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The banks on the Squad don't refill themselves. After the Squad has been used to fill bottles, it gets refilled from the station cascade and compressor at Station 61 using the blue hose. This is the procedure from the doc. The compressor stops on its own at 6000.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>The steps (per the doc)</div><ol><li>Pull the blue hose to the Squad.</li><li>Hook the hose up to the fill input.</li><li>Copy the hours and date into the book.</li><li>Open the banks at Station 61 one at a time, lower to higher, to fill the SQ 61 banks.</li><li>If the SQ 61 banks are not fully filled, turn the knobs on the back of the station cascade to Reel and Cascade.</li><li>Hit the start button — the compressor will fill the banks on SQ 61 and stop at 6000.</li><li>Once complete, turn off the fill valve on SQ 61.</li><li>Bleed the line.</li><li>Disconnect the blue hose.</li><li>Bleed the blue hose.</li><li>Roll the hose back up on the reel.</li><li>Turn the compressor back on to fill the banks of Station 62.</li><li>Let someone at 62 know to close the valves when complete.</li></ol></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Filling the banks," "refilling the cascade," "hooking up the blue hose."</p></div>
+        <div class="callout callout-danger"><span class="callout-icon">☠️</span><div class="callout-content"><strong>Rookie Mistake — Disconnecting a Charged Hose</strong>Notice the doc has you bleed the line BEFORE you disconnect, and bleed the blue hose again after. Those steps are not optional. Disconnecting a hose that still has high-pressure air in it can whip the fitting into you. Close, bleed, then disconnect.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">📓</span><div class="callout-content"><strong>Rookie Mistake — Forgetting the Last Two Steps</strong>The job isn't done when the Squad is full. Log the hours and date in the book, turn the compressor back on for Station 62's banks, and tell somebody at 62 to close the valves. Skip that and the next crew finds empty banks — or valves left open — and nobody knows why.</div></div>
       </div>
     </div>
 
@@ -23245,7 +23320,7 @@ rigSearch('t62-search', 't62-guide');
   <section class="comp-section" id="sq61-lights">
     <div class="section-header">
       <div class="section-icon">💡</div>
-      <div><h2>Lights Compartment</h2><div class="sub">Handheld Controller · Voltage/Amps Display · Circuit Panel</div></div>
+      <div><h2>Lights Compartment</h2><div class="sub">Command Light Handheld Controller · Voltage/Amps Display · Circuit Panel · Scene &amp; Tower Lights · Cord Reels · Generator</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/squad61/sq61-lights.jpg" width="825" height="1100" alt="Squad 61 Command Light handheld controller: three light buttons, beacon and rotate buttons, hold-both-to-activate power, raise/lower rockers, stop and park buttons" loading="lazy">
@@ -23256,18 +23331,18 @@ rigSearch('t62-search', 't62-guide');
     <button type="button" class="photo-thumb" onclick="sq61OpenLightbox('images/squad61/thumbs/sq61-lights-t02.jpg')"><img src="images/squad61/thumbs/sq61-lights-t02.jpg" width="800" height="600" alt="Squad 61 Marion high voltage power distribution panel: main, cord reel, quartz light, light tower and cab receptacle breakers" loading="lazy"></button>
   </div>
 
-    <div class="callout callout-tip"><span class="callout-icon">🧭</span><div class="callout-content"><strong>Newly Added to the Doc — Walk It Yourself</strong>This compartment was just added to the Squad 61 inventory doc. The doc lists the three items below and nothing more, so open it up on your next rig check, put your hands on each control, and have your engineer or officer walk you through how our rig's lighting system is set up. Don't take this page's word over what's actually in the compartment.</div></div>
+    <div class="callout callout-tip"><span class="callout-icon">🧭</span><div class="callout-content"><strong>Walk It Yourself</strong>The Squad 61 doc now covers the controller, the lights, the cord reels, and how the generator gets turned on and off. Open this compartment on your next rig check, put your hands on each control, and have your engineer or officer walk you through it. Don't take this page's word over what's actually on the rig.</div></div>
 
     <!-- HANDHELD CONTROLLER -->
     <div class="equip-card">
       <div class="card-header" onclick="sq61Toggle(this)">
-        <div><div class="card-title">Handheld Controller</div><span class="card-aka">AKA: Light controller, pendant, remote, "the clicker"</span></div>
+        <div><div class="card-title">Handheld Controller — Command Light</div><span class="card-aka">AKA: Command Light controller, light controller, pendant, remote, "the clicker"</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The handheld control you use to run the rig's scene lighting from outside the cab. It lives in the Lights Compartment with the rest of the lighting controls. Separate from the Light Tower Controller in the Driver's Side Front Compartment — know which one you've got in your hand and what it runs before you start pushing buttons.</p></div>
-          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Control buttons / switches:</strong> Learn what each one does on OUR rig during a rig check, not at 0300 on a dark highway.</li><li><strong>Cord or wireless link:</strong> Check which it is. If corded, don't kink it, slam a door on it, or leave it dangling in the road.</li></ul></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The Command Light handheld controller — the control you use to run the rig's scene lighting from outside the cab. It lives in the Lights Compartment with the rest of the lighting controls. Separate from the Light Tower Controller in the Driver's Side Front Compartment — know which one you've got in your hand and what it runs before you start pushing buttons.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Top-left buttons (3):</strong> Per the doc, the <em>middle</em> one of the three does nothing on our rig. Don't waste time mashing it.</li><li><strong>P button:</strong> Beds (stows) the tower.</li><li><strong>Stop button:</strong> Stops the bedding or the rotation — your "freeze it right now" button.</li><li><strong>Everything else:</strong> Learn what each one does on OUR rig during a rig check, not at 0300 on a dark highway.</li><li><strong>Cord or wireless link:</strong> Check which it is. If corded, don't kink it, slam a door on it, or leave it dangling in the road.</li></ul></div>
         </div>
         <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Handheld," "light controller," "pendant," "remote." Don't confuse it with the Light Tower Controller up front or the wireless winch remote — three different remotes on one rig, and grabbing the wrong one wastes time.</p></div>
         <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Lighting Before Looking</strong>Before you raise or swing any light, look up and look around. Overhead wires, tree limbs, and crews standing in the way are all real. Lights get raised into wires and hit people when somebody hits a button without looking. Eyes first, then thumbs.</div></div>
@@ -23303,6 +23378,103 @@ rigSearch('t62-search', 't62-guide');
         </div>
         <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Breaker panel," "breaker box," "load center," "distribution panel."</p></div>
         <div class="callout callout-danger"><span class="callout-icon">⚡</span><div class="callout-content"><strong>Rookie Mistake — Resetting a Breaker Over and Over</strong>A breaker trips for a reason. Reset it once. If it trips again, STOP. Something is overloaded, shorted, or wet. Keep slamming it back on and you're asking for a fire or a shock. Shed some load, find the problem, and tell your officer.</div></div>
+      </div>
+    </div>
+
+
+    <!-- ROAD SIDE LIGHTS -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">2 Lights — Road Side (300 Watts Each)</div><span class="card-aka">AKA: Driver's side scene lights, side floods, "road side lights"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Two scene lights mounted on the road (driver's) side of the Squad, 300 watts each per the doc. They light up the work area alongside the rig.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>2 light heads:</strong> 300 watts each — 600 watts total.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Scene lights," "side lights," "road side floods."</p></div>
+        <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Lighting Up Traffic</strong>On a highway job these face the traffic lane. Make sure they're lighting your work, not blinding oncoming drivers who are already struggling to see your scene.</div></div>
+      </div>
+    </div>
+
+    <!-- CURBSIDE LIGHTS -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">2 Lights — Curbside (300 Watts)</div><span class="card-aka">AKA: Officer's side scene lights, curb lights, side floods</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Two scene lights on the curb (officer's) side of the Squad, 300 watts each per the doc. Same job as the road side lights, other side of the truck.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>2 light heads:</strong> 300 watts each — 600 watts total.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Curb lights," "officer's side scene lights," "side floods."</p></div>
+        <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Forgetting Which Side Is Which</strong>"Road side" is the driver's side, "curbside" is the officer's side. When your officer says "light up the curbside," don't make them repeat it.</div></div>
+      </div>
+    </div>
+
+    <!-- LIGHT TOWER LIGHTS -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">8 Lights on the Light Tower (300 Watts Each)</div><span class="card-aka">AKA: Tower lights, mast lights, Command Light head, "the tower"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The light tower carries eight lights, 300 watts each per the doc — 2400 watts total. This is the big overhead light that turns a dark scene into daylight. It's raised, rotated and bedded with the Command Light handheld controller.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>8 light heads:</strong> 300 watts each — 2400 watts total.</li><li><strong>Tower / mast:</strong> Raises and rotates the light head. "P" on the controller beds it; "Stop" freezes it.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Light tower," "mast," "Command Light," "the tower."</p></div>
+        <div class="callout callout-danger"><span class="callout-icon">☠️</span><div class="callout-content"><strong>Rookie Mistake — Driving Off With the Tower Up</strong>Before the rig moves, the tower is bedded — every time. Use P to bed it and watch it come all the way down. Leaving the tower up and pulling away will tear it off the truck or bring down a wire. Look up before you raise it, too.</div></div>
+      </div>
+    </div>
+
+    <!-- GENERATOR OFF SWITCH -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">Generator Off Switch (in the Cascade Compartment)</div><span class="card-aka">AKA: Gen kill switch, generator shutoff, "the off switch"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Per the doc, the switch to shut the generator <strong>off</strong> is not in the Lights Compartment — it's inside the Cascade compartment (Driver's Side Rear Cabinet). The generator is turned <strong>on</strong> from the cab. On and off live in two different places, so learn both.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Location:</strong> Inside the Driver's Side Rear Cabinet — Air Cascade.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Gen off switch," "generator kill," "shutoff."</p></div>
+        <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Hunting for the Off Switch in the Wrong Compartment</strong>When something's wrong and the generator needs to come off NOW, you don't have time to search. It's in the Cascade compartment. Put your hand on it during your next rig check so you know exactly where it is.</div></div>
+      </div>
+    </div>
+
+    <!-- CORD REELS -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">2 Cord Reels — 200 Feet Each (120 Amps)</div><span class="card-aka">AKA: Electrical reels, power reels, cord reels, "the reels"</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Two cord reels, 200 feet each, listed in the doc as 120 amps. These carry power from the Squad's generator out to lights and tools working away from the rig.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>2 reels:</strong> 200 feet of cord each.</li><li><strong>Rating:</strong> 120 amps per the doc.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Cord reels," "power reels," "electrical reels."</p></div>
+        <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Leaving the Cord Kinked or Wet</strong>Pull only the cord you need, keep the connections out of standing water, and roll it back on clean when you're done. Damaged cord goes out of service and gets reported — it does not go back on the reel.</div></div>
+      </div>
+    </div>
+
+    <!-- GENERATOR OPERATION -->
+    <div class="equip-card">
+      <div class="card-header" onclick="sq61Toggle(this)">
+        <div><div class="card-title">Generator — On From the Cab (Don't Run the Plasma Cutter)</div><span class="card-aka">AKA: Gen, onboard generator, power plant</span></div>
+        <div class="toggle-btn">+</div>
+      </div>
+      <div class="card-body">
+        <div class="entry-grid">
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>Per the doc, the generator is turned <strong>on in the cab</strong> through the secondary menu — select <strong>Generator On</strong>. It powers the lights and cord reels in this compartment. The doc is also clear: the generator <strong>cannot power the plasma cutter efficiently, so don't use it</strong> for that.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>On:</strong> Cab, secondary menu → Generator On.</li><li><strong>Off:</strong> Switch inside the Cascade compartment.</li><li><strong>Load:</strong> 12 lights at 300 watts = 3600 watts with everything lit. Watch the Voltage/Amps Display as you add loads.</li></ul></div>
+        </div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Gen," "onboard generator," "power plant."</p></div>
+        <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Rookie Mistake — Plugging the Plasma Cutter Into the Generator</strong>The doc says don't, so don't. The generator can't run it efficiently. You'll get a cutter that doesn't cut and a generator straining under the load at the exact moment the crew is counting on it.</div></div>
       </div>
     </div>
 

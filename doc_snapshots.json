@@ -919,7 +919,7 @@
     }
   },
   "Squad 61": {
-    "saved_at": "2026-12-12T13:48:18.285657+00:00",
+    "saved_at": "2026-12-13T18:41:41.292131+00:00",
     "compartments": {
       "Drivers Side Front Compartment": [
         "Light Tower Controller",
@@ -953,7 +953,9 @@
         "Quick connect for SCBA",
         "O-rings",
         "Air Hose for SCBA Filling",
-        "Power cord from generator"
+        "Power cord from generator",
+        "How to fill the Air bottles:",
+        "How to fill the air banks on Squad 61"
       ],
       "Officer Front Compartments": [
         "Little Giant ladder",
@@ -1064,9 +1066,16 @@
         "Safety Flares"
       ],
       "Lights Compartment": [
-        "Handheld Controller",
+        "Handheld Controller - Command Light - Middle button of the 3 top left buttons does nothing, P = bed the tower, stop stops the bedding or rotation,",
         "Voltage/Amps Display",
-        "Circuit Panel"
+        "Circuit Panel",
+        "2 Lights Road Side 300 watts each",
+        "2 lights Curbside 300 watts",
+        "8 lights on the Light Tower 300 watts each",
+        "Off switch for generator inside the Cascade compartment",
+        "2 cord reels 200\u2019 feet each (120 amps)",
+        "Generator cannot power plasma cutter efficient enough so dont use",
+        "Genreator is turned on in the cab via secondary menu - Generator On"
       ]
     }
   },
@@ -1089,7 +1098,7 @@
     }
   },
   "Tower 62": {
-    "saved_at": "2026-12-13T13:47:55.458071+00:00",
+    "saved_at": "2026-12-13T18:41:41.311694+00:00",
     "compartments": {
       "Tower 62": [
         "2000gpm pump",
@@ -1177,7 +1186,7 @@
       "Officers Side Middle Compartment": [
         "2x Flat Head Axes",
         "2x Haligans",
-        "2x Pick Axes",
+        "2x Pickaxes",
         "2x Sledge Hammer",
         "4x Shovels",
         "K tool",
@@ -1246,7 +1255,7 @@
     }
   },
   "Snorkel 61": {
-    "saved_at": "2026-08-25T13:27:23.134139+00:00",
+    "saved_at": "2026-12-13T18:41:41.330457+00:00",
     "compartments": {
       "Snorkel 61Compartment": [
         "75ft Aerial\u200b",
@@ -1263,7 +1272,9 @@
         "250\u2019 of cord on both sides"
       ],
       "Drivers Side Generator Compartment": [
-        "10KW Generator"
+        "10KW Generator",
+        "2 Big lights -  draw 1500 watts",
+        "2 Smaller lights  - draw 750 watts"
       ],
       "Drivers Side Engineers Compartment": [
         "100\u2019 x 2\u00bd\u201d high rise pack with and smooth bore nozzle\u200b",
