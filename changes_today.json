@@ -1,1 +1,15 @@
-{}
+{
+  "Tower 62": {
+    "Drivers Side Rear Compartment": [
+      "Changed: RASP Rope line -> RASP Rope line (bead every 50 feet for reporting to command and self awareness)"
+    ],
+    "Rear Engine Compartment": [
+      "Added: 6\u2019 dry wall hook",
+      "Added: 8\u2019 dry wall hook",
+      "Changed: 5\u201d 250\u2019 Hose -> 5\u201d 300\u2019 Hose",
+      "Removed: 10\u2019 Pike Pole",
+      "Removed: 2x 6\u2019 Pike Poles",
+      "Removed: 2x 8\u2019 pike Poles"
+    ]
+  }
+}

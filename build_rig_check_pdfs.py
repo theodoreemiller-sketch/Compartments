@@ -1368,7 +1368,7 @@ VEHICLES['t62'] = {
         ("Driver Side Rear Compartment — SCBAs", [
             "3 SCBAs",
             "RIT Pack (Flashlight, Wire Cutter, 200' Webbing)",
-            "RASP Rope Line",
+            "RASP Rope Line (Bead Every 50' — for Reporting to Command & Self-Awareness)",
         ]),
         ("Driver Side Rear Compartment — Generator", [
             "30 Amp Generator",
@@ -1381,15 +1381,14 @@ VEHICLES['t62'] = {
         ]),
         ("Rear Engine Compartment", [
             "3\" 350' Hose",
-            "5\" 250' Hose",
+            "5\" 300' Hose",
             "2× 35' 2-Section Extension Ladders",
             "28' 2-Section Extension Ladder",
             "2× 20' Roof Ladders",
             "16' Roof Ladder",
             "12' Pike Pole",
-            "10' Pike Pole",
-            "2× 8' Pike Poles",
-            "2× 6' Pike Poles",
+            "8' Dry Wall Hook",
+            "6' Dry Wall Hook",
             "10' Folding Ladder",
             "12' Folding Ladder",
             "5 New York Hooks",

@@ -919,7 +919,7 @@
     }
   },
   "Squad 61": {
-    "saved_at": "2026-12-13T18:41:41.292131+00:00",
+    "saved_at": "2026-12-15T13:49:40.162705+00:00",
     "compartments": {
       "Drivers Side Front Compartment": [
         "Light Tower Controller",
@@ -1098,7 +1098,7 @@
     }
   },
   "Tower 62": {
-    "saved_at": "2026-12-13T18:41:41.311694+00:00",
+    "saved_at": "2026-12-15T13:49:40.184407+00:00",
     "compartments": {
       "Tower 62": [
         "2000gpm pump",
@@ -1145,7 +1145,7 @@
       "Drivers Side Rear Compartment": [
         "3 SCBAs",
         "Rit Pack with flash light wire cutter and webbing 200 ft",
-        "RASP Rope line",
+        "RASP Rope line (bead every 50 feet for reporting to command and self awareness)",
         "30 Amp generator",
         "200 Electrical Cable",
         "Extension cords",
@@ -1156,15 +1156,14 @@
       ],
       "Rear Engine Compartment": [
         "3\u201d 350\u2019 hose",
-        "5\u201d 250\u2019 Hose",
+        "5\u201d 300\u2019 Hose",
         "2 35\u2019 2 Section Extension Ladders",
         "28\u2019 2 section Extension Ladder",
         "2 20\u2019 Roof Ladders",
         "16\u2019 Roof Ladder",
         "12\u2019Pike Pole",
-        "10\u2019 Pike Pole",
-        "2x 8\u2019 pike Poles",
-        "2x 6\u2019 Pike Poles",
+        "8\u2019 dry wall hook",
+        "6\u2019 dry wall hook",
         "10\u2019 Folding Ladder",
         "12\u2019 Folding Ladder",
         "5 New York Hooks",
