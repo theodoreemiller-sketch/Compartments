@@ -1,15 +1,21 @@
 {
-  "Tower 62": {
-    "Drivers Side Rear Compartment": [
-      "Changed: RASP Rope line -> RASP Rope line (bead every 50 feet for reporting to command and self awareness)"
+  "Medic 62": {
+    "Drivers Side Under Single Seat": [
+      "Removed: OB pack (obstetrical)"
     ],
-    "Rear Engine Compartment": [
-      "Added: 6\u2019 dry wall hook",
-      "Added: 8\u2019 dry wall hook",
-      "Changed: 5\u201d 250\u2019 Hose -> 5\u201d 300\u2019 Hose",
-      "Removed: 10\u2019 Pike Pole",
-      "Removed: 2x 6\u2019 Pike Poles",
-      "Removed: 2x 8\u2019 pike Poles"
+    "Front Interior Cabinet": [
+      "Added: Glucose Test Strips",
+      "Changed: Masks & gloves -> PPE Masks & gloves",
+      "Changed: Ring cutter -> Ring Cutter (now listed in the Top Drawer)"
+    ],
+    "Officers Side Double Bench": [
+      "Added: Spare Blood Pressure Cuff"
+    ],
+    "Officers Side Upper Interior Cabinet": [
+      "Removed: Aluminum Foil"
+    ],
+    "Officier Side Front Compartment": [
+      "Added: Extra Batteries"
     ]
   }
 }

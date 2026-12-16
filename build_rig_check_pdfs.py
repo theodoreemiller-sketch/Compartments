@@ -1688,6 +1688,7 @@ VEHICLES['m62'] = {
         ]),
         ("Officer Side Front Compartment", [
             "LUCAS Device (Mechanical CPR)",
+            "Extra Batteries (LUCAS)",
         ]),
         ("Front Lower Interior Cabinet", [
             "Breathing Bag",
@@ -1696,10 +1697,11 @@ VEHICLES['m62'] = {
         ("Front Interior Cabinet", [
             "Clear Cabinet: IV Fluid Warmer",
             "Clear Cabinet: Portable Suction (unplug before using)",
-            "Clear Cabinet: Masks & Gloves",
+            "Clear Cabinet: Glucose Test Strips",
+            "Clear Cabinet: PPE Masks & Gloves",
             "Top Drawer: Syringes, IVs, Band-Aids, IV Tubing",
+            "Top Drawer: Ring Cutter",
             "Bottom Drawer: IV Fluids, Magnesium, Dopamine, IV Tubing, Med Boxes",
-            "Ring Cutter",
         ]),
         ("Driver's Side Front Interior Cabinet", [
             "CPAP (Continuous Positive Airway Pressure)",
@@ -1731,17 +1733,16 @@ VEHICLES['m62'] = {
             "Hot/Cold Packs",
             "Arm Slings",
             "Triangular Bandages",
-            "Aluminum Foil",
         ]),
         ("Officer Side Double Bench", [
             "Triage Bags",
             "Tarp (Black Cover)",
             "Blankets (also stored above)",
+            "Spare Blood Pressure Cuff",
         ]),
         ("Driver Side Under Single Seat", [
             "ACR (Ambulance Child Restraint, Weight-Coded)",
             "Restraints (Psych)",
-            "OB Pack (Obstetrical)",
         ]),
         ("Driver Side Interior Countertop", [
             "Infectious Waste Bin",

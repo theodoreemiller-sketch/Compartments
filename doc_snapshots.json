@@ -1403,7 +1403,7 @@
     }
   },
   "Medic 62": {
-    "saved_at": "2026-12-10T14:09:16.188059+00:00",
+    "saved_at": "2026-12-16T13:49:14.479254+00:00",
     "compartments": {
       "Inside The Cab": [
         "Maps",
@@ -1445,7 +1445,8 @@
         "Hare Traction"
       ],
       "Officier Side Front Compartment": [
-        "Lucas"
+        "Lucas",
+        "Extra Batteries"
       ],
       "Front Lower Interior Cabinet": [
         "Breathing Bag",
@@ -1455,18 +1456,18 @@
         "Clear Cabinet\u200b",
         "IV fluid warmer\u200b",
         "Portable suction\u200b (unplug before using)",
-        "Masks & gloves\u200b",
+        "Glucose Test Strips",
+        "PPE Masks & gloves\u200b",
         "Syringes\u200b",
         "IVs\u200b",
         "Band-Aids\u200b",
         "IV tubing\u200b",
-        "Bottom Drawer\u200b",
+        "Ring Cutter",
         "IV fluids\u200b",
         "Mag\u200bneseum",
         "Dopamine\u200b",
         "IV tubing\u200b",
-        "Med boxes\u200b",
-        "Ring cutter"
+        "Med boxes\u200b"
       ],
       "Drivers Side Front Interior Cabinet": [
         "CPAP (Continuous Positive Airway Pressure)\u200b",
@@ -1497,19 +1498,18 @@
       "Officers Side Upper Interior Cabinet": [
         "hot/cold packs",
         "Arm Slings",
-        "Triangular Bandages",
-        "Aluminum Foil"
+        "Triangular Bandages"
       ],
       "Officers Side Double Bench": [
         "Triage bag\u200bs",
         "Tarp (black cover)",
-        "Blankets (also above)\u200b"
+        "Blankets (also above)\u200b",
+        "Spare Blood Pressure Cuff"
       ],
       "Drivers Side Under Single Seat": [
         "ACR (Ambulance Child Restraint, coded by",
         "weight)\u200b",
-        "Restraints (psych)\u200b",
-        "OB pack (obstetrical)\u200b"
+        "Restraints (psych)\u200b"
       ],
       "Drivers Side Interior Countertop": [
         "Infectious waste bin\u200b",
