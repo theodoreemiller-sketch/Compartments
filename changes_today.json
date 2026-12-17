@@ -1,21 +1,7 @@
 {
-  "Medic 62": {
-    "Drivers Side Under Single Seat": [
-      "Removed: OB pack (obstetrical)"
-    ],
-    "Front Interior Cabinet": [
-      "Added: Glucose Test Strips",
-      "Changed: Masks & gloves -> PPE Masks & gloves",
-      "Changed: Ring cutter -> Ring Cutter (now listed in the Top Drawer)"
-    ],
-    "Officers Side Double Bench": [
-      "Added: Spare Blood Pressure Cuff"
-    ],
-    "Officers Side Upper Interior Cabinet": [
-      "Removed: Aluminum Foil"
-    ],
-    "Officier Side Front Compartment": [
-      "Added: Extra Batteries"
+  "Tower 62": {
+    "Rear Truck Compartment": [
+      "Renamed compartment: Rear Engine Compartment -> Rear Truck Compartment (same 14 ladders, hooks and hose; no items added or removed)"
     ]
   }
 }

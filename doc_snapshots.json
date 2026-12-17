@@ -919,7 +919,7 @@
     }
   },
   "Squad 61": {
-    "saved_at": "2026-12-15T13:49:40.162705+00:00",
+    "saved_at": "2026-12-17T13:49:14.194217+00:00",
     "compartments": {
       "Drivers Side Front Compartment": [
         "Light Tower Controller",
@@ -1098,7 +1098,7 @@
     }
   },
   "Tower 62": {
-    "saved_at": "2026-12-15T13:49:40.184407+00:00",
+    "saved_at": "2026-12-17T13:49:14.222269+00:00",
     "compartments": {
       "Tower 62": [
         "2000gpm pump",
@@ -1154,20 +1154,21 @@
         "Road Salt",
         "Safety Harness for Tower Climbing"
       ],
-      "Rear Engine Compartment": [
+      "Rear Truck Compartment": [
         "3\u201d 350\u2019 hose",
         "5\u201d 300\u2019 Hose",
         "2 35\u2019 2 Section Extension Ladders",
         "28\u2019 2 section Extension Ladder",
         "2 20\u2019 Roof Ladders",
         "16\u2019 Roof Ladder",
-        "12\u2019Pike Pole",
-        "8\u2019 dry wall hook",
-        "6\u2019 dry wall hook",
+        "12\u2019 Pike Pole",
+        "8\u2019 Dry wall hook",
+        "6\u2019 Dry  wall hook",
         "10\u2019 Folding Ladder",
         "12\u2019 Folding Ladder",
-        "5 New York Hooks",
-        "2 Dry Wall Hooks 6\u2019 and 8\u2019"
+        "2x 6\u2019 New York Hooks",
+        "2x 8\u2019 New York Hooks",
+        "10\u2019 New York Hook"
       ],
       "Officers Side Rear Compartment": [
         "Road sand",
@@ -1183,11 +1184,13 @@
         "130\u2019 Utility Rope"
       ],
       "Officers Side Middle Compartment": [
-        "2x Flat Head Axes",
+        "2x Flat Head Axes not pair with Haligan",
+        "2x Flat Head Axes paired with Haligan",
         "2x Haligans",
-        "2x Pickaxes",
+        "2x Pick Axes",
         "2x Sledge Hammer",
-        "4x Shovels",
+        "2x Scoop Shovels",
+        "2x Flat ended Shovels",
         "K tool",
         "Bolt cutters"
       ],
@@ -1223,7 +1226,8 @@
         "Clear Plastic Box (Extra Sterile Gloves, N95, Eye Protection, gowns, Bio Bags )",
         "2 SCBA mask size M",
         "TIC in Officers Seat",
-        "Yellow bags and blue plastic with small rope",
+        "2x Yellow plastic bootie",
+        "2x Blue plastic smock",
         "Hot stick",
         "4-Gas CO Meter (O\u2082, CO, H\u2082S, Combustible Gas)",
         "Gas Trac (Methane Meter) natural gas"
@@ -1403,7 +1407,7 @@
     }
   },
   "Medic 62": {
-    "saved_at": "2026-12-16T13:49:14.479254+00:00",
+    "saved_at": "2026-12-17T13:49:14.256500+00:00",
     "compartments": {
       "Inside The Cab": [
         "Maps",
