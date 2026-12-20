@@ -73,3 +73,51 @@ This is a platform-level restriction on the sandbox itself. It is not a credenti
 - `changes_today.json` is the intra-run handoff between the two phases of `morning-doc-sync`. Phase 1 resets it to `{}` as its first step, then records `{vehicle: {compartment: ["Added: …" / "Removed: …" / "Changed: old -> new" / "Moved: …", ...]}}` for every vehicle whose doc changed in any way (via `sync_helper.reset_changes_today()` / `get_doc_changes()` / `record_change()`) before overwriting the snapshot baseline. Phase 2, at the end of that same run, reads it and drafts a single digest "New Item" alert email covering every affected vehicle that day — never one email per vehicle, to avoid flooding the chief's inbox. If that day's `index.html` change couldn't be published to GitHub (see point 4 of the GitHub Sync rule above), Phase 2's email must also carry the unresolved-publish warning — send the digest either way, but don't let a stuck push go unmentioned just because there happened to be no new equipment items to report that day. The standalone `vehicle-new-item-email-alert` scheduled task is disabled (superseded, not deleted) — it used to run ~55 minutes later as a separate task with its own baseline snapshot and its own git sync; merging it into `morning-doc-sync` as Phase 2 gave true completion-based sequencing (no fixed time gap to guess at) and means the email-drafting step no longer needs git or file-deletion permissions at all. Don't repurpose `changes_today.json` for anything else; it's a same-day, single-purpose handoff, fully overwritten every run.
 - **Digest email reports EVERY doc change, not just new items (rule added 2026-12-01 at Ted's request).** Anything that changed in a vehicle doc since the last snapshot goes in the email: added items, removed items, wording/quantity changes (e.g. "Rit Pack" → "Rit Pack with flash light, wire cutter and webbing 200 ft"), corrections (5' → 5" LDH), items going missing or coming back into service (e.g. "Suppressall (missing)" → "1 Suppressall"), and rig notes (e.g. "No longer has fish stuffed animal"). Use `sync_helper.get_doc_changes(vehicle, new_doc_text)` (call BEFORE `save_snapshot()`), which returns `{compartment: ["Added: …", "Removed: …", "Changed: old -> new", …]}`, and pass that to `record_change()`. Only filter out pure noise — a compartment that was merely renamed or moved with the same items, or whitespace/formatting-only edits — and if an item moved between compartments, report it once as "Moved: item (Old Compartment -> New Compartment)" instead of a remove + add. `get_added_items()` is kept for backward compatibility but is no longer what feeds the email. Subject prefix stays "New Item:" / "New Items:" because the sender Apps Script matches on it.
 - `sync_helper.py`'s `parse_html_section()` raises `SyncParseError` (added 2026-08-18) when a vehicle's section markup can't be parsed cleanly — a wrong `VEHICLE_SECTION_IDS` id, a renamed CSS class, or partially-dropped compartments all surface as a loud, specific error instead of a silently wrong diff. Don't catch `SyncParseError` and fall back to treating it as "0 compartments" — it means the parser or the markup needs fixing before that vehicle's diff can be trusted. See the exception's docstring and the HISTORY/WARNING note on `parse_html_section()` for the three real bugs (Engine 62, Brushtruck 62, Medic 62) this replaced a comment-only warning for.
+
+## Main Photo Caption Date — MANDATORY RULE
+*(Added 2026-12-19 at Ted's request; changed the same day to use the date sent, labeled "Pic added".)*
+
+The main ("hero") photo of each section has a caption: `<div class="compartment-photo-caption"><strong>📷 As Installed</strong>Description, as installed</div>`. Thumbnails have no caption.
+
+When Ted sends a photo that becomes a main photo (new or replacing one):
+1. **Always add the date sent.** The bold label becomes `📷 Pic added: MM/DD/YYYY`, using the date of the message Ted sent the photo in, in his time zone (America/Chicago). Example: `📷 Pic added: 12/19/2026`. Keep the description text after it.
+2. **Use the date sent even if the photo has a different date inside it.** Don't read or use EXIF dates.
+3. If Ted sends several photos over more than one day, each photo gets the date of the message it came in.
+4. Photos already on the page before 12/19/2026 keep `📷 As Installed`; don't add dates to them unless Ted asks.
+
+## Photo Labeling — MANDATORY RULES
+*(Added 2026-12-19, rewritten the same day at Ted's request. Done so far: Engine 62 (12/17–18), Engine 61 (12/18), Utility 61 (12/19).)*
+
+Every study guide photo gets a short label burned into a dark bar across the top, so a rookie knows what they're looking at without reading the card. All tooling is in `Claude outputs/photo-labels/`.
+
+**Only Ted starts a labeling job.** He says he's ready and names the vehicle. Never start one on your own, never pick the next vehicle, and never label from a scheduled task. There is no fixed pace: one job per "ready" from Ted.
+
+### Round 1: draft labels (Ted says "ready, label <Vehicle>")
+1. **List the photos.** Use `manifest.json` (filter `src` on `images/<rig folder>/`). Number them in manifest order, starting at 1. That number is the "Photo #" on the sheet and the contact sheets.
+2. **Look at every photo.** Make numbered contact sheets of the UNSTAMPED photos in `sheets/`, stage them and view each one. Label from what is actually visible, checked against that compartment's `comp_items` in the manifest and the vehicle's Google Doc. Never label from the filename alone.
+3. **Don't ask Ted questions.** For anything unclear, make your best estimate and mark it Check or Unsure on the sheet with the reason.
+4. **Write `<rigfolder>_labels.json`** (`{"<filename>": "<label>"}`).
+5. **Stamp a PREVIEW only:** `python3 stamp_labels.py <rigfolder> <rigfolder>_labels.json preview/<rigfolder>`. The third argument keeps the live `images/` files untouched, so nothing unreviewed reaches GitHub at the 8:15 AM push. Never edit or delete anything in `originals/`.
+6. **Give Ted the labeled photos, numbered.** Make `sheets/<Vehicle> photos 1-12.jpg`, `13-24`, and so on (12 per sheet, with the Photo # above each) from the preview images. Check every bar is readable, then send them.
+7. **Give Ted the review Google Sheet.** Copy the template **"Engine 62 photo labels review"** (Drive file `1WurL9rBU-MXlCv8QC7hPE3WU4nNfH4ZhcJ2SgnRc_tw`) with Drive `copy_file`. Title it `"<Vehicle> photo labels review"`, rename the first tab to the vehicle name, clear rows 2+ and write one row per photo. Columns: Photo # | Suggested label | How sure | Your correction | Why I'm unsure | Compartment | Photo file.
+   - **Sure**: the item is plainly readable or unmistakable. Add evidence in "Why I'm unsure" when useful ("Bag is marked JUMPER CABLES").
+   - **Check**: a reasonable guess: a generic overview label, an item not in the guide, or assumed wording.
+   - **Unsure**: best estimate between two or more possibilities. Name them.
+   - Every Check/Unsure row MUST explain why. Be honest; don't mark a guess Sure.
+   Then stop and wait for Ted.
+
+### Round 2: apply Ted's check-off (Ted sends back the sheet link)
+8. **Read the sheet.** For every row where "Your correction" is filled in, that text becomes the label. Ted may instead edit the "Suggested label" column directly (he did on Utility 61), so always compare column B with `<rigfolder>_labels.json` too; any difference is his correction. Rows with no change keep the label. Save the old file as `<rigfolder>_labels.prev.json` first.
+9. **Fix punctuation** in Ted's corrections without changing meaning, to match the label style below: Title Case, `&` before the last item, en dash `–` for qualifiers, `½`/`¾` and `"`/`'` for sizes, trimmed spaces. Put the final label for every changed row in the sheet's "Your correction" column so Ted can see it, and list the changes in your reply.
+10. **Stamp LIVE:** update `<rigfolder>_labels.json`, then run `python3 stamp_labels.py <rigfolder> <rigfolder>_labels.json` (no third argument). Make the numbered contact sheets again from `images/` and check them.
+11. **Publishing:** don't push. Leave the stamped images in `images/`; the 8:15 AM auto-push publishes them the next morning. `index.html` doesn't change. Delete `preview/<rigfolder>` only if delete permission is already granted; otherwise leave it.
+12. **Daily email:** don't create a Gmail draft yourself. Add an entry to `photo_labels_pending.json` in the project root (a JSON list, create it if missing): `{"vehicle": "<Vehicle>", "line": "Added: Labels on all <N> pictures on <abbr>", "date": "YYYY-MM-DD"}`. For a re-label of an already-published vehicle, use `"line": "Changed: Updated labels on <N> pictures on <abbr> (e.g. ...)"`. The next morning's `morning-doc-sync` puts it in that day's single digest under `[Photos]`, then clears the file. A day with no entry adds nothing.
+13. **Update the Progress line below.**
+
+**Label style** (match Engine 61/62):
+- Title Case, short, item names as the guide spells them.
+- Join items with `,` and a final `&`. Use an en dash for qualifiers: `Red Bag – Trauma Pack`, `Engine 61 – Front`.
+- `(Open)` for open bags. Sizes as on the rig: `250' Utility Rope Bag`, `2½" Skid Load`.
+- Cover photo = the vehicle name. At most about 3 lines on a phone; shorten long lists instead of cramming.
+
+**Progress:** Engine 62 ✅ · Engine 61 ✅ · Utility 61 ✅ (checked off and stamped 12/19, publishes 12/20) · not started: Engine 60, Engine 63, Utility 62, Brushtruck 62, Squad 61, Tower 62, Snorkel 61, Medic 62.
