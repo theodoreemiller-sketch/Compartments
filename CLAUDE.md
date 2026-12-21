@@ -86,7 +86,7 @@ When Ted sends a photo that becomes a main photo (new or replacing one):
 4. Photos already on the page before 12/19/2026 keep `📷 As Installed`; don't add dates to them unless Ted asks.
 
 ## Photo Labeling — MANDATORY RULES
-*(Added 2026-12-19, rewritten the same day at Ted's request. Done so far: Engine 62 (12/17–18), Engine 61 (12/18), Utility 61 (12/19).)*
+*(Added 2026-12-19, rewritten the same day at Ted's request. Done so far: Engine 62 (12/17–18), Engine 61 (12/18), Utility 61 (12/19), Medic 62 (12/21).)*
 
 Every study guide photo gets a short label burned into a dark bar across the top, so a rookie knows what they're looking at without reading the card. All tooling is in `Claude outputs/photo-labels/`.
 
@@ -120,4 +120,4 @@ Every study guide photo gets a short label burned into a dark bar across the top
 - `(Open)` for open bags. Sizes as on the rig: `250' Utility Rope Bag`, `2½" Skid Load`.
 - Cover photo = the vehicle name. At most about 3 lines on a phone; shorten long lists instead of cramming.
 
-**Progress:** Engine 62 ✅ · Engine 61 ✅ · Utility 61 ✅ (checked off and stamped 12/19, publishes 12/20) · not started: Engine 60, Engine 63, Utility 62, Brushtruck 62, Squad 61, Tower 62, Snorkel 61, Medic 62.
+**Progress:** Engine 62 ✅ · Engine 61 ✅ · Utility 61 ✅ (checked off and stamped 12/19, publishes 12/20) · Medic 62 ✅ (checked off and stamped 12/21, publishes 12/21 8:15; email line goes out 12/22) · not started: Engine 60, Engine 63, Utility 62, Brushtruck 62, Squad 61, Tower 62, Snorkel 61.
