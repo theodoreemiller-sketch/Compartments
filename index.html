@@ -4186,7 +4186,7 @@ window.rigSearch = function(searchInputId, guideId) {
 <section id="home">
   <div class="home-dept">Glen Ellyn Fire Department · Probationary Training</div>
   <div class="home-title">UNOFFICIAL<br>APPARATUS<br><span>STUDY GUIDES</span></div>
-  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/17/2026</div>
+  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/23/2026</div>
   <p class="home-disclaimer" style="background:#7a0c0c; color:#fff; border:3px solid #D9291A; padding:18px 22px; border-radius:8px; font-size:18px; line-height:1.5; font-weight:700; text-align:center; max-width:900px; margin:18px auto;"><strong>"This document is not the source of truth and may contain inaccuracies, nothing can replace going over each compartment with a Fire Fighter or Officer. This guide is meant to help you understand and maintain the knowledge either before or after those meetings"</strong></p>
   <p class="home-sub">Eleven apparatus study guides. Every tool. Every shelf. Every location — explained the way a mentor would explain it, not the way a manual would.</p>
   <p class="home-contact" style="font-family:'JetBrains Mono',monospace; font-size:0.85rem; color:#d8dce8; text-align:center; margin:1.2rem auto 0; max-width:560px;">For errors contact — <a href="mailto:TMiller@glenellynfire.org" style="color:#f5a623; text-decoration:none; border-bottom:1px solid #f5a623;">TMiller@glenellynfire.org</a></p>
@@ -21166,6 +21166,11 @@ rigSearch('t62-search', 't62-guide');
 #sq61-guide .sq61-pics-wrap { display:inline-flex; gap:6px; margin-left:10px; vertical-align:middle; flex-wrap:wrap; }
 #sq61-guide .sq61-pics-btn { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:#1A6B2A !important; background:#fff; border:1px solid #1A6B2A; border-radius:4px; padding:3px 10px; text-decoration:none; white-space:nowrap; transition:background .15s,color .15s; }
 #sq61-guide .sq61-pics-btn:hover { background:#1A6B2A; color:#fff !important; }
+#sq61-guide .sq61-cascade-media { margin:0 0 18px; }
+#sq61-guide .sq61-cascade-media .callout-content { flex:1; min-width:0; }
+#sq61-guide .sq61-media-link { display:block; margin-top:8px; padding:10px 14px; border-radius:6px; background:#fff; border:1px solid #3A5AA0; color:#1A3A7A !important; font-weight:600; text-decoration:none; }
+#sq61-guide .sq61-media-video { background:#B71C1C; border-color:#B71C1C; color:#fff !important; }
+#sq61-guide .sq61-media-link:hover { opacity:.85; }
 @media (max-width:900px) {
   #sq61-guide .layout { flex-direction:column; }
   #sq61-sidebar { display:none; width:100% !important; height:auto !important; position:relative !important; top:auto !important; }
@@ -21610,7 +21615,7 @@ rigSearch('t62-search', 't62-guide');
   <section class="comp-section" id="sq61-ds-cascade">
     <div class="section-header">
       <div class="section-icon">🫁</div>
-      <div><h2>Driver's Side Rear Cabinet — Air Cascade</h2><span class="sq61-pics-wrap"> <a class="sq61-pics-btn" href="https://docs.google.com/document/d/1Rh1wAPC6rb9l7Nrgv4L2C201YfCQRhAvPB7Y_NADOm4/edit?tab=t.0#bookmark=id.2blbgknqwvy5" target="_blank" rel="noopener">Pics</a> <a class="sq61-pics-btn" href="https://docs.google.com/document/d/1MSe8q0xDz0q7TFj67EjQu21im8CJXc9QS_TKpFYkdis/edit?usp=sharing" target="_blank" rel="noopener">Fill &amp; Bank Refill Steps</a></span><div class="sub">Cascade Controls · Adapters · Towel · Quick Connect · O-Rings · Air Hose · Power Cord · Bottle Fill &amp; Bank Fill Procedures</div></div>
+      <div><h2>Driver's Side Rear Cabinet — Air Cascade</h2><span class="sq61-pics-wrap"> <a class="sq61-pics-btn" href="https://docs.google.com/document/d/1Rh1wAPC6rb9l7Nrgv4L2C201YfCQRhAvPB7Y_NADOm4/edit?tab=t.0#bookmark=id.2blbgknqwvy5" target="_blank" rel="noopener">Pics</a></span><div class="sub">Cascade Controls · Adapters · Towel · Quick Connect · O-Rings · Air Hose · Power Cord · Bottle Fill &amp; Bank Fill Procedures</div></div>
     </div>
   <div class="compartment-photo">
     <img src="images/squad61/sq61-aircascade.jpg" width="825" height="1100" alt="Squad 61 driver's side rear cabinet air cascade control panel" loading="lazy">
@@ -21623,7 +21628,6 @@ rigSearch('t62-search', 't62-guide');
     <button type="button" class="photo-thumb" onclick="sq61OpenLightbox('images/squad61/thumbs/sq61-aircascade-t04.jpg')"><img src="images/squad61/thumbs/sq61-aircascade-t04.jpg" width="600" height="800" alt="Squad 61 air cascade — Upper control panel: 4950 PSI relief, SCBA Fill Shut-Off, 0-6000 PSI regulators, H.P. Reel Shut-Off, pressure regulator knobs" loading="lazy"></button>
     <button type="button" class="photo-thumb" onclick="sq61OpenLightbox('images/squad61/thumbs/sq61-aircascade-t05.jpg')"><img src="images/squad61/thumbs/sq61-aircascade-t05.jpg" width="600" height="800" alt="Squad 61 air cascade — Lower control panel: Bank No. 1 through No. 6 OPEN valves and gauges" loading="lazy"></button>
   </div>
-  <div class="callout callout-tip"><span class="callout-icon">📋</span><div class="callout-content"><strong>Step-by-Step: Filling Bottles &amp; Refilling the Banks</strong>The full check-off for filling SCBA cylinders from the cascade and refilling Squad 61's air banks at the station lives here: <a href="https://docs.google.com/document/d/1MSe8q0xDz0q7TFj67EjQu21im8CJXc9QS_TKpFYkdis/edit?usp=sharing" target="_blank" rel="noopener">Cascade System Check-offs →</a> Read it before you ever put your hands on these valves.</div></div>
 
 
     <!-- CASCADE CONTROLS -->
@@ -21643,6 +21647,14 @@ rigSearch('t62-search', 't62-guide');
         <div class="callout callout-warn"><span class="callout-icon">📅</span><div class="callout-content"><strong>Check Hydro Date on the Bottle</strong>Composite SCBA cylinders have a service life and require periodic hydrostatic testing. Out-of-date bottles do NOT get filled. Read the stamp. If you can't find it, ask. An expired bottle is dangerous AND a regulatory violation.</div></div>
       </div>
     </div>
+
+    <!-- CASCADE DOC + VIDEOS (always visible, between Cascade Controls and Adapters) -->
+    <div class="callout callout-tip sq61-cascade-media"><span class="callout-icon">🎬</span><div class="callout-content"><strong>Cascade Check-Offs &amp; Videos</strong>
+      <a class="sq61-media-link" href="https://docs.google.com/document/d/1MSe8q0xDz0q7TFj67EjQu21im8CJXc9QS_TKpFYkdis/edit?usp=sharing" target="_blank" rel="noopener">📄 Cascade System Check-Offs: Filling SCBA Cylinders &amp; Refilling the Air Banks</a>
+      <a class="sq61-media-link sq61-media-video" href="https://drive.google.com/file/d/1m0eZnF0Zs8r8RfIz85FncMDOMx2RGlQP/view?usp=drive_link" target="_blank" rel="noopener">▶ 1. Filling SCBA Cylinders From Squad 61</a>
+      <a class="sq61-media-link sq61-media-video" href="https://drive.google.com/file/d/1kyhOxpUmbqQsciNdWgBThwlvaWzWPkAV/view?usp=drive_link" target="_blank" rel="noopener">▶ 2. Refilling the Squad 61 Banks at Station 62</a>
+      <a class="sq61-media-link sq61-media-video" href="https://drive.google.com/file/d/16n_c8Lv7unFAkQx4LE2yPFwXeYAu5YxS/view?usp=sharing" target="_blank" rel="noopener">▶ 3. Filling Bottles at Station 62</a>
+    </div></div>
 
     <!-- ADAPTERS -->
     <div class="equip-card">
@@ -21770,12 +21782,12 @@ rigSearch('t62-search', 't62-guide');
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The banks on the Squad don't refill themselves. After the Squad has been used to fill bottles, it gets refilled from the station cascade and compressor at Station 61 using the blue hose. This is the procedure from the doc. The compressor stops on its own at 6000.</p></div>
-          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>The steps (per the doc)</div><ol><li>Pull the blue hose to the Squad.</li><li>Hook the hose up to the fill input.</li><li>Copy the hours and date into the book.</li><li>Open the banks at Station 61 one at a time, lower to higher, to fill the SQ 61 banks.</li><li>If the SQ 61 banks are not fully filled, turn the knobs on the back of the station cascade to Reel and Cascade.</li><li>Hit the start button — the compressor will fill the banks on SQ 61 and stop at 6000.</li><li>Once complete, turn off the fill valve on SQ 61.</li><li>Bleed the line.</li><li>Disconnect the blue hose.</li><li>Bleed the blue hose.</li><li>Roll the hose back up on the reel.</li><li>Turn the compressor back on to fill the banks of Station 62.</li><li>Let someone at 62 know to close the valves when complete.</li></ol></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The banks on the Squad don't refill themselves. After the Squad has been used to fill bottles, it gets refilled at <strong>Station 62</strong> using the blue hose. It's a two-stage job: first you cascade air from the station's storage banks into the truck, lowest to highest, then you top off with the MAKO compressor, which stops on its own at 6,000 PSI. Trained, authorized members only. This is the short version. The full check-off and video 2 are linked under Cascade Controls above. Work from the check-off, not from memory.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>The steps (per the doc)</div><ol><li>Position the Squad and pull the blue hose off the reel to it.</li><li>Remove the cap from the Squad's fill inlet and connect the blue hose. <strong>Hand-tight only, no wrenches.</strong></li><li>Open the valves for the Squad banks that need filling, then open the fill valve to the blue hose.</li><li>Read the Squad bank gauges and the station bank gauges.</li><li>Open the Station 62 banks one at a time, <strong>lowest pressure to highest</strong>. The station bank must be higher than the Squad banks. When it equalizes, close it and open the next higher one. Open every valve slowly.</li><li>If the Squad banks reach 6,000 PSI from station storage alone, skip the compressor and go straight to shutting down (step 11).</li><li>On the back of the station fill station, set the outlet valves so air flows to <strong>REEL</strong> and <strong>CASCADE</strong>. Never close the "To Cascade" knob.</li><li>Update the log book.</li><li>Check the compressor: oil level OK, no CO/moisture monitor (CMM) alarm, no warning lights, area clear. <strong>Do not fill if the CMM is in alarm or the quarterly breathing-air test is overdue or failed.</strong></li><li>Press Auto Start. The compressor stops on its own at 6,000 PSI. Stay with it the whole time it runs. For a leak, unusual noise or alarm, hit the red emergency stop. Emergencies only.</li><li>When full, close the fill valve on the blue hose at the Squad inlet, then close the Squad bank valves.</li><li>Bleed the line at the Squad fill connection. Keep your face clear.</li><li>Disconnect the blue hose and put the cap back on the Squad's fill inlet.</li><li>Close the "To Reel" knob on the back of the MAKO, then bleed the blue hose. Use the <strong>bottom</strong> bleed knob; the top one doesn't work.</li><li>Roll the hose back onto the reel, no kinks.</li><li>Confirm the outlet valves are back to normal (<strong>Reel off, Cascade on</strong>), then turn the compressor back on to refill the station banks.</li><li>Tell the crew at Station 62 to close the air bank valves when the fill is complete.</li><li>Record the end time, final pressures and compressor hours in the log book.</li></ol></div>
         </div>
         <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Filling the banks," "refilling the cascade," "hooking up the blue hose."</p></div>
         <div class="callout callout-danger"><span class="callout-icon">☠️</span><div class="callout-content"><strong>Rookie Mistake — Disconnecting a Charged Hose</strong>Notice the doc has you bleed the line BEFORE you disconnect, and bleed the blue hose again after. Those steps are not optional. Disconnecting a hose that still has high-pressure air in it can whip the fitting into you. Close, bleed, then disconnect.</div></div>
-        <div class="callout callout-warn"><span class="callout-icon">📓</span><div class="callout-content"><strong>Rookie Mistake — Forgetting the Last Two Steps</strong>The job isn't done when the Squad is full. Log the hours and date in the book, turn the compressor back on for Station 62's banks, and tell somebody at 62 to close the valves. Skip that and the next crew finds empty banks — or valves left open — and nobody knows why.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">📓</span><div class="callout-content"><strong>Rookie Mistake — Walking Away When the Squad Is Full</strong>The job isn't done when the Squad is full. Set the valves back to Reel off, Cascade on, turn the compressor back on for Station 62's banks, tell the crew at 62 to close the bank valves when it's done, and finish the log book. Skip that and the next crew finds empty banks — or valves left open — and nobody knows why.</div></div>
       </div>
     </div>
 
