@@ -86,7 +86,7 @@ When Ted sends a photo that becomes a main photo (new or replacing one):
 4. Photos already on the page before 12/19/2026 keep `📷 As Installed`; don't add dates to them unless Ted asks.
 
 ## Photo Labeling — MANDATORY RULES
-*(Added 2026-12-19, rewritten the same day at Ted's request. Done so far: Engine 62 (12/17–18), Engine 61 (12/18), Utility 61 (12/19), Medic 62 (12/21).)*
+*(Added 2026-12-19, rewritten the same day at Ted's request. Done so far: Engine 62 (12/17–18), Engine 61 (12/18), Utility 61 (12/19), Medic 62 (12/21), Tower 62 (12/23), Brushtruck 62 (12/23), Utility 62 (12/23), Engine 63 (12/23), Squad 61 (12/23), Snorkel 61 (12/23), Engine 60 (12/23).)*
 
 Every study guide photo gets a short label burned into a dark bar across the top, so a rookie knows what they're looking at without reading the card. All tooling is in `Claude outputs/photo-labels/`.
 
@@ -118,6 +118,10 @@ Every study guide photo gets a short label burned into a dark bar across the top
 - Title Case, short, item names as the guide spells them.
 - Join items with `,` and a final `&`. Use an en dash for qualifiers: `Red Bag – Trauma Pack`, `Engine 61 – Front`.
 - `(Open)` for open bags. Sizes as on the rig: `250' Utility Rope Bag`, `2½" Skid Load`.
+- Letter key: a label containing line breaks (`\n`) is stamped as a panel ABOVE the photo instead of a bar on it (see Brushtruck 62 photo 55).
+- If the bar would hide warnings, gauges, buttons or other text people need, add the filename to `label_above.json`; the label then goes in a strip ABOVE the photo.
+- Sideways photos: add the filename and degrees counterclockwise to `rotate.json`, and swap its width/height in `index.html`.
+- Blurs (QR codes etc.) go in `redactions.json` as pixel boxes; `stamp_labels.py` re-applies them every time. Don't remove entries.
 - Cover photo = the vehicle name. At most about 3 lines on a phone; shorten long lists instead of cramming.
 
-**Progress:** Engine 62 ✅ · Engine 61 ✅ · Utility 61 ✅ (checked off and stamped 12/19, publishes 12/20) · Medic 62 ✅ (checked off and stamped 12/21, publishes 12/21 8:15; email line goes out 12/22) · not started: Engine 60, Engine 63, Utility 62, Brushtruck 62, Squad 61, Tower 62, Snorkel 61.
+**Progress:** Engine 62 ✅ · Engine 61 ✅ · Utility 61 ✅ (checked off and stamped 12/19, publishes 12/20) · Medic 62 ✅ (checked off and stamped 12/21, publishes 12/21 8:15; email line goes out 12/22) · Tower 62 ✅ (checked off and stamped 12/23, publishes 12/24 8:15; email line goes out 12/24) · Brushtruck 62 ✅ (checked off and stamped 12/23, publishes 12/24 8:15; email line goes out 12/24) · Utility 62 ✅ (checked off and stamped 12/23, publishes 12/24 8:15; email line goes out 12/24; photo 5 `u62-dash-t01.jpg` was a Brushtruck 62 picture, removed from the page) · Engine 63 ✅ (checked off and stamped 12/23, publishes 12/24 8:15; email line goes out 12/24; photos 7, 11 and 25 moved to their correct sections) · Squad 61 ✅ (checked off and stamped 12/23, publishes 12/24 8:15; email line goes out 12/24; photos 27, 45 and 66 removed from the page, 46 is the rear main photo, 7, 64 and 65 moved to their correct sections) · Snorkel 61 ✅ (checked off and stamped 12/23, publishes 12/24 8:15; email line goes out 12/24; photos 4, 7, 24 and 25 moved to their correct sections, 26 is the second-to-last main photo) · Engine 60 ✅ (checked off and stamped 12/23, publishes 12/24 8:15; email line goes out 12/24) · ALL RIGS DONE. New photos added later still need labels.
