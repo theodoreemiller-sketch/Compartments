@@ -3979,14 +3979,12 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
         <div class="gate-fields">
           <label class="gate-field gate-field-last"><span>Last Name</span>
             <input id="gate-last" type="text" maxlength="30" autocapitalize="characters" spellcheck="false" placeholder="LAST NAME"></label>
-          <label class="gate-field gate-field-init"><span>First Initial</span>
-            <input id="gate-init" type="text" maxlength="1" autocapitalize="characters" spellcheck="false" placeholder="F"></label>
         </div>
         <div class="gate-msg" id="gate-msg" aria-live="polite"></div>
         <button id="access-gate-agree" type="submit">Agree — Enter Study Guide</button>
       </form>
       <a id="access-gate-notify" href="https://docs.google.com/spreadsheets/d/1FnMR0T9leNfKqgSfGhgS7gW4kulQWX8b_ydJTpoGaJ0/edit?usp=sharing" target="_blank" rel="noopener">🔔 Notify Me of Changes</a>
-      <p class="gate-logged-note">🔒 Your last name, first initial, and the date/time you enter are logged.</p>
+      <p class="gate-logged-note">🔒 Your last name and the date/time you enter are logged.</p>
     </div>
   </div>
 </div>
@@ -3994,7 +3992,7 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
 <script>
 (function () {
   // Agreement + sign-in gate. Shown once per browser session (sessionStorage).
-  // Logs LAST NAME + FIRST INITIAL to a Google Sheet via an Apps Script web app
+  // Logs LAST NAME to a Google Sheet via an Apps Script web app
   // (see login_logger.gs). The Sheet records the time in Central time on Google's server.
   // If logging fails for any reason, the user still gets in.
   var LOG_URL = 'https://script.google.com/macros/s/AKfycbyrOwx--kKyp9hlPkKPbFzjL99qARkhziZxWItrAscRxTAE8H-NeM9-sd3lewWEJ8Vz3A/exec';
@@ -4002,7 +4000,6 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
   var gate = document.getElementById('access-gate');
   var form = document.getElementById('access-gate-form');
   var lastIn = document.getElementById('gate-last');
-  var initIn = document.getElementById('gate-init');
   var msg = document.getElementById('gate-msg');
   var toast = document.getElementById('gate-toast');
 
@@ -4024,15 +4021,11 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var last = lastIn.value.trim().replace(/\s+/g, ' ');
-    var init = initIn.value.trim();
     if (!/^[A-Za-z][A-Za-z' -]{1,29}$/.test(last)) {
       msg.textContent = 'Enter your last name.'; lastIn.focus(); return;
     }
-    if (!/^[A-Za-z]$/.test(init)) {
-      msg.textContent = 'Enter your first initial.'; initIn.focus(); return;
-    }
     msg.textContent = '';
-    last = last.toUpperCase(); init = init.toUpperCase();
+    last = last.toUpperCase();
 
     var when = '';
     try {
@@ -4045,7 +4038,6 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
       if (LOG_URL.indexOf('https://') === 0 && window.fetch) {
         var body = new URLSearchParams();
         body.append('last', last);
-        body.append('init', init);
         fetch(LOG_URL, { method: 'POST', mode: 'no-cors', keepalive: true, body: body })
           .catch(function () {});
       }
@@ -4053,7 +4045,46 @@ details.quick-ref-toggle .quick-ref-body { margin-top: 1.5rem; }
 
     try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (e) {}
     enter();
-    showToast('✓ Login logged: ' + last + ' ' + init + (when ? ' · ' + when : ''));
+    showToast('✓ Login logged: ' + last + (when ? ' · ' + when : ''));
+  });
+})();
+</script>
+
+<!-- ══ VEHICLE GOOGLE DOC LINKS: ON/OFF SWITCH ══ -->
+<div id="docs-off-box" role="alertdialog" aria-modal="true" aria-labelledby="docs-off-text" style="display:none; position:fixed; inset:0; z-index:100001; background:rgba(0,0,0,0.7); align-items:center; justify-content:center; padding:1rem;">
+  <div style="background:#151925; border:1px solid #2a3050; border-top:6px solid #f5a623; border-radius:10px; padding:1.75rem 2rem; max-width:22rem; text-align:center; font-family:'IBM Plex Sans',sans-serif;">
+    <p id="docs-off-text" style="margin:0 0 1.25rem; color:#fff; font-size:1.2rem; font-weight:600;">Not available today</p>
+    <button id="docs-off-ok" type="button" style="background:#f5a623; color:#0f1117; border:0; border-radius:6px; padding:0.6rem 2rem; font-size:1rem; font-weight:700; cursor:pointer;">OK</button>
+  </div>
+</div>
+<script>
+(function () {
+  // TEMPORARY (closed 12/23/2026 at Ted's request). To turn the vehicle Google Doc
+  // links back on, change false to true. The links themselves are untouched below.
+  // Not affected: Shift Rig Check PDFs, SCBA doc, cascade check-off doc, videos, Notify Me sheet.
+  var VEHICLE_DOCS_OPEN = false;
+  if (VEHICLE_DOCS_OPEN) return;
+  var IDS = ['1dW8aJsXDRE2Rqu5Yo7g34g-5YYiW9M6mszpTycElrNc', '1neTfSyfWCf6KAjAtsEhKJ6kjlzRdLfL0_8p4lFr3g0A', '1IYqSfvEa0FOijdGPnZtzWxvYw_8lxiv2HqR8VMTqpFw', '1xCXYX-aBIeASgcdlg1qP5Qnf1vpS_daegIDIjfvtrzI', '1KP5aUp1LBCrW2VOvqhBcK6DKArHViVMwG1CN2GgA5-4', '1xftB7MNsOMUi93djsaS6r8Ad8Udh4xwpZ5EmQvCou5s', '1_nxABIDr0i_YAnUPlvn-ro3qhKSlpLNPkQFiF10xWe0', '1Rh1wAPC6rb9l7Nrgv4L2C201YfCQRhAvPB7Y_NADOm4', '1Eyz7RJ8fFo6_x4tUaqbzZOUQlaVM6LVLDHoW0cOwV-I', '1fHzJ-8tGMlFT4tolnAyLlfXqSeNOFIas3i-pm4oUObg', '1VxU_in1INBJtpRlOhfvu2LqmlTuTsnZP4DU_vXzQCxE'];
+  function isVehicleDoc(a) {
+    var h = a.getAttribute('href') || '';
+    return h.indexOf('docs.google.com/document/') !== -1 && IDS.some(function (id) { return h.indexOf(id) !== -1; });
+  }
+  var box = document.getElementById('docs-off-box'), ok = document.getElementById('docs-off-ok'), from = null;
+  function close() { box.style.display = 'none'; if (from) from.focus(); }
+  ok.addEventListener('click', close);
+  box.addEventListener('click', function (e) { if (e.target === box) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.style.display !== 'none') close(); });
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (!isVehicleDoc(a)) return;
+      a.setAttribute('href', 'javascript:void(0)'); // so long-press / open in new tab can't reach the doc
+      a.removeAttribute('target');
+      a.setAttribute('data-doc-closed', '1');
+      a.addEventListener('click', function (e) {
+        e.preventDefault(); e.stopPropagation();
+        from = a; box.style.display = 'flex'; ok.focus();
+      });
+    });
   });
 })();
 </script>
@@ -4186,7 +4217,7 @@ window.rigSearch = function(searchInputId, guideId) {
 <section id="home">
   <div class="home-dept">Glen Ellyn Fire Department · Probationary Training</div>
   <div class="home-title">UNOFFICIAL<br>APPARATUS<br><span>STUDY GUIDES</span></div>
-  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/23/2026</div>
+  <div class="home-date" style="font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:2px; color:#D4A017; text-align:center; margin:8px 0 16px; text-transform:uppercase;">📅 Last Updated = 12/24/2026</div>
   <p class="home-disclaimer" style="background:#7a0c0c; color:#fff; border:3px solid #D9291A; padding:18px 22px; border-radius:8px; font-size:18px; line-height:1.5; font-weight:700; text-align:center; max-width:900px; margin:18px auto;"><strong>"This document is not the source of truth and may contain inaccuracies, nothing can replace going over each compartment with a Fire Fighter or Officer. This guide is meant to help you understand and maintain the knowledge either before or after those meetings"</strong></p>
   <p class="home-sub">Eleven apparatus study guides. Every tool. Every shelf. Every location — explained the way a mentor would explain it, not the way a manual would.</p>
   <p class="home-contact" style="font-family:'JetBrains Mono',monospace; font-size:0.85rem; color:#d8dce8; text-align:center; margin:1.2rem auto 0; max-width:560px;">For errors contact — <a href="mailto:TMiller@glenellynfire.org" style="color:#f5a623; text-decoration:none; border-bottom:1px solid #f5a623;">TMiller@glenellynfire.org</a></p>
@@ -9990,7 +10021,7 @@ rigSearch('u61-search', 'u61-guide');
         <div class="section-title-wrap">
           <div class="section-label">Compartment 5</div>
           <h2 class="section-title">Truck Bed Tools</h2>
-          <div class="section-sub">5 Brush Paddles · 3x 6′ Pike Poles · 6′ New York Pole · Bolt Cutter · Halligan (Maxximus Rex) · Funnel · Wheel Chock</div>
+          <div class="section-sub">5 Brush Paddles · 3x 6′ Pike Poles · 6′ New York Hook · Bolt Cutter · Halligan (Maxximus Rex) · Funnel · Wheel Chock</div>
         </div>
         <div class="item-count">7 items</div>
       </div>
@@ -10007,7 +10038,7 @@ rigSearch('u61-search', 'u61-guide');
     <button type="button" class="photo-thumb" onclick="bt62OpenLightbox('images/brushtruck62/thumbs/bt62-truck-bed-t06.jpg')"><img src="images/brushtruck62/thumbs/bt62-truck-bed-t06.jpg" width="600" height="800" alt="Additional Truck Bed Tools photo (6 of 7)" loading="lazy"></button>
     <button type="button" class="photo-thumb" onclick="bt62OpenLightbox('images/brushtruck62/thumbs/bt62-truck-bed-t07.jpg')"><img src="images/brushtruck62/thumbs/bt62-truck-bed-t07.jpg" width="600" height="800" alt="Additional Truck Bed Tools photo (7 of 7)" loading="lazy"></button>
   </div>
-    <div class="bt62-inventory"><div class="bt62-inventory-title">📋 Inventory (from the rig doc)</div><ul><li>5 Brush Paddles</li><li>3x 6′ Pike Poles</li><li>6′ New York Pole</li><li>Bolt Cutter</li><li>Hallagan (MAXXIMUS REX)</li><li>Plastic funnel</li><li>Metal Wheel Chock</li></ul></div>
+    <div class="bt62-inventory"><div class="bt62-inventory-title">📋 Inventory (from the rig doc)</div><ul><li>5 Brush Paddles</li><li>3x 6′ Pike Poles</li><li>6′ New York Hook</li><li>Bolt Cutter</li><li>Hallagan (MAXXIMUS REX)</li><li>Plastic funnel</li><li>Metal Wheel Chock</li></ul></div>
     <div class="equip-card" data-name="brush paddles — 5 fire swatters, flappers, beaters, swats">
       <div class="card-header" onclick="bt62Toggle(this)">
         <div><div class="card-title">🪶 Brush Paddles — 5</div>
@@ -10040,20 +10071,20 @@ rigSearch('u61-search', 'u61-guide');
         <div class="callout-danger"><strong>🚫 Rookie Mistake — Carrying It Point-Up</strong><br/>Carried point-up, a pike pole catches wires and people's faces. Keep the head low and in front of you.</div>
       </div>
     </div>
-    <div class="equip-card" data-name="new york pole — 6′ ny hook, new york roof hook, all-steel hook">
+    <div class="equip-card" data-name="new york hook — 6′ new york pole, ny hook, new york roof hook, all-steel hook">
       <div class="card-header" onclick="bt62Toggle(this)">
-        <div><div class="card-title">🗽 New York Pole — 6′</div>
-          <span class="card-aka">AKA: NY hook, New York roof hook, all-steel hook</span></div>
+        <div><div class="card-title">🗽 New York Hook — 6′</div>
+          <span class="card-aka">AKA: NY hook, New York pole, New York roof hook, all-steel hook</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
           <div class="entry-block full"><div class="entry-label">📖 What It Is</div><p>A 6-foot all-steel hook with a pike and a hook head. It's heavier and stronger than a standard pike pole, and it can pry and punch as well as pull.</p></div>
           <div class="entry-block full"><div class="entry-label">🔧 How to Use It</div><div class="how-content"><ol><li>Use it for heavier pulling and prying, such as sheds, fences, and packed debris, or wherever a pike pole would snap.</li><li>Keep both hands on it and your feet set.</li></ol></div></div>
-          <div class="entry-block full"><div class="entry-label">❓ Why It's Needed</div><p>Some material is too heavy for a fiberglass pike pole. The steel pole handles it.</p></div>
-          <div class="entry-block full"><div class="entry-label">🏷️ Also Known As</div><p>NY hook, New York roof hook, all-steel hook</p></div>
+          <div class="entry-block full"><div class="entry-label">❓ Why It's Needed</div><p>Some material is too heavy for a fiberglass pike pole. The steel hook handles it.</p></div>
+          <div class="entry-block full"><div class="entry-label">🏷️ Also Known As</div><p>NY hook, New York pole, New York roof hook, all-steel hook</p></div>
         </div>
-        <div class="callout-danger"><strong>🚫 Rookie Mistake — Near Power Lines</strong><br/>An all-steel pole conducts electricity. Look up before raising it anywhere near overhead lines.</div>
+        <div class="callout-danger"><strong>🚫 Rookie Mistake — Near Power Lines</strong><br/>An all-steel hook conducts electricity. Look up before raising it anywhere near overhead lines.</div>
       </div>
     </div>
     <div class="equip-card" data-name="bolt cutter bolt cutters, cutters, chain cutters">
@@ -17002,7 +17033,7 @@ rigSearch('u62-search', 'u62-guide');
   <a class="nav-link" href="#t62-ds-frontmid">DS Front-Middle</a>
   <a class="nav-link" href="#t62-ds-rearmid">DS Rear-Middle</a>
   <a class="nav-link" href="#t62-ds-rear-air">DS Rear — Air &amp; RIT</a>
-  <a class="nav-link" href="#t62-ds-rear-gen">DS Rear — Generator</a>
+  <a class="nav-link" href="#t62-ds-rear-gen">DS Rear — Power &amp; Climbing</a>
   <hr class="nav-divider">
   <div class="nav-section-label">Rear &amp; Aerial Stowage</div>
   <a class="nav-link" href="#t62-rear-engine">Rear Truck Comp (Ladders)</a>
@@ -17562,14 +17593,14 @@ rigSearch('u62-search', 'u62-guide');
 
   </section>
 
-  <!-- ══════════════ DRIVER'S SIDE REAR — GENERATOR ══════════════ -->
+  <!-- ══════════════ DRIVER'S SIDE REAR — POWER & CLIMBING ══════════════ -->
   <section class="comp-section" id="t62-ds-rear-gen">
     <div class="section-header">
       <div class="section-icon">🔌</div>
-      <div><h2>Driver's Side Rear Compartment — Power &amp; Climbing</h2><div class="sub">30A Generator · 200 ft Cable · Cords · Plug Adapters · Fan · Road Salt · Tower Climbing Harness</div></div>
+      <div><h2>Driver's Side Rear Compartment — Power &amp; Climbing</h2><div class="sub">30A Cord Reel · 200 ft Cable · Cords · Plug Adapters · Fan · Road Salt · Tower Climbing Harness</div></div>
     </div>
   <div class="compartment-photo">
-    <img src="images/tower62/t62-reargen.jpg" width="825" height="1100" alt="Tower 62 driver's side rear compartment generator and climbing equipment" loading="lazy">
+    <img src="images/tower62/t62-reargen.jpg" width="825" height="1100" alt="Tower 62 driver's side rear compartment 30 amp power cord reel" loading="lazy">
     <div class="compartment-photo-caption"><strong>📷 As Installed</strong>Driver's side rear compartment &mdash; power &amp; climbing, as installed</div>
   </div>
   <div class="photo-thumb-grid">
@@ -17582,17 +17613,17 @@ rigSearch('u62-search', 'u62-guide');
 
     <div class="equip-card">
       <div class="card-header" onclick="t62Toggle(this)">
-        <div><div class="card-title">30 Amp Generator</div><span class="card-aka">AKA: Generator, genny, portable power, "the genny"</span></div>
+        <div><div class="card-title">30 Amp Cord Reel</div><span class="card-aka">AKA: Power cord reel, electrical reel, power reel, "the reel"</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A portable gas-powered 30-amp generator. Provides 120/240V AC power on scene — runs scene lights, the wet vac, smoke ejectors, electric tools, the submersible pump, anything that needs an outlet. Tower 62 has multiple power sources but the portable generator is the one you can carry away from the rig to wherever the work is happening.</p></div>
-          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Engine (typically Honda or Briggs):</strong> Pull-start or electric-start small engine.</li><li><strong>Fuel tank:</strong> Gasoline, check level pre-shift.</li><li><strong>Oil reservoir:</strong> Check level pre-shift — low oil shuts it down.</li><li><strong>Outlets:</strong> Twist-lock 30A and standard duplex 120V.</li><li><strong>Circuit breakers:</strong> Reset if a load trips them.</li><li><strong>Ground lug:</strong> Attaches a ground rod if SOP requires.</li><li><strong>Frame &amp; carry handles.</strong></li></ul></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A reel of heavy electrical cable that carries power from the rig out to the work: scene lights, smoke ejectors, the wet vac, the submersible pump. The plate on ours reads 30 amps, AC, single phase, 250 volts, 200 feet of cable. Get this straight: <strong>the reel does not make power, it only delivers it.</strong> If nothing is feeding it, you've dragged 200 feet of dead cable across the yard. Have your engineer show you what feeds this reel and how to turn it on before you need it.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">🧩</span>Parts</div><ul><li><strong>Reel drum:</strong> Holds the cable and keeps it from tangling.</li><li><strong>Cable (200 ft):</strong> Heavy-gauge. Check the jacket for cuts, nicks and burns.</li><li><strong>Cable end:</strong> Where your lights, tools or adaptors connect. Check for bent blades and cracked housings.</li><li><strong>Data plate:</strong> Tells you the amps, voltage and cable length. Read it. Those are your limits.</li></ul></div>
         </div>
-        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Generator," "genny," "portable genny," "Honda" (brand-as-generic), "the genny."</p></div>
-        <div class="callout callout-danger"><span class="callout-icon">☠️</span><div class="callout-content"><strong>Rookie Mistake — Generator Running in an Enclosed Space</strong>Gas generators produce CO. A generator running inside a basement, garage, or enclosed structure kills the people inside in minutes. Always run the generator OUTSIDE, in the open, downwind of the work area. If you're using it during a structure fire, position so its exhaust isn't going INTO the building.</div></div>
-        <div class="callout callout-warn"><span class="callout-icon">⛽</span><div class="callout-content"><strong>Refuel Cold</strong>Hot engine + gasoline = fire. Shut the generator down, let it cool a minute, then refuel. Spilling gas on a hot exhaust manifold ignites.</div></div>
+        <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Cord reel," "power cord reel," "electrical reel," "power reel," "the reel." Older versions of this guide called it a 30 amp generator. That was wrong. It's a cord reel.</p></div>
+        <div class="callout callout-danger"><span class="callout-icon">🔥</span><div class="callout-content"><strong>Rookie Mistake — Running a Load With the Cable Still Wound Up</strong>Cable packed on a reel can't shed heat. Pull a heavy load through it that way and the insulation can melt. For anything big, pull off all the cable you can, even if the work is close to the rig.</div></div>
+        <div class="callout callout-warn"><span class="callout-icon">⚡</span><div class="callout-content"><strong>Look Before You Energize</strong>Run the cable through your hands with the power OFF as it comes off the reel. A cut jacket and standing water can kill you. If it's damaged, tag it out and tell your officer. Wipe it down and check it again as it goes back on.</div></div>
       </div>
     </div>
 
@@ -17953,15 +17984,15 @@ rigSearch('u62-search', 'u62-guide');
 
     <div class="equip-card">
       <div class="card-header" onclick="t62Toggle(this)">
-        <div><div class="card-title">30 Amp Generator (Officer's Side)</div><span class="card-aka">AKA: Second genny, backup generator, "the OS genny"</span></div>
+        <div><div class="card-title">30 Amp Generator (Officer's Side)</div><span class="card-aka">AKA: Generator, genny, "the OS genny"</span></div>
         <div class="toggle-btn">+</div>
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A second portable 30-amp generator. Same as DSRG-01 — gives Tower 62 two independent portable power sources so two work zones can have power simultaneously, and if one generator fails, the other keeps the scene running. See DSRG-01 for full parts breakdown.</p></div>
-          <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Genny," "second generator," "backup power."</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>The rig doc lists a 30 amp generator in this compartment. A generator makes the power; a cord reel only carries it. <strong>Verify this one on the rig:</strong> the photo from this compartment is labeled as a 30 amp power cord reel, and the matching item on the driver's side was just corrected from generator to cord reel. Open the door, read the plate, and ask your officer if it doesn't match.</p></div>
+          <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Generator," "genny," "portable power."</p></div>
         </div>
-        <div class="callout callout-danger"><span class="callout-icon">☠️</span><div class="callout-content"><strong>Same Rule — Outside Only</strong>Both generators are gas-powered. CO production is a deadly hazard in any enclosed space. NEVER run a generator inside, in a basement, in a garage, or with exhaust pointed at the working crew.</div></div>
+        <div class="callout callout-danger"><span class="callout-icon">☠️</span><div class="callout-content"><strong>Any Gas Generator — Outside Only</strong>Gas generators produce CO, and CO in an enclosed space kills. NEVER run a generator inside, in a basement, in a garage, or with exhaust pointed at the working crew.</div></div>
       </div>
     </div>
 
@@ -17972,7 +18003,7 @@ rigSearch('u62-search', 'u62-guide');
       </div>
       <div class="card-body">
         <div class="entry-grid">
-          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A second 200-foot heavy-gauge power cord. Same as DSRG-02. With two long cords and two generators, the truck can power TWO independent work zones 200 feet apart from the rig — very useful at sprawling commercial scenes or large structure fires.</p></div>
+          <div class="entry-block"><div class="entry-label"><span class="icon">📖</span>What it is &amp; what it does</div><p>A second 200-foot heavy-gauge power cord. Same as DSRG-02. With a long cord on each side of the rig, you can run power to two work areas in different directions — very useful at sprawling commercial scenes or large structure fires.</p></div>
           <div class="entry-block full"><div class="entry-label"><span class="icon">🏷️</span>Alternate names</div><p>"Power cord," "200-footer," "feeder cable."</p></div>
         </div>
         <div class="callout callout-warn"><span class="callout-icon">🪢</span><div class="callout-content"><strong>Reel It In Properly</strong>200-ft cords tangle if dumped back in the compartment. Coil onto a reel, or do figure-8 coils into the cable box. Twisted-tangle cords are useless when speed matters next time.</div></div>

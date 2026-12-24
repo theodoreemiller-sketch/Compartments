@@ -789,16 +789,16 @@ VEHICLES['e63'] = {
             "ABC Extinguisher",
             "Small Step Ladder",
         ]),
-        ("Front Compartment — Passenger Side", [
+        ("Front Compartment — Officer Side", [
             "Akron Brass Hose Hoist / Coping Tool",
             "High-Rise Bag (6\" 2½\" Hose, 90° Coupling, Pressure Gauge, Vise Grips, Spanner)",
             "50' of 5\"",
         ]),
-        ("Middle Compartment — Passenger Side", [
+        ("Middle Compartment — Officer Side", [
             "High-Rise Pack w/Gated Wye — 150' of 1¾\"",
             "Bolt Cutters",
         ]),
-        ("Rear Compartment — Passenger Side", [
+        ("Rear Compartment — Officer Side", [
             "Tool Box",
             "Traffic Cones",
             "Tarps",
@@ -1118,7 +1118,7 @@ VEHICLES['bt62'] = {
         ("Truck Bed Tools", [
             "Brush Paddles — ×5",
             "Pike Poles — ×3 (6')",
-            "New York Pole (6')",
+            "New York Hook (6')",
             "Bolt Cutter",
             "Halligan (Maxximus Rex)",
             "Plastic Funnel",
@@ -1370,8 +1370,8 @@ VEHICLES['t62'] = {
             "RIT Pack (Flashlight, Wire Cutter, 200' Webbing)",
             "RASP Rope Line (Bead Every 50' — for Reporting to Command & Self-Awareness)",
         ]),
-        ("Driver Side Rear Compartment — Generator", [
-            "30 Amp Generator",
+        ("Driver Side Rear Compartment — Power & Climbing", [
+            "30 Amp Cord Reel",
             "200' Electrical Cable",
             "Extension Cords",
             "Plug Adaptors",

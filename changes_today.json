@@ -1,7 +1,23 @@
 {
-  "Squad 61": {
-    "Driver Side Rear Cabinet - Air Cascade": [
-      "Changed: How to fill the air banks on Squad 61, step 4: Open banks at Station 61 -> Open banks at Station 62 (corrected station; the Squad's air banks are refilled at Station 62)"
+  "Brushtruck 62": {
+    "Truck Bed Tools:": [
+      "Changed: 6\u2019 New York Pole -> 6\u2019 New York Hook"
+    ]
+  },
+  "Tower 62": {
+    "Drivers Side Rear Compartment": [
+      "Changed: 30 Amp generator -> 30 Amp Cord Reel (corrected; this is a 200 ft power cord reel, not a generator)"
+    ]
+  },
+  "Engine 63": {
+    "Front Compartment Officers Side": [
+      "Renamed compartment: Front Compartment Passengers Side -> Front Compartment Officers Side (same items)"
+    ],
+    "Middle Compartment Officers Side": [
+      "Renamed compartment: Middle Compartment Passengers Side -> Middle Compartment Officers Side (same items)"
+    ],
+    "Rear Compartment Officers Side": [
+      "Renamed compartment: Rear Compartment Passengers Side -> Rear Compartment Officers Side (same items)"
     ]
   }
 }
